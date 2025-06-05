@@ -25,6 +25,7 @@ gi.require_version("Adw", "1")
 
 from gi.repository import Gtk, Gio, Adw
 from .window import StelaroWindow
+from .i18n import _
 
 
 class StelaroApplication(Adw.Application):

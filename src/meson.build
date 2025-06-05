@@ -30,6 +30,7 @@ stelaro_sources = [
   '__init__.py',
   'main.py',
   'window.py',
+  'utils/i18n.py'
 ]
 
 install_data(stelaro_sources, install_dir: moduledir)
