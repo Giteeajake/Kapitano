@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: stelaro\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-05 10:00+0000\n"
-"PO-Revision-Date: 2025-06-05 10:45+0000\n"
+"PO-Revision-Date: 2025-06-05 10:47+0000\n"
 "Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: Spanish <https://translate.codeberg.org/projects/stelaro/"
 "stelaro/es/>\n"
@@ -58,7 +58,7 @@ msgstr ""
 
 #: src/window.ui:25
 msgid "Hello, World!"
-msgstr ""
+msgstr "¡Hola, Mundo!"
 
 #: src/window.ui:37
 msgid "_Preferences"
