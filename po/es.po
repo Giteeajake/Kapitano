@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: stelaro\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-05 10:00+0000\n"
+"POT-Creation-Date: 2025-06-05 15:18+0000\n"
 "PO-Revision-Date: 2025-06-05 10:47+0000\n"
 "Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: Spanish <https://translate.codeberg.org/projects/stelaro/"
@@ -26,7 +26,7 @@ msgstr "stelaro"
 msgid "GTK;"
 msgstr ""
 
-#: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:7 src/window.ui:6
+#: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:7
 msgid "Stelaro"
 msgstr ""
 
@@ -47,27 +47,43 @@ msgstr ""
 msgid "A caption"
 msgstr ""
 
-#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
-#: src/main.py:66
-msgid "translator-credits"
+#: src/config/ui_config.py:6
+msgid "Let your study light the stars"
 msgstr ""
 
-#: src/window.ui:17
+#: src/config/ui_config.py:8
+msgid "Thanks to all community translators."
+msgstr ""
+
+#: src/config/ui_config.py:10
 msgid "Main Menu"
 msgstr ""
 
-#: src/window.ui:25
-msgid "Hello, World!"
-msgstr "¡Hola, Mundo!"
-
-#: src/window.ui:37
-msgid "_Preferences"
+#: src/config/ui_config.py:13
+msgid "Preferences"
 msgstr ""
 
-#: src/window.ui:41
-msgid "_Keyboard Shortcuts"
+#: src/config/ui_config.py:14
+msgid "Keyboard Shortcuts"
 msgstr ""
 
-#: src/window.ui:45
-msgid "_About Stelaro"
+#: src/config/ui_config.py:15
+#, fuzzy
+#| msgid "stelaro"
+msgid "About Stelaro"
+msgstr "stelaro"
+
+#: src/config/ui_config.py:19
+msgid "Welcome to Tab 1"
 msgstr ""
+
+#: src/config/ui_config.py:20
+msgid "Welcome to Tab 2"
+msgstr ""
+
+#: src/config/ui_config.py:21
+msgid "Welcome to Tab 3"
+msgstr ""
+
+#~ msgid "Hello, World!"
+#~ msgstr "¡Hola, Mundo!"
