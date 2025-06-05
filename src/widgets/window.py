@@ -66,10 +66,6 @@ class Window(Adw.ApplicationWindow):
             self.menu_section.append(name, action)
 
     def __add_tabs(self):
-        for label, identifier, icon_name in TABS:
-            self.__add_tab(label, identifier, icon_name)
-
-    def __add_tab(self, label, identifier, icon_name):
-        page = Gtk.Label(label=label)
-        self.view_stack.add_titled(page, identifier, label)
-        self.view_stack.get_page(page).set_icon_name(icon_name)
+        for label, identifier, icon_name, widget in TABS:
+            self.view_stack.add_titled(widget, identifier, label)
+            self.view_stack.get_page(widget).set_icon_name(icon_name)
