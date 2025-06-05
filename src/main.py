@@ -1,22 +1,3 @@
-# main.py
-#
-# Copyright 2025 xyra
-#
-# This program is free software: you can redistribute it and/or modify
-# it under the terms of the GNU General Public License as published by
-# the Free Software Foundation, either version 3 of the License, or
-# (at your option) any later version.
-#
-# This program is distributed in the hope that it will be useful,
-# but WITHOUT ANY WARRANTY; without even the implied warranty of
-# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-# GNU General Public License for more details.
-#
-# You should have received a copy of the GNU General Public License
-# along with this program.  If not, see <https://www.gnu.org/licenses/>.
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 import sys
 import gi
 
@@ -24,69 +5,43 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 
 from gi.repository import Gtk, Gio, Adw
-from .window import StelaroWindow
-from .i18n import _
+from .window import Window
+from .app_config import APPLICATION_ID
+from .paths_config import BASE_RESOURCE_PATH
+from .app_actions import ALL_APP_ACTIONS, DEFAULT_SHORTCUTS
 
 
-class StelaroApplication(Adw.Application):
-    """The main application singleton class."""
-
+class MainApplication(Adw.Application):
     def __init__(self):
         super().__init__(
-            application_id="page.codeberg.zynequ.Stelaro",
+            application_id=APPLICATION_ID,
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
-            resource_base_path="/page/codeberg/zynequ/Stelaro",
+            resource_base_path=BASE_RESOURCE_PATH,
         )
-        self.create_action("quit", lambda *_: self.quit(), ["<primary>q"])
-        self.create_action("about", self.on_about_action)
-        self.create_action("preferences", self.on_preferences_action)
+        self.__register_app_actions()
 
     def do_activate(self):
-        """Called when the application is activated.
-
-        We raise the application's main window, creating it if
-        necessary.
-        """
         win = self.props.active_window
         if not win:
-            win = StelaroWindow(application=self)
+            win = Window(application=self)
         win.present()
 
-    def on_about_action(self, *args):
-        """Callback for the app.about action."""
-        about = Adw.AboutDialog(
-            application_name="stelaro",
-            application_icon="page.codeberg.zynequ.Stelaro",
-            developer_name="xyra",
-            version="0.1.0",
-            developers=["xyra"],
-            copyright="© 2025 xyra",
-        )
-        # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
-        about.set_translator_credits(_("translator-credits"))
-        about.present(self.props.active_window)
-
-    def on_preferences_action(self, widget, _):
-        """Callback for the app.preferences action."""
-        print("app.preferences action activated")
-
-    def create_action(self, name, callback, shortcuts=None):
-        """Add an application action.
-
-        Args:
-            name: the name of the action
-            callback: the function to be called when the action is
-              activated
-            shortcuts: an optional list of accelerators
-        """
+    def __create_action(self, name, callback, shortcuts=None):
         action = Gio.SimpleAction.new(name, None)
         action.connect("activate", callback)
         self.add_action(action)
         if shortcuts:
             self.set_accels_for_action(f"app.{name}", shortcuts)
 
+    def __register_app_actions(self):
+        for name, handler in ALL_APP_ACTIONS.items():
+            self.__create_action(
+                name,
+                lambda action, param=None, h=handler: h(self),
+                shortcuts=DEFAULT_SHORTCUTS.get(name, []),
+            )
+
 
 def main(version):
-    """The application's entry point."""
-    app = StelaroApplication()
+    app = MainApplication()
     return app.run(sys.argv)

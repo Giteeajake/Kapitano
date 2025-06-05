@@ -1,5 +1,7 @@
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
 moduledir = pkgdatadir / 'stelaro'
+appdatadir = get_option('prefix') / get_option('datadir') / 'data'
+
 gnome = import('gnome')
 
 gnome.compile_resources('stelaro',
@@ -26,11 +28,24 @@ configure_file(
   install_mode: 'r-xr-xr-x'
 )
 
+build_config_file = configure_file(
+  input: 'build_config.py.in',
+  output: 'build_config.py',
+  configuration: conf,
+  install: false,
+)
+
 stelaro_sources = [
   '__init__.py',
   'main.py',
-  'window.py',
-  'utils/i18n.py'
+  'actions/app_actions.py',
+  'config/app_config.py',
+  'config/paths_config.py',
+  'config/ui_config.py',
+  'utils/i18n.py',
+  'widgets/window.py'
 ]
 
 install_data(stelaro_sources, install_dir: moduledir)
+
+install_data(build_config_file, install_dir: moduledir)
