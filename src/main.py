@@ -6,7 +6,7 @@ gi.require_version("Adw", "1")
 
 from gi.repository import Gtk, Gio, Adw
 from .window import Window
-from .app_config import APPLICATION_ID
+from .app_config import APP_ID
 from .paths_config import BASE_RESOURCE_PATH
 from .app_actions import ALL_APP_ACTIONS, DEFAULT_SHORTCUTS
 
@@ -14,7 +14,7 @@ from .app_actions import ALL_APP_ACTIONS, DEFAULT_SHORTCUTS
 class MainApplication(Adw.Application):
     def __init__(self):
         super().__init__(
-            application_id=APPLICATION_ID,
+            application_id=APP_ID,
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
             resource_base_path=BASE_RESOURCE_PATH,
         )

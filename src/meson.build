@@ -18,6 +18,8 @@ conf.set('PYTHON', python.find_installation('python3').full_path())
 conf.set('VERSION', meson.project_version())
 conf.set('localedir', get_option('prefix') / get_option('localedir'))
 conf.set('pkgdatadir', pkgdatadir)
+conf.set('moduledir', moduledir)
+conf.set('appdatadir', appdatadir)
 
 configure_file(
   input: 'stelaro.in',
@@ -29,7 +31,7 @@ configure_file(
 )
 
 build_config_file = configure_file(
-  input: 'build_config.py.in',
+  input: 'config/build_config.py.in',
   output: 'build_config.py',
   configuration: conf,
   install: false,
@@ -42,6 +44,7 @@ stelaro_sources = [
   'config/app_config.py',
   'config/paths_config.py',
   'config/ui_config.py',
+  'dialogues/about_dialog.py',
   'utils/i18n.py',
   'widgets/window.py'
 ]

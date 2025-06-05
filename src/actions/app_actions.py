@@ -1,5 +1,4 @@
-from gi.repository import Adw
-from .i18n import _
+from .about_dialog import show_about_dialog
 
 
 def on_quit_action(app, *args):
@@ -7,16 +6,7 @@ def on_quit_action(app, *args):
 
 
 def on_about_action(app, *args):
-    about = Adw.AboutDialog(
-        application_name="stelaro",
-        application_icon="page.codeberg.zynequ.Stelaro",
-        developer_name="xyra",
-        version="0.1.0",
-        developers=["xyra"],
-        copyright="© 2025 xyra",
-    )
-    about.set_translator_credits(_("translator-credits"))
-    about.present(app.props.active_window)
+    show_about_dialog(app.props.active_window)
 
 
 def on_preferences_action(app, *args):
