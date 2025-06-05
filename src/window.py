@@ -20,9 +20,10 @@
 from gi.repository import Adw
 from gi.repository import Gtk
 
-@Gtk.Template(resource_path='/page/codeberg/zynequ/Stelaro/window.ui')
+
+@Gtk.Template(resource_path="/page/codeberg/zynequ/Stelaro/window.ui")
 class StelaroWindow(Adw.ApplicationWindow):
-    __gtype_name__ = 'StelaroWindow'
+    __gtype_name__ = "StelaroWindow"
 
     label = Gtk.Template.Child()
 
