@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=stelaro
+Exec=stelaro
+Icon=page.codeberg.zynequ.Stelaro
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true

@@ -1,0 +1,8 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/page.codeberg.zynequ.Stelaro.desktop.in
+data/page.codeberg.zynequ.Stelaro.metainfo.xml.in
+data/page.codeberg.zynequ.Stelaro.gschema.xml
+src/main.py
+src/window.py
+src/window.ui
