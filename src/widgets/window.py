@@ -1,4 +1,5 @@
 from gi.repository import Adw, Gtk, Gio
+from .constellation_view import ConstellationView
 from .paths_config import WINDOW_RESOURCE_PATH
 from .ui_config import (
     APP_NAME,
@@ -12,6 +13,7 @@ from .ui_config import (
 class Window(Adw.ApplicationWindow):
     __gtype_name__ = "Window"
 
+    constellation_view: Gtk.DrawingArea = Gtk.Template.Child()
     toolbar_view: Adw.ToolbarView = Gtk.Template.Child()
 
     def __init__(self, **kwargs):

@@ -46,6 +46,7 @@ stelaro_sources = [
   'config/ui_config.py',
   'dialogues/about_dialog.py',
   'utils/i18n.py',
+  'utils/sky.py',
   'widgets/constellation_view.py',
   'widgets/window.py'
 ]

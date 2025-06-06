@@ -2,12 +2,21 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
+
   <template class="Window" parent="AdwApplicationWindow">
     <property name="default-width">800</property>
     <property name="default-height">600</property>
-    <property name="content">
-      <object class="AdwToolbarView" id="toolbar_view" />
-    </property>
+
+    <child>
+      <object class="GtkOverlay">
+        <child>
+          <object class="ConstellationView" id="constellation_view"/>
+        </child>
+        <child type="overlay">
+          <object class="AdwToolbarView" id="toolbar_view"/>
+        </child>
+      </object>
+    </child>
   </template>
 </interface>
 
