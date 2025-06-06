@@ -7,75 +7,78 @@ msgstr ""
 "Project-Id-Version: stelaro\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-05 15:18+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2025-06-07 18:58+0000\n"
+"Last-Translator: Vistaus <vistaus@noreply.codeberg.org>\n"
+"Language-Team: Dutch <https://translate.codeberg.org/projects/stelaro/"
+"stelaro/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: data/page.codeberg.zynequ.Stelaro.desktop.in:2
 msgid "stelaro"
-msgstr ""
+msgstr "stelaro"
 
 #: data/page.codeberg.zynequ.Stelaro.desktop.in:8
 msgid "GTK;"
-msgstr ""
+msgstr "GTK;"
 
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:7
 msgid "Stelaro"
-msgstr ""
+msgstr "Stelaro"
 
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:8
 msgid "Keep the summary shorter, between 10 and 35 characters"
-msgstr ""
+msgstr "De samenvatting dient minimaal 10 en maximaal 35 tekens te bevatten"
 
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:10
 msgid "No description"
-msgstr ""
+msgstr "Geen beschrijving"
 
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:14
 msgid "Developer name"
-msgstr ""
+msgstr "Naam van ontwikkelaar"
 
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:52
 #: data/page.codeberg.zynequ.Stelaro.metainfo.xml.in:56
 msgid "A caption"
-msgstr ""
+msgstr "Een bijschrift"
 
 #: src/config/ui_config.py:6
 msgid "Let your study light the stars"
-msgstr ""
+msgstr "Laat je studie de sterren doen oplichten"
 
 #: src/config/ui_config.py:8
 msgid "Thanks to all community translators."
-msgstr ""
+msgstr "Met dank aan alle vertalers."
 
 #: src/config/ui_config.py:10
 msgid "Main Menu"
-msgstr ""
+msgstr "Hoofdmenu"
 
 #: src/config/ui_config.py:13
 msgid "Preferences"
-msgstr ""
+msgstr "Voorkeuren"
 
 #: src/config/ui_config.py:14
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Sneltoetsen"
 
 #: src/config/ui_config.py:15
 msgid "About Stelaro"
-msgstr ""
+msgstr "Over Stelaro"
 
 #: src/config/ui_config.py:19
 msgid "Welcome to Tab 1"
-msgstr ""
+msgstr "Welkom op tabblad 1"
 
 #: src/config/ui_config.py:20
 msgid "Welcome to Tab 2"
-msgstr ""
+msgstr "Welkom op tabblad 2"
 
 #: src/config/ui_config.py:21
 msgid "Welcome to Tab 3"
-msgstr ""
+msgstr "Welkom op tabblad 3"
