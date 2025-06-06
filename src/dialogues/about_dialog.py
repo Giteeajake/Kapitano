@@ -1,6 +1,12 @@
 from gi.repository import Adw
-from datetime import datetime
-from .app_config import DEVELOPER, LICENSE, APP_ID, REPOSITORY_URL, ISSUES_URL
+from .app_config import (
+    DEVELOPER,
+    RELEASE_YEAR,
+    LICENSE,
+    APP_ID,
+    REPOSITORY_URL,
+    ISSUES_URL,
+)
 from .build_config import BUILD_VERSION
 from .ui_config import APP_NAME, APP_SUMMARY, APP_TRANSLATOR_CREDITS
 
@@ -14,7 +20,7 @@ def show_about_dialog(active_window):
     about.set_developer_name(DEVELOPER)
     about.set_developers([DEVELOPER])
     about.set_comments(APP_SUMMARY)
-    about.set_copyright(f"© {datetime.now().year} {DEVELOPER}")
+    about.set_copyright(f"© {RELEASE_YEAR} {DEVELOPER}")
     about.set_website(REPOSITORY_URL)
     about.set_issue_url(ISSUES_URL)
     about.set_application_icon(APP_ID)

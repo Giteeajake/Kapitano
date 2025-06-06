@@ -2,6 +2,8 @@ from gi.repository import Gtk
 from .i18n import _
 from .app_config import APP, TRANSLATE_CREDITS_URL
 
+from .study_timer import StudyTimer
+
 APP_NAME = _(APP)
 APP_SUMMARY = _("Let your study light the stars")
 APP_TRANSLATOR_CREDITS = _("Community Contributors") + TRANSLATE_CREDITS_URL
@@ -14,7 +16,7 @@ MENU_ITEMS = [
 ]
 
 tab1 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-tab1.append(Gtk.Label(label=_("This is the Timer tab.")))
+tab1.append(StudyTimer())
 
 tab2 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
 tab2.append(Gtk.Label(label=_("This is the Log & Stats tab.")))

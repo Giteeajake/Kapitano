@@ -2,6 +2,7 @@ from gi.repository import Gtk
 
 APP = "Stelaro"
 DEVELOPER = "zynequ"
+RELEASE_YEAR = "2025"
 
 LICENSE = Gtk.License.GPL_3_0
 

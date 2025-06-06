@@ -98,7 +98,9 @@ def generate_star_cluster(count=7):
     ]
 
 
-def build_constellation_connections(stars, max_connections=2, max_extra_edges=3, max_distance=0.35):
+def build_constellation_connections(
+    stars, max_connections=2, max_extra_edges=3, max_distance=0.35
+):
     parent = list(range(len(stars)))
 
     def find(u):
@@ -151,7 +153,6 @@ def build_constellation_connections(stars, max_connections=2, max_extra_edges=3,
             extra_edges_added += 1
 
     return connections
-
 
 
 def generate_daily_constellation(name="Asterion", count=7):
