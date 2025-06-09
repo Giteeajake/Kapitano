@@ -1,9 +1,22 @@
 import gettext
+import locale
 import os
+from .app_config import DOMAIN
 from .build_config import LOCALEDIR
 
-# Extract language code from LANG, e.g. 'es_ES.UTF-8' → 'es_ES'
-lang = os.environ.get("LANG", "en_US").split(".")[0]
+try:
+    locale.setlocale(locale.LC_ALL, '')
+except locale.Error:
+    try:
+        os.environ['LANG'] = 'C.UTF-8'
+        locale.setlocale(locale.LC_ALL, 'C.UTF-8')
+    except locale.Error:
+        os.environ['LANG'] = 'C'
+        locale.setlocale(locale.LC_ALL, 'C')
 
-t = gettext.translation("stelaro", LOCALEDIR, languages=[lang], fallback=True)
-_ = t.gettext
+gettext.bindtextdomain(DOMAIN, LOCALEDIR)
+gettext.textdomain(DOMAIN)
+
+_ = gettext.gettext
+
+
