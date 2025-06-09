@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=page.codeberg.zynequ.Stelaro
-Exec=@bindir@/stelaro --gapplication-service

@@ -12,7 +12,7 @@ MENU_TOOLTIP_TEXT = _("Main Menu")
 MENU_ITEMS = [
     (_("Preferences"), "app.preferences"),
     (_("Keyboard Shortcuts"), "win.show-help-overlay"),
-    (_("About Stelaro"), "app.about"),
+    (_("About Kapitano"), "app.about"),
 ]
 
 tab1 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)

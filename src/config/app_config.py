@@ -1,6 +1,6 @@
 from gi.repository import Gtk
 
-APP = "Stelaro"
+APP = "Kapitano"
 DEVELOPER = "zynequ"
 RELEASE_YEAR = "2025"
 

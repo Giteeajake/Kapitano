@@ -3,4 +3,4 @@ set -e
 export TZ=UTC
 ./lint.sh
 meson setup --reconfigure builddir
-ninja -C builddir stelaro-pot
+ninja -C builddir kapitano-pot

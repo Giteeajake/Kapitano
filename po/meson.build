@@ -1,1 +1,1 @@
-i18n.gettext('stelaro', preset: 'glib')
+i18n.gettext('kapitano', preset: 'glib')

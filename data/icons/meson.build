@@ -1,4 +1,4 @@
-application_id = 'page.codeberg.zynequ.Stelaro'
+application_id = 'page.codeberg.zynequ.Kapitano'
 
 scalable_dir = 'hicolor' / 'scalable' / 'apps'
 install_data(

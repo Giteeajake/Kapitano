@@ -1,9 +1,9 @@
 {
-    "id" : "page.codeberg.zynequ.Stelaro",
+    "id" : "page.codeberg.zynequ.Kapitano",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "48",
     "sdk" : "org.gnome.Sdk",
-    "command" : "stelaro",
+    "command" : "kapitano",
     "finish-args" : [
         "--share=ipc",
         "--socket=fallback-x11",
@@ -23,7 +23,7 @@
     ],
     "modules" : [
         {
-            "name" : "stelaro",
+            "name" : "kapitano",
             "builddir" : true,
             "buildsystem" : "meson",
             "sources" : [

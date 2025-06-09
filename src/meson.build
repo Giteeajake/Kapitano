@@ -1,11 +1,11 @@
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-moduledir = pkgdatadir / 'stelaro'
+moduledir = pkgdatadir / 'kapitano'
 appdatadir = get_option('prefix') / get_option('datadir') / 'data'
 
 gnome = import('gnome')
 
-gnome.compile_resources('stelaro',
-  'stelaro.gresource.xml',
+gnome.compile_resources('kapitano',
+  'kapitano.gresource.xml',
   gresource_bundle: true,
   install: true,
   install_dir: pkgdatadir,
@@ -22,8 +22,8 @@ conf.set('moduledir', moduledir)
 conf.set('appdatadir', appdatadir)
 
 configure_file(
-  input: 'stelaro.in',
-  output: 'stelaro',
+  input: 'kapitano.in',
+  output: 'kapitano',
   configuration: conf,
   install: true,
   install_dir: get_option('bindir'),
@@ -37,7 +37,7 @@ build_config_file = configure_file(
   install: false,
 )
 
-stelaro_sources = [
+kapitano_sources = [
   '__init__.py',
   'main.py',
   'actions/app_actions.py',
@@ -53,6 +53,6 @@ stelaro_sources = [
   'widgets/window.py'
 ]
 
-install_data(stelaro_sources, install_dir: moduledir)
+install_data(kapitano_sources, install_dir: moduledir)
 
 install_data(build_config_file, install_dir: moduledir)
