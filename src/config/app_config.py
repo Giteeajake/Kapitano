@@ -16,4 +16,3 @@ ISSUES_URL = f"{REPOSITORY_URL}/issues"
 WEBLATE_URL = "https://translate.codeberg.org"
 TRANSLATE_URL = f"{WEBLATE_URL}/projects/{DOMAIN}"
 TRANSLATE_CREDITS_URL = f"{WEBLATE_URL}/user/?q=%20contributes:{DOMAIN}"
-

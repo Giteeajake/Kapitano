@@ -1,6 +1,7 @@
 from gi.repository import Gtk
 from .i18n import _
 from .app_config import APP, TRANSLATE_CREDITS_URL
+from .paths_config import USER_DATA_DIR
 
 from .study_timer import StudyTimer
 
@@ -19,7 +20,7 @@ tab1 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
 tab1.append(StudyTimer())
 
 tab2 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-tab2.append(Gtk.Label(label=_("This is the Log & Stats tab.")))
+tab2.append(Gtk.Label(label=_(USER_DATA_DIR)))
 
 tab3 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
 tab3.append(Gtk.Label(label=_("This is another tab.")))

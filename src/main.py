@@ -7,7 +7,6 @@ gi.require_version("Adw", "1")
 from gi.repository import Gtk, Gio, Adw, GLib, Gdk
 from .window import Window
 from .app_config import APP_ID
-from .build_config import MODULEDIR
 from .paths_config import BASE_RESOURCE_PATH
 from .app_actions import ALL_APP_ACTIONS, DEFAULT_SHORTCUTS
 
@@ -43,19 +42,6 @@ class MainApplication(Adw.Application):
             )
 
 
-def load_style_css():
-    provider = Gtk.CssProvider()
-    css_path = GLib.build_filenamev([MODULEDIR, "style.css"])
-    provider.load_from_path(css_path)
-
-    Gtk.StyleContext.add_provider_for_display(
-        Gdk.Display.get_default(),
-        provider,
-        Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION,
-    )
-
-
 def main(version):
-    load_style_css()
     app = MainApplication()
     return app.run(sys.argv)

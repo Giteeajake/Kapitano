@@ -6,6 +6,7 @@ import subprocess
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib
 
+
 class StudyTimer(Gtk.Box):
     def __init__(self):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
@@ -56,7 +57,7 @@ class StudyTimer(Gtk.Box):
                 argv=["/bin/bash", "-c", command],
                 flags=GLib.SpawnFlags.DO_NOT_REAP_CHILD | GLib.SpawnFlags.SEARCH_PATH,
                 standard_output=True,
-                standard_error=True
+                standard_error=True,
             )
         except Exception as e:
             self.print_text(f"Error: {e}\n")
@@ -99,4 +100,3 @@ class StudyTimer(Gtk.Box):
             os.close(stderr_fd)
 
         GLib.child_watch_add(pid, on_child_exit)
-

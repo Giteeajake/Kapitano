@@ -1,7 +1,8 @@
+from gi.repository import GLib
 from .app_config import NAMESPACE
 
 BASE_RESOURCE_PATH = "/" + "/".join(NAMESPACE)
+WIDGETS_RESOURCE_PATH = f"{BASE_RESOURCE_PATH}/widgets"
+WINDOW_RESOURCE_PATH = f"{WIDGETS_RESOURCE_PATH}/window.ui"
 
-WIDGETS_RESOURCE_PATH = BASE_RESOURCE_PATH + "/widgets"
-
-WINDOW_RESOURCE_PATH = WIDGETS_RESOURCE_PATH + "/window.ui"
+USER_DATA_DIR = GLib.get_user_data_dir()
