@@ -1,12 +1,10 @@
 from gi.repository import Adw, Gtk, Gio
 from .constellation_view import ConstellationView
-from .paths_config import WINDOW_RESOURCE_PATH
-from .ui_config import (
-    APP_NAME,
-    MENU_TOOLTIP_TEXT,
-    MENU_ITEMS,
-    TABS,
-)
+from .paths_config import WINDOW_RESOURCE_PATH, USER_DATA_DIR
+from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
+
+from .study_timer import StudyTimer
+from .target_selector import TargetSelector
 
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
@@ -67,6 +65,23 @@ class Window(Adw.ApplicationWindow):
             self.menu_section.append(name, action)
 
     def __add_tabs(self):
-        for label, identifier, icon_name, widget in TABS:
-            self.view_stack.add_titled(widget, identifier, label)
-            self.view_stack.get_page(widget).set_icon_name(icon_name)
+        # Create the Study Timer tab
+        tab1 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        tab1.append(StudyTimer())
+
+        # Create the Log & Stats tab
+        tab2 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        tab2.append(Gtk.Label(label=_(USER_DATA_DIR)))
+
+        # Create the More tab
+        tab3 = TargetSelector(parent_window=self)
+
+        # Add tabs to the view stack
+        self.view_stack.add_titled(tab1, "study", _("Study Timer"))
+        self.view_stack.add_titled(tab2, "log", _("Log & Stats"))
+        self.view_stack.add_titled(tab3, "more", _("More"))
+
+        # Set icons for the tabs
+        self.view_stack.get_page(tab1).set_icon_name("media-playback-start-symbolic")
+        self.view_stack.get_page(tab2).set_icon_name("view-statistics-symbolic")
+        self.view_stack.get_page(tab3).set_icon_name("help-about-symbolic")

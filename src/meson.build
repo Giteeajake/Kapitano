@@ -45,10 +45,10 @@ kapitano_sources = [
   'config/paths_config.py',
   'config/ui_config.py',
   'dialogues/about_dialog.py',
-  'resources/style.css',
+  'utils/clamav.py',
   'utils/i18n.py',
-  'utils/sky.py',
-  'widgets/constellation_view.py',
+  'utils/process.py',
+  'widgets/target/target_selector.py',
   'widgets/study_timer.py',
   'widgets/window.py'
 ]
