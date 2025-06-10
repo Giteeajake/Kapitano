@@ -1,26 +1,30 @@
-from gi.repository import Gtk, GLib
+from gi.repository import Gtk, GLib, GObject, Adw
 from .clamav import scan
 
-
 class TargetSelector(Gtk.Box):
+    __gsignals__ = {
+        'scan-start': (GObject.SIGNAL_RUN_FIRST, None, ()),
+        'scan-finish': (GObject.SIGNAL_RUN_FIRST, None, (bool, str)),
+    }
+
     def __init__(self, parent_window):
-        super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
+        super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         self.parent_window = parent_window
 
         self.button_select_files = Gtk.Button(label="Select files")
         self.button_select_folders = Gtk.Button(label="Select folders")
 
         self.button_select_files.connect(
-            "clicked", lambda btn: self.open_dialog(target_type="files")
+            "clicked", lambda btn: self.open_selector(target_type="files")
         )
         self.button_select_folders.connect(
-            "clicked", lambda btn: self.open_dialog(target_type="folders")
+            "clicked", lambda btn: self.open_selector(target_type="folders")
         )
 
         self.append(self.button_select_files)
         self.append(self.button_select_folders)
 
-    def open_dialog(self, target_type):
+    def open_selector(self, target_type):
         def on_selection_complete(dialog, result):
             try:
                 if target_type == "files":
@@ -31,14 +35,16 @@ class TargetSelector(Gtk.Box):
                     targets = []
 
                 if targets:
-                    scan_paths = [target.get_path() for target in targets]
+                    self.emit('scan-start')
 
+                    scan_paths = [target.get_path() for target in targets]
                     scan(
                         scan_paths,
-                        lambda success, message: self._on_command_result(success, message),
+                        lambda success, message: self.emit('scan-finish', success, message),
                     )
             except GLib.Error as e:
-                self._append_to_log(f"Selection error: {e.message}")
+                # TODO: implement a toast message
+                pass
 
         dialog = Gtk.FileDialog()
 
@@ -50,10 +56,3 @@ class TargetSelector(Gtk.Box):
             dialog.select_multiple_folders(
                 self.parent_window, None, on_selection_complete
             )
-
-    def _on_command_result(self, success, message):
-        prefix = "✅" if success else "❌"
-        self._append_to_log(f"{prefix} {message}")
-
-    def _append_to_log(self, message):
-        print(message)

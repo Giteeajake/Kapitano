@@ -48,6 +48,7 @@ kapitano_sources = [
   'utils/clamav.py',
   'utils/i18n.py',
   'utils/process.py',
+  'widgets/target/scan_progress_page.py',
   'widgets/target/target_selector.py',
   'widgets/study_timer.py',
   'widgets/window.py'

@@ -5,6 +5,7 @@ from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
 
 from .study_timer import StudyTimer
 from .target_selector import TargetSelector
+from .scan_progress_page import ScanProgressPage
 
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
@@ -73,15 +74,34 @@ class Window(Adw.ApplicationWindow):
         tab2 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         tab2.append(Gtk.Label(label=_(USER_DATA_DIR)))
 
-        # Create the More tab
-        tab3 = TargetSelector(parent_window=self)
+        # Create the scanner tab
+        self.scanner_view = Gtk.Stack()
+
+        target_selector = TargetSelector(self)
+        target_selector.connect('scan-start', self.__on_scan_start)
+        target_selector.connect('scan-finish', self.__on_scan_finish)
+
+        self.scanner_view.add_named(target_selector, "target_selector")
+        self.scanner_view.add_named(ScanProgressPage(), "scan_progress_page")
+
+        self.scanner_view.set_visible_child_name("target_selector")
 
         # Add tabs to the view stack
         self.view_stack.add_titled(tab1, "study", _("Study Timer"))
         self.view_stack.add_titled(tab2, "log", _("Log & Stats"))
-        self.view_stack.add_titled(tab3, "more", _("More"))
+        self.view_stack.add_titled(self.scanner_view, "scanner_view", _("scanner_view"))
 
         # Set icons for the tabs
         self.view_stack.get_page(tab1).set_icon_name("media-playback-start-symbolic")
         self.view_stack.get_page(tab2).set_icon_name("view-statistics-symbolic")
-        self.view_stack.get_page(tab3).set_icon_name("help-about-symbolic")
+        self.view_stack.get_page(self.scanner_view).set_icon_name("help-about-symbolic")
+
+    # === Malware Scanner ===
+
+    def __on_scan_start(self, widget):
+        self.scanner_view.set_visible_child_name("scan_progress_page")
+
+    def __on_scan_finish(self, widget, success, message):
+        self.scanner_view.set_visible_child_name("target_selector")
+
+        print(f"Scan finished: success={success}, message={message}")
