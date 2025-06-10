@@ -1,5 +1,4 @@
 from gi.repository import Gtk, GLib, Adw
-from .i18n import _
 
 class ScanProgressPage(Gtk.Box):
     def __init__(self, pulse_period=500, duration=10000):

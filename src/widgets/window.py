@@ -4,9 +4,9 @@ from .paths_config import WINDOW_RESOURCE_PATH, USER_DATA_DIR
 from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
 
 from .study_timer import StudyTimer
-from .target_selector import TargetSelector
+from .scan_target_selector import ScanTargetSelector
 from .scan_progress_page import ScanProgressPage
-
+from .scan_result_page import ScanResultPage
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
 class Window(Adw.ApplicationWindow):
@@ -75,16 +75,24 @@ class Window(Adw.ApplicationWindow):
         tab2.append(Gtk.Label(label=_(USER_DATA_DIR)))
 
         # Create the scanner tab
+        self.__last_infections = None
         self.scanner_view = Gtk.Stack()
 
-        target_selector = TargetSelector(self)
-        target_selector.connect('scan-start', self.__on_scan_start)
-        target_selector.connect('scan-finish', self.__on_scan_finish)
+        scan_target_selector = ScanTargetSelector(self)
+        scan_target_selector.connect('scan-start', self.__on_scan_start)
+        scan_target_selector.connect('scan-finish', self.__on_scan_finish)
 
-        self.scanner_view.add_named(target_selector, "target_selector")
-        self.scanner_view.add_named(ScanProgressPage(), "scan_progress_page")
+        scan_progress_page = ScanProgressPage()
 
-        self.scanner_view.set_visible_child_name("target_selector")
+        self.scan_result_page = ScanResultPage()
+        self.scan_result_page.connect_scan_another(self.__on_scan_result_scan_another)
+        self.scan_result_page.connect_check_infection(self.__on_scan_result_check_infection)
+
+        self.scanner_view.add_named(scan_target_selector, "scan_target_selector")
+        self.scanner_view.add_named(scan_progress_page, "scan_progress_page")
+        self.scanner_view.add_named(self.scan_result_page, "scan_result_page")
+
+        self.scanner_view.set_visible_child_name("scan_target_selector")
 
         # Add tabs to the view stack
         self.view_stack.add_titled(tab1, "study", _("Study Timer"))
@@ -101,7 +109,15 @@ class Window(Adw.ApplicationWindow):
     def __on_scan_start(self, widget):
         self.scanner_view.set_visible_child_name("scan_progress_page")
 
-    def __on_scan_finish(self, widget, success, message):
-        self.scanner_view.set_visible_child_name("target_selector")
+    def __on_scan_finish(self, widget, scan_success: bool, is_safe: bool, infections: list):
+        self.__last_infections = infections
+        self.scan_result_page.set_condition(scan_success, is_safe)
+        self.scanner_view.set_visible_child_name("scan_result_page")
 
-        print(f"Scan finished: success={success}, message={message}")
+    def __on_scan_result_scan_another(self, button):
+        self.scanner_view.set_visible_child_name("scan_target_selector")
+
+    def __on_scan_result_check_infection(self, button):
+        if self.__last_infections:
+            print(self.__last_infections)
+

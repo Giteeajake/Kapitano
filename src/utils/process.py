@@ -2,7 +2,7 @@ from gi.repository import Gio, GLib
 from .paths_config import CLAMAV_EXECUTABLES
 
 
-def report_result(callback: callable, success: bool, message: str):
+def report_result(callback: callable, success: bool, message: str) -> None:
     try:
         GLib.idle_add(callback, success, message)
     except Exception as e:
