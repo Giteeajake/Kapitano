@@ -24,7 +24,7 @@ class Window(Adw.ApplicationWindow):
         self.__setup_header_bar()
         self.__setup_toolbar_view()
         self.__add_menu_items()
-        self.__add_tabs()
+        self.__add_radar_tab()
 
     # === UI Setup Methods ===
 
@@ -59,24 +59,14 @@ class Window(Adw.ApplicationWindow):
         self.toolbar_view.add_top_bar(self.header_bar)
         self.toolbar_view.set_content(self.view_stack)
 
-    # === Menu & Tabs ===
-
     def __add_menu_items(self):
         for name, action in MENU_ITEMS:
             self.menu_section.append(name, action)
 
-    def __add_tabs(self):
-        # Create the Study Timer tab
-        tab1 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-        tab1.append(StudyTimer())
+    # === Radar ===
 
-        # Create the Log & Stats tab
-        tab2 = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
-        tab2.append(Gtk.Label(label=_(USER_DATA_DIR)))
-
-        # Create the scanner tab
-        self.__last_infections = None
-        self.scanner_view = Gtk.Stack()
+    def __add_radar_tab(self):
+        self.radar = Gtk.Stack()
 
         scan_target_selector = ScanTargetSelector(self)
         scan_target_selector.connect('scan-start', self.__on_scan_start)
@@ -85,39 +75,34 @@ class Window(Adw.ApplicationWindow):
         scan_progress_page = ScanProgressPage()
 
         self.scan_result_page = ScanResultPage()
-        self.scan_result_page.connect_scan_another(self.__on_scan_result_scan_another)
-        self.scan_result_page.connect_check_infection(self.__on_scan_result_check_infection)
+        self.scan_result_page.connect_scan_another(self.__on_radar_ping)
+        self.scan_result_page.connect_check_infection(self.__on_scan_finish_check_infection)
 
-        self.scanner_view.add_named(scan_target_selector, "scan_target_selector")
-        self.scanner_view.add_named(scan_progress_page, "scan_progress_page")
-        self.scanner_view.add_named(self.scan_result_page, "scan_result_page")
+        self.radar.add_named(scan_target_selector, "scan_target_selector")
+        self.radar.add_named(scan_progress_page, "scan_progress_page")
+        self.radar.add_named(self.scan_result_page, "scan_result_page")
 
-        self.scanner_view.set_visible_child_name("scan_target_selector")
+        self.__set_radar_to_target_selector()
 
-        # Add tabs to the view stack
-        self.view_stack.add_titled(tab1, "study", _("Study Timer"))
-        self.view_stack.add_titled(tab2, "log", _("Log & Stats"))
-        self.view_stack.add_titled(self.scanner_view, "scanner_view", _("scanner_view"))
+        # Add to the view stack
+        self.view_stack.add_titled(self.radar, "radar", _("Radar"))
+        self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
-        # Set icons for the tabs
-        self.view_stack.get_page(tab1).set_icon_name("media-playback-start-symbolic")
-        self.view_stack.get_page(tab2).set_icon_name("view-statistics-symbolic")
-        self.view_stack.get_page(self.scanner_view).set_icon_name("help-about-symbolic")
+    def __set_radar_to_target_selector(self):
+        self.radar.set_visible_child_name("scan_target_selector")
 
-    # === Malware Scanner ===
+    def __on_radar_ping(self, widget):
+        self.__set_radar_to_target_selector()
 
     def __on_scan_start(self, widget):
-        self.scanner_view.set_visible_child_name("scan_progress_page")
+        self.radar.set_visible_child_name("scan_progress_page")
 
     def __on_scan_finish(self, widget, scan_success: bool, is_safe: bool, infections: list):
         self.__last_infections = infections
         self.scan_result_page.set_condition(scan_success, is_safe)
-        self.scanner_view.set_visible_child_name("scan_result_page")
+        self.radar.set_visible_child_name("scan_result_page")
 
-    def __on_scan_result_scan_another(self, button):
-        self.scanner_view.set_visible_child_name("scan_target_selector")
-
-    def __on_scan_result_check_infection(self, button):
+    def __on_scan_finish_check_infection(self, widget):
         if self.__last_infections:
             print(self.__last_infections)
 
