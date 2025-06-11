@@ -1,0 +1,18 @@
+def parse_clamav_version(message: str) -> dict:
+    try:
+        parts = message.strip().split("/")
+        engine_version = parts[0].strip()  # "ClamAV 1.4.2"
+        db_version = parts[1].strip()      # "27664"
+        db_date = parts[2].strip()         # "Tue Jun 10 17:41:04 2025"
+
+        return {
+            "engine_version": engine_version,
+            "database_version": db_version,
+            "database_date": db_date
+        }
+    except (IndexError, AttributeError):
+        return {
+            "engine_version": "Unknown",
+            "database_version": "Unknown",
+            "database_date": "Unknown"
+        }

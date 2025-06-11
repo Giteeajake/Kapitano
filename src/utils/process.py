@@ -33,13 +33,9 @@ def run_async_process(command_args: list[str], callback: callable):
             success, out_bytes, err_bytes = proc.communicate_finish(res)
             try:
                 if success:
-                    message = (
-                        out_bytes.get_data().decode().strip() if out_bytes else ""
-                    )
+                    message = out_bytes.get_data().decode().strip() if out_bytes else ""
                 else:
-                    message = (
-                        err_bytes.get_data().decode().strip() if err_bytes else ""
-                    )
+                    message = err_bytes.get_data().decode().strip() if err_bytes else ""
             except UnicodeDecodeError:
                 message = "Output is binary"
 
@@ -55,4 +51,3 @@ def run_async_process(command_args: list[str], callback: callable):
             report_result(callback, False, e.message)
 
     proc.wait_async(None, on_wait)
-

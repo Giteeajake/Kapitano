@@ -45,13 +45,19 @@ kapitano_sources = [
   'config/paths_config.py',
   'config/ui_config.py',
   'dialogues/about_dialog.py',
+  'stores/logbook_store.py',
   'utils/clamav.py',
   'utils/i18n.py',
   'utils/process.py',
-  'widgets/radar/scan_progress_page.py',
+  'widgets/base/base_status_page.py',
+  'widgets/base/conditional_stack.py',
+  'widgets/base/progress_page.py',
+  'widgets/bridge/bridge.py',
+  'widgets/logbook/logbook.py',
+  'widgets/radar/radar.py',
   'widgets/radar/scan_result_page.py',
   'widgets/radar/scan_target_selector.py',
-  'widgets/study_timer.py',
+  'widgets/update/update.py',
   'widgets/window.py'
 ]
 

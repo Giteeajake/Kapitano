@@ -1,6 +1,7 @@
 from gi.repository import Gtk, GLib, Adw
 
-class ScanProgressPage(Gtk.Box):
+
+class ProgressPage(Gtk.Box):
     def __init__(self, pulse_period=500, duration=10000):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         self.set_halign(Gtk.Align.CENTER)
@@ -31,4 +32,3 @@ class ScanProgressPage(Gtk.Box):
             GLib.source_remove(self._timeout_id)
             self._timeout_id = None
         self.bar.set_fraction(0.0)
-

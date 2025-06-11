@@ -1,21 +1,21 @@
-from .paths_config import CLAMAV_DATABASE_DIR
+from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
 from .process import report_result, run_async_process
 
 
-def scan(target: list[str], callback: callable) -> None:
+def scan_for_malware(target: list[str], callback: callable) -> None:
     if not target:
         report_result(callback, False, "No files to scan")
         return
 
     command_args = [
         "clamscan",
-        "--no-summary", # Disable summary at end of scanning
-        "-i", # Only print infected files
-        "-r", # Scan subdirectories recursively
-        "-d", # Load virus database from sandbox
-        CLAMAV_DATABASE_DIR
+        "--no-summary",  # Disable summary at end of scanning
+        "-i",  # Only print infected files
+        "-r",  # Scan subdirectories recursively
+        "-d",  # Load virus database from sandbox
+        CLAMAV_DATABASE_DIR,
     ]
-    command_args += target
+    command_args += target  # Targets to scan
 
     run_async_process(command_args, callback)
 
@@ -25,9 +25,56 @@ def extract_infections_from_scan_result(message: str) -> list:
     for line in message.strip().splitlines():
         if line.endswith("FOUND"):
             filepath, virus = line.rsplit(":", 1)
-            infections.append({
-                "file": filepath.strip(),
-                "signature": virus.replace("FOUND", "").strip()
-            })
+            infections.append(
+                {
+                    "file": filepath.strip(),
+                    "signature": virus.replace("FOUND", "").strip(),
+                }
+            )
 
     return infections
+
+
+def __extract_clamav_version_info(message: str) -> dict:
+    result = {"engine": "Unknown", "db_version": "Unknown", "db_date": "Unknown"}
+
+    try:
+        parts = message.strip().split("/")
+        if len(parts) > 0:
+            result["engine"] = parts[0].strip()
+        if len(parts) > 1:
+            result["db_version"] = parts[1].strip()
+        if len(parts) > 2:
+            result["db_date"] = parts[2].strip()
+    except AttributeError:
+        pass
+
+    return result
+
+
+def get_clamav_version(on_ready: callable) -> None:
+    command_args = ["clamscan", "-d", CLAMAV_DATABASE_DIR, "--version"]
+
+    def handle_result(success: bool, message: str):
+        if not success:
+            message = ""  # Make version info unknown
+        version_info = __extract_clamav_version_info(message)
+        on_ready(version_info)
+
+    run_async_process(command_args, handle_result)
+
+
+def update_malware_definitions(on_ready: callable) -> None:
+    command_args = ["freshclam", f"--config-file={CLAMAV_FRESHCLAM_CONFIG_PATH}"]
+
+    def handle_result(success: bool, message: str):
+        on_ready(success, message)
+
+    run_async_process(command_args, handle_result)
+
+
+def is_ready_to_scan(version_info: dict) -> bool:
+    return all(
+        version_info.get(key) != "Unknown"
+        for key in ("engine", "db_version", "db_date")
+    )

@@ -1,0 +1,63 @@
+from gi.repository import Gtk, GLib
+from .i18n import _
+from .conditional_stack import ConditionalStack
+from .base_status_page import BaseStatusPage
+from .progress_page import ProgressPage
+from .clamav import get_clamav_version, update_malware_definitions
+
+
+class Update(Gtk.Box):
+    def __init__(self):
+        super().__init__(orientation=Gtk.Orientation.VERTICAL)
+        self.set_hexpand(True)
+        self.set_vexpand(True)
+
+        self.stack = ConditionalStack()
+        self.append(self.stack)
+
+        self.__create_status_view()
+        self.__create_progress_view()
+
+        self.stack.set_state("status")
+
+        GLib.idle_add(self.__load_clamav_version_info)
+
+    def __create_status_view(self):
+        self.status_page = BaseStatusPage()
+
+        self.update_button = Gtk.Button(label=_("Check for Updates"))
+        self.update_button.connect("clicked", self.__on_update_clicked)
+        self.status_page.add_button(self.update_button, suggested=True)
+
+        self.stack.add_view("status", self.status_page)
+
+    def __create_progress_view(self):
+        self.progress_page = ProgressPage()
+        self.stack.add_view("progress", self.progress_page)
+
+    def __load_clamav_version_info(self):
+        get_clamav_version(self.__on_version_info_ready)
+        return False  # only run once
+
+    def __on_version_info_ready(self, version_info: dict):
+        self.status_page.set_status(
+            version_info["engine"],
+            version_info["db_date"],
+            "security-high-symbolic",
+        )
+
+    def __on_update_clicked(self, button):
+        self.stack.set_state("progress")
+        update_malware_definitions(self.__on_update_finished)
+
+    def __on_update_finished(self, success: bool, message: str):
+        self.stack.set_state("status")
+
+        if success:
+            self.__load_clamav_version_info()
+        else:
+            self.status_page.set_status(
+                _("Logistics Failure"),
+                _("Unable to refresh malware definitions!"),
+                "computer-fail-symbolic",
+            )

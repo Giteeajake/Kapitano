@@ -1,12 +1,13 @@
 from gi.repository import Adw, Gtk, Gio
-from .constellation_view import ConstellationView
+from .i18n import _
 from .paths_config import WINDOW_RESOURCE_PATH, USER_DATA_DIR
 from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
 
-from .study_timer import StudyTimer
-from .scan_target_selector import ScanTargetSelector
-from .scan_progress_page import ScanProgressPage
-from .scan_result_page import ScanResultPage
+from .radar import Radar
+from .logbook import Logbook
+from .update import Update
+from .bridge import Bridge  # TODO: limit to developers
+
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
 class Window(Adw.ApplicationWindow):
@@ -25,8 +26,9 @@ class Window(Adw.ApplicationWindow):
         self.__setup_toolbar_view()
         self.__add_menu_items()
         self.__add_radar_tab()
-
-    # === UI Setup Methods ===
+        self.__add_logbook_tab()
+        self.__add_update_tab()
+        self.__add_bridge_tab()
 
     def __setup_title(self):
         self.set_title(APP_NAME)
@@ -63,46 +65,26 @@ class Window(Adw.ApplicationWindow):
         for name, action in MENU_ITEMS:
             self.menu_section.append(name, action)
 
-    # === Radar ===
-
     def __add_radar_tab(self):
-        self.radar = Gtk.Stack()
-
-        scan_target_selector = ScanTargetSelector(self)
-        scan_target_selector.connect('scan-start', self.__on_scan_start)
-        scan_target_selector.connect('scan-finish', self.__on_scan_finish)
-
-        scan_progress_page = ScanProgressPage()
-
-        self.scan_result_page = ScanResultPage()
-        self.scan_result_page.connect_scan_another(self.__on_radar_ping)
-        self.scan_result_page.connect_check_infection(self.__on_scan_finish_check_infection)
-
-        self.radar.add_named(scan_target_selector, "scan_target_selector")
-        self.radar.add_named(scan_progress_page, "scan_progress_page")
-        self.radar.add_named(self.scan_result_page, "scan_result_page")
-
-        self.__set_radar_to_target_selector()
-
-        # Add to the view stack
+        self.radar = Radar(window=self)
         self.view_stack.add_titled(self.radar, "radar", _("Radar"))
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
-    def __set_radar_to_target_selector(self):
-        self.radar.set_visible_child_name("scan_target_selector")
+    def __add_logbook_tab(self):
+        self.logbook = Logbook()
+        self.view_stack.add_titled(self.logbook, "logbook", _("Logbook"))
+        self.view_stack.get_page(self.logbook).set_icon_name(
+            "view-list-bullet-symbolic"
+        )
 
-    def __on_radar_ping(self, widget):
-        self.__set_radar_to_target_selector()
+    def __add_update_tab(self):
+        self.update = Update()
+        self.view_stack.add_titled(self.update, "update", _("Update"))
+        self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
 
-    def __on_scan_start(self, widget):
-        self.radar.set_visible_child_name("scan_progress_page")
-
-    def __on_scan_finish(self, widget, scan_success: bool, is_safe: bool, infections: list):
-        self.__last_infections = infections
-        self.scan_result_page.set_condition(scan_success, is_safe)
-        self.radar.set_visible_child_name("scan_result_page")
-
-    def __on_scan_finish_check_infection(self, widget):
-        if self.__last_infections:
-            print(self.__last_infections)
-
+    def __add_bridge_tab(self):
+        self.bridge = Bridge()
+        self.view_stack.add_titled(self.bridge, "bridge", _("Bridge"))
+        self.view_stack.get_page(self.bridge).set_icon_name(
+            "utilities-terminal-symbolic"
+        )

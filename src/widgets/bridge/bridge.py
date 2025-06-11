@@ -7,7 +7,7 @@ gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib
 
 
-class StudyTimer(Gtk.Box):
+class Bridge(Gtk.Box):
     def __init__(self):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         self.set_hexpand(True)
@@ -33,7 +33,9 @@ class StudyTimer(Gtk.Box):
         self.entry.connect("activate", self.on_command_entered)
         self.append(self.entry)
 
-        self.print_text("Mock Terminal: Type commands and press Enter.\n\n")
+        self.print_text(
+            "Awaiting officer commands. Type your orders and press Enter.\n\n"
+        )
 
         self.progress_id = None  # GLib timeout ID for %
 
@@ -54,7 +56,7 @@ class StudyTimer(Gtk.Box):
     def run_async_command(self, command):
         try:
             (pid, stdin_fd, stdout_fd, stderr_fd) = GLib.spawn_async(
-                argv=["/bin/bash", "-c", command],
+                argv=["/bin/sh", "-c", command],
                 flags=GLib.SpawnFlags.DO_NOT_REAP_CHILD | GLib.SpawnFlags.SEARCH_PATH,
                 standard_output=True,
                 standard_error=True,
