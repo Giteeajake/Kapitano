@@ -13,3 +13,4 @@ CLAMAV_DATABASE_DIR = os.path.join(USER_DATA_DIR, "clamav")
 CLAMAV_FRESHCLAM_CONFIG_PATH = os.path.join(USER_DATA_DIR, "freshclam.conf")
 
 LOGBOOK_DB_PATH = os.path.join(USER_DATA_DIR, "logbook.db")
+PREFERENCES_PATH = os.path.join(USER_DATA_DIR, "preferences.ini")

@@ -1,24 +1,22 @@
 import os
-from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
-
-DEFAULT_FRESHCLAM_CONFIG = {
-    "DatabaseMirror": "database.clamav.net",
-    "DatabaseDirectory": CLAMAV_DATABASE_DIR,
-}
+import tempfile
+import shutil
+from .paths_config import CLAMAV_FRESHCLAM_CONFIG_PATH
+from .stores_config import DEFAULT_FRESHCLAM_CONFIG
 
 
 def __initialize_freshclam_config():
     if not os.path.exists(CLAMAV_FRESHCLAM_CONFIG_PATH):
-        __write_config(DEFAULT_FRESHCLAM_CONFIG)
+        __write_config_atomic(DEFAULT_FRESHCLAM_CONFIG)
 
 
 def __read_config() -> dict:
     config = {}
 
     if not os.path.exists(CLAMAV_FRESHCLAM_CONFIG_PATH):
-        return config
+        __initialize_freshclam_config()
 
-    with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "r") as f:
+    with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "r", encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if not line or line.startswith("#"):
@@ -31,19 +29,20 @@ def __read_config() -> dict:
     return config
 
 
-def __write_config(config: dict):
-    with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "w") as f:
+def __write_config_atomic(config: dict):
+    """Write config atomically to prevent corruption."""
+    dir_name = os.path.dirname(CLAMAV_FRESHCLAM_CONFIG_PATH)
+    with tempfile.NamedTemporaryFile(
+        "w", dir=dir_name, delete=False, encoding="utf-8"
+    ) as tmpfile:
         for key, value in config.items():
-            f.write(f"{key} {value}\n")
+            tmpfile.write(f"{key} {value}\n")
+        temp_path = tmpfile.name
+    shutil.move(temp_path, CLAMAV_FRESHCLAM_CONFIG_PATH)
 
 
 def load_freshclam_config():
-    """
-    Triggers initialization of the freshclam configuration file.
-
-    Calling it ensures that the module is imported, which will automatically create
-    the freshclam.conf file with default values if it does not already exist.
-    """
+    """Ensure the freshclam configuration is initialized (no-op)."""
     pass
 
 
@@ -55,20 +54,15 @@ def get_freshclam_config(key: str) -> str | None:
 def set_freshclam_config(key: str, value: str):
     config = __read_config()
     config[key] = value
-    __write_config(config)
+    __write_config_atomic(config)
 
 
-def delete_freshclam_config_by_key(key: str):
+def delete_freshclam_config(key: str):
     config = __read_config()
     if key in config:
         del config[key]
-        __write_config(config)
-
-
-def list_freshclam_keys() -> list:
-    return list(__read_config().keys())
+        __write_config_atomic(config)
 
 
 # Auto-create config on import
 __initialize_freshclam_config()
-

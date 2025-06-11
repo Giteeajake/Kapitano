@@ -29,6 +29,8 @@ class Window(Adw.ApplicationWindow):
         self.__add_logbook_tab()
         self.__add_update_tab()
 
+        self.__add_test_tab()
+
     def __setup_title(self):
         self.set_title(APP_NAME)
 
@@ -82,6 +84,22 @@ class Window(Adw.ApplicationWindow):
         self.view_stack.add_titled(self.update, "update", _("Update"))
         self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
 
-
     def __on_hostile_contact(self, widget):
         self.logbook.reload()
+
+    def __add_test_tab(self):
+
+        from .preferences_store import (
+            list_preferences_keys,
+            get_preference_int,
+            set_preference_int,
+            delete_preference,
+        )
+
+        set_preference_int("languages", "old", 6783924794287549090803)
+        # delete_preference("languages", "old")
+        label = get_preference_int("languages", "old")
+        # label = "a"
+
+        self.test = Gtk.Label(label=label)
+        self.view_stack.add_titled(self.test, "test", _("test"))

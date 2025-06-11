@@ -1,20 +1,21 @@
-from gi.repository import Gtk, Adw
+from gi.repository import Adw
+
+
+def _add_row(group, title, subtitle):
+    row = Adw.ActionRow()
+    row.set_title(title)
+    row.set_subtitle(subtitle)
+    group.add(row)
 
 
 class ReportGroup(Adw.PreferencesGroup):
     def __init__(self, log_entry):
         super().__init__()
 
-        def add_row(title, subtitle):
-            row = Adw.ActionRow.new()
-            row.set_title(title)
-            row.set_subtitle(subtitle)
-            self.add(row)
-
-        add_row("Date", log_entry["timestamp"])
-        add_row("Hostiles Detected", str(log_entry["hostile_count"]))
-        add_row("Duration", log_entry.get("duration") or "Unknown")
-        add_row("Engine", self.format_engine_info(log_entry))
+        _add_row(self, "Date", log_entry["timestamp"])
+        _add_row(self, "Hostiles Detected", str(log_entry["hostile_count"]))
+        _add_row(self, "Duration", log_entry.get("duration") or "Unknown")
+        _add_row(self, "Engine", self.format_engine_info(log_entry))
 
     def format_engine_info(self, log_entry):
         parts = []
@@ -29,11 +30,7 @@ class HostilesGroup(Adw.PreferencesGroup):
     def __init__(self, hostile_list):
         super().__init__()
         for hostile in hostile_list:
-            row = Adw.ActionRow()
-            row.set_title(hostile["signature"])
-            row.set_subtitle(hostile["file"])
-            row.set_activatable(True)
-            self.add(row)
+            _add_row(self, hostile["signature"], hostile["file"])
 
 
 class HostilesPage(Adw.PreferencesPage):
