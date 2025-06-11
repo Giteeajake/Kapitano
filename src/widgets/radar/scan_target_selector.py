@@ -71,4 +71,3 @@ class ScanTargetSelector(BaseStatusPage):
             dialog.open_multiple(self.window, None, on_selection_complete)
         elif target_type == "folders":
             dialog.select_multiple_folders(self.window, None, on_selection_complete)
-

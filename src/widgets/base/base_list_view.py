@@ -65,12 +65,58 @@ class BaseListView(Gtk.Box):
     def clear(self):
         self.listbox.remove_all()
 
-    def add_row(self, row: Gtk.Widget):
-        self.listbox.append(row)
-
     def set_filter_func(self, func):
         self.listbox.set_filter_func(func)
 
     def set_sort_func(self, func):
         self.listbox.set_sort_func(func)
 
+    def create_button(
+        self,
+        icon_name: str,
+        tooltip: str = "",
+        on_click: callable = None,
+        data: object = None,
+        halign: Gtk.Align = Gtk.Align.END,
+        css_classes: list[str] = ["flat"],
+    ) -> Gtk.Button:
+        button = Gtk.Button.new_from_icon_name(icon_name)
+        button.set_tooltip_text(tooltip)
+        button.set_halign(halign)
+
+        for cls in css_classes:
+            button.add_css_class(cls)
+
+        if on_click and data:
+            button.connect("clicked", on_click, data)
+
+        return button
+
+    def add_row(
+        self,
+        title: str,
+        subtitle: str = "",
+        entry: object = None,
+        activatable: bool = True,
+        selectable: bool = True,
+        suffix_icon_name: str = "window-close-symbolic",
+        suffix_tooltip: str = _("Delete"),
+        on_suffix_button_click: callable = None,
+    ):
+        row = Adw.ActionRow(title=title, subtitle=subtitle)
+        row.set_activatable(activatable)
+        row.set_selectable(selectable)
+
+        if entry:
+            row.entry = entry
+
+        if suffix_icon_name and suffix_tooltip and on_suffix_button_click:
+            button = self.create_button(
+                icon_name=suffix_icon_name,
+                tooltip=suffix_tooltip,
+                on_click=on_suffix_button_click,
+                data=row,
+            )
+            row.add_suffix(button)
+
+        self.listbox.append(row)

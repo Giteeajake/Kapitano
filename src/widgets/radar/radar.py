@@ -1,5 +1,5 @@
 from datetime import datetime
-from gi.repository import Gtk, GLib
+from gi.repository import Gtk, GLib, GObject
 from .conditional_stack import ConditionalStack
 from .progress_page import ProgressPage
 from .scan_target_selector import ScanTargetSelector
@@ -10,6 +10,10 @@ from .logbook_store import add_logbook_entry, get_logbook_entries
 
 
 class Radar(Gtk.Box):
+    __gsignals__ = {
+        "hostile-contact": (GObject.SIGNAL_RUN_FIRST, None, ()),
+    }
+
     def __init__(self, application, window):
         super().__init__(orientation=Gtk.Orientation.VERTICAL)
         self.application = application
@@ -84,11 +88,13 @@ class Radar(Gtk.Box):
                 duration=duration,
             )
 
+            # Refresh logbook to include fresh entry
+            self.emit("hostile-contact")
+
         self.scan_result_page.set_condition(
             scan_possible=True, scan_success=scan_success, is_safe=is_safe
         )
         self.stack.set_state("scan_result_page")
-
 
     def __on_scan_finish_identify_threat(self, widget):
         last_logbook_entry = get_logbook_entries(limit=1)[0]

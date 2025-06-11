@@ -64,4 +64,3 @@ class LogbookEntryDialog(Adw.PreferencesWindow):
             self.add(HostilesPage(hostile_list))
 
         self.add(ReportPage(log_entry))
-

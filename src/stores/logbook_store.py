@@ -7,7 +7,9 @@ from .paths_config import LOGBOOK_DB_PATH
 
 
 def __connect():
-    return sqlite3.connect(LOGBOOK_DB_PATH)
+    conn = sqlite3.connect(LOGBOOK_DB_PATH)
+    conn.row_factory = sqlite3.Row
+    return conn
 
 
 def __initialize_logbook_db():
@@ -30,12 +32,25 @@ def __initialize_logbook_db():
                 )
                 """
             )
+            cursor.execute(
+                """
+                CREATE INDEX IF NOT EXISTS idx_logbook_timestamp
+                ON logbook(timestamp)
+                """
+            )
             conn.commit()
 
 
-def _delete_logbook_db():
+def __eradicate_logbook_db():
     if os.path.exists(LOGBOOK_DB_PATH):
         os.remove(LOGBOOK_DB_PATH)
+
+
+def clear_logbook():
+    with __connect() as conn:
+        cursor = conn.cursor()
+        cursor.execute("DELETE FROM logbook")
+        conn.commit()
 
 
 def add_logbook_entry(
@@ -81,7 +96,7 @@ def get_logbook_entries(limit: int = 10) -> List[Dict]:
         cursor = conn.cursor()
         cursor.execute(
             """
-            SELECT timestamp, hostile_count, hostile_list, scan_target,
+            SELECT id, timestamp, hostile_count, hostile_list, scan_target,
                    engine, db_version, db_date, duration, notes
             FROM logbook
             ORDER BY timestamp DESC
@@ -93,27 +108,33 @@ def get_logbook_entries(limit: int = 10) -> List[Dict]:
 
     entries = []
     for row in rows:
-        entries.append({
-            "timestamp": datetime.fromisoformat(row[0]).strftime("%c"),
-            "hostile_count": row[1],
-            "hostile_list": json.loads(row[2]) if row[2] else None,
-            "scan_target": row[3],  # TODO: Reserved for future implementation
-            "engine": row[4],
-            "db_version": row[5],
-            "db_date": row[6],
-            "duration": str(timedelta(seconds=row[7])),
-            "notes": row[8],  # TODO: Reserved for future implementation
-        })
+        entries.append(
+            {
+                "id": row["id"],
+                "timestamp": datetime.fromisoformat(row["timestamp"]).strftime("%c"),
+                "hostile_count": row["hostile_count"],
+                "hostile_list": (
+                    json.loads(row["hostile_list"]) if row["hostile_list"] else None
+                ),
+                "scan_target": row["scan_target"],
+                "engine": row["engine"],
+                "db_version": row["db_version"],
+                "db_date": row["db_date"],
+                "duration": (
+                    str(timedelta(seconds=row["duration"])) if row["duration"] else None
+                ),
+                "notes": row["notes"],
+            }
+        )
     return entries
 
 
-def clear_logbook():
+def delete_logbook_entry(entry_id: int):
     with __connect() as conn:
         cursor = conn.cursor()
-        cursor.execute("DELETE FROM logbook")
+        cursor.execute("DELETE FROM logbook WHERE id = ?", (entry_id,))
         conn.commit()
 
 
 # Automatically initialize DB when imported
 __initialize_logbook_db()
-

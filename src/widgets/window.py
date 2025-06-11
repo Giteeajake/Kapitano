@@ -68,6 +68,7 @@ class Window(Adw.ApplicationWindow):
 
     def __add_radar_tab(self):
         self.radar = Radar(application=self.application, window=self)
+        self.radar.connect("hostile-contact", self.__on_hostile_contact)
         self.view_stack.add_titled(self.radar, "radar", _("Radar"))
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
@@ -89,3 +90,6 @@ class Window(Adw.ApplicationWindow):
         self.view_stack.get_page(self.bridge).set_icon_name(
             "utilities-terminal-symbolic"
         )
+
+    def __on_hostile_contact(self, widget):
+        self.logbook.reload()
