@@ -53,7 +53,6 @@ kapitano_sources = [
   'widgets/base/base_status_page.py',
   'widgets/base/conditional_stack.py',
   'widgets/base/progress_page.py',
-  'widgets/bridge/bridge.py',
   'widgets/dialogues/about_dialog.py',
   'widgets/dialogues/logbook_entry_dialog.py',
   'widgets/logbook/logbook.py',

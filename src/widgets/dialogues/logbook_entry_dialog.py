@@ -32,7 +32,7 @@ class HostilesGroup(Adw.PreferencesGroup):
             row = Adw.ActionRow()
             row.set_title(hostile["signature"])
             row.set_subtitle(hostile["file"])
-            row.set_selectable(True)
+            row.set_activatable(True)
             self.add(row)
 
 

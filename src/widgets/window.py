@@ -6,7 +6,6 @@ from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
 from .radar import Radar
 from .logbook import Logbook
 from .update import Update
-from .bridge import Bridge  # TODO: limit to developers
 
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
@@ -29,7 +28,6 @@ class Window(Adw.ApplicationWindow):
         self.__add_radar_tab()
         self.__add_logbook_tab()
         self.__add_update_tab()
-        self.__add_bridge_tab()
 
     def __setup_title(self):
         self.set_title(APP_NAME)
@@ -84,12 +82,6 @@ class Window(Adw.ApplicationWindow):
         self.view_stack.add_titled(self.update, "update", _("Update"))
         self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
 
-    def __add_bridge_tab(self):
-        self.bridge = Bridge()
-        self.view_stack.add_titled(self.bridge, "bridge", _("Bridge"))
-        self.view_stack.get_page(self.bridge).set_icon_name(
-            "utilities-terminal-symbolic"
-        )
 
     def __on_hostile_contact(self, widget):
         self.logbook.reload()
