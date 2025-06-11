@@ -40,10 +40,13 @@ class Update(Gtk.Box):
         return False  # only run once
 
     def __on_version_info_ready(self, version_info: dict):
+        db_date = version_info["db_date"]
+        is_db_ready = db_date != "Unknown"
+
         self.status_page.set_status(
             version_info["engine"],
-            version_info["db_date"],
-            "security-high-symbolic",
+            db_date if is_db_ready else "",
+            "security-high-symbolic" if is_db_ready else "security-low-symbolic",
         )
 
     def __on_update_clicked(self, button):

@@ -76,7 +76,7 @@ class Window(Adw.ApplicationWindow):
         self.logbook = Logbook(application=self.application)
         self.view_stack.add_titled(self.logbook, "logbook", _("Logbook"))
         self.view_stack.get_page(self.logbook).set_icon_name(
-            "view-list-bullet-symbolic"
+            "x-office-calendar-symbolic"
         )
 
     def __add_update_tab(self):

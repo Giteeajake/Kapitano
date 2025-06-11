@@ -44,6 +44,7 @@ kapitano_sources = [
   'config/app_config.py',
   'config/paths_config.py',
   'config/ui_config.py',
+  'stores/freshclam_config_store.py',
   'stores/logbook_store.py',
   'utils/clamav.py',
   'utils/i18n.py',

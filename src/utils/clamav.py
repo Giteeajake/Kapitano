@@ -1,5 +1,9 @@
 from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
 from .process import report_result, run_async_process
+from .freshclam_config_store import load_freshclam_config
+
+# Ensure the config file exists before any of the methods that rely on it
+load_freshclam_config()
 
 
 def scan_for_malware(target: list[str], callback: callable) -> None:
