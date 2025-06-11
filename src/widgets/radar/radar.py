@@ -1,18 +1,23 @@
+from datetime import datetime
 from gi.repository import Gtk, GLib
 from .conditional_stack import ConditionalStack
 from .progress_page import ProgressPage
 from .scan_target_selector import ScanTargetSelector
 from .scan_result_page import ScanResultPage
+from .logbook_entry_dialog import LogbookEntryDialog
 from .clamav import get_clamav_version, is_ready_to_scan
+from .logbook_store import add_logbook_entry, get_logbook_entries
 
 
 class Radar(Gtk.Box):
-    def __init__(self, window):
+    def __init__(self, application, window):
         super().__init__(orientation=Gtk.Orientation.VERTICAL)
+        self.application = application
         self.set_hexpand(True)
         self.set_vexpand(True)
 
-        self.__last_infections = None
+        self.__scan_start_time = None
+        self.__last_clamav_version_info = None
 
         self.stack = ConditionalStack()
 
@@ -25,8 +30,8 @@ class Radar(Gtk.Box):
 
         self.scan_result_page = ScanResultPage()
         self.scan_result_page.connect_scan_another(self.__on_radar_ping)
-        self.scan_result_page.connect_check_infection(
-            self.__on_scan_finish_check_infection
+        self.scan_result_page.connect_identify_threat(
+            self.__on_scan_finish_identify_threat
         )
         self.scan_result_page.connect_recheck_readiness(self.__on_recheck_readiness)
 
@@ -40,6 +45,7 @@ class Radar(Gtk.Box):
 
     def __on_version_info_ready(self, version_info: dict):
         if is_ready_to_scan(version_info):
+            self.__last_clamav_version_info = version_info
             self.stack.set_state("scan_target_selector")
         else:
             self.scan_result_page.set_condition(scan_possible=False)
@@ -58,17 +64,33 @@ class Radar(Gtk.Box):
         self.stack.set_state("scan_target_selector")
 
     def __on_scan_start(self, widget):
+        self.__scan_start_time = datetime.now()
         self.stack.set_state("progress_page")
 
     def __on_scan_finish(
         self, widget, scan_success: bool, is_safe: bool, infections: list
     ):
-        self.__last_infections = infections
+        if not is_safe:
+            duration = None
+            if self.__scan_start_time:
+                duration = (datetime.now() - self.__scan_start_time).total_seconds()
+
+            add_logbook_entry(
+                hostile_count=len(infections),
+                hostile_list=infections,
+                engine=self.__last_clamav_version_info["engine"],
+                db_version=self.__last_clamav_version_info["db_version"],
+                db_date=self.__last_clamav_version_info["db_date"],
+                duration=duration,
+            )
+
         self.scan_result_page.set_condition(
             scan_possible=True, scan_success=scan_success, is_safe=is_safe
         )
         self.stack.set_state("scan_result_page")
 
-    def __on_scan_finish_check_infection(self, widget):
-        if self.__last_infections:
-            print(self.__last_infections)
+
+    def __on_scan_finish_identify_threat(self, widget):
+        last_logbook_entry = get_logbook_entries(limit=1)[0]
+        dialog = LogbookEntryDialog(self.application, last_logbook_entry)
+        dialog.present()

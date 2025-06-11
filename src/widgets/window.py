@@ -17,6 +17,7 @@ class Window(Adw.ApplicationWindow):
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
+        self.application = self.get_application()
 
         self.__setup_title()
         self.__setup_view_stack()
@@ -66,12 +67,12 @@ class Window(Adw.ApplicationWindow):
             self.menu_section.append(name, action)
 
     def __add_radar_tab(self):
-        self.radar = Radar(window=self)
+        self.radar = Radar(application=self.application, window=self)
         self.view_stack.add_titled(self.radar, "radar", _("Radar"))
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
     def __add_logbook_tab(self):
-        self.logbook = Logbook()
+        self.logbook = Logbook(application=self.application)
         self.view_stack.add_titled(self.logbook, "logbook", _("Logbook"))
         self.view_stack.get_page(self.logbook).set_icon_name(
             "view-list-bullet-symbolic"

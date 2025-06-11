@@ -11,3 +11,5 @@ USER_DATA_DIR = GLib.get_user_data_dir()
 CLAMAV_EXECUTABLES = ("freshclam", "clamscan")
 CLAMAV_DATABASE_DIR = os.path.join(USER_DATA_DIR, "clamav")
 CLAMAV_FRESHCLAM_CONFIG_PATH = os.path.join(USER_DATA_DIR, "freshclam.conf")
+
+LOGBOOK_DB_PATH = os.path.join(USER_DATA_DIR, "logbook.db")

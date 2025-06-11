@@ -1,0 +1,76 @@
+from gi.repository import Gtk, GObject, Adw
+from .i18n import _
+from .base_status_page import BaseStatusPage
+from .conditional_stack import ConditionalStack
+
+
+class BaseListView(Gtk.Box):
+    __gtype_name__ = "BaseListView"
+    __gsignals__ = {
+        "row-activated": (GObject.SignalFlags.RUN_FIRST, None, (Gtk.ListBoxRow,))
+    }
+
+    def __init__(self):
+        super().__init__(orientation=Gtk.Orientation.VERTICAL)
+        self.set_hexpand(True)
+        self.set_vexpand(True)
+
+        self.stack = ConditionalStack()
+        self.append(self.stack)
+
+        self.__create_list_container()
+        self.__create_default_empty_status()
+
+        self.stack.add_view("list", self.scroll)
+        self.stack.add_view("empty", self.empty_status)
+
+    def __create_list_container(self):
+        self.scroll = Gtk.ScrolledWindow()
+        self.scroll.set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC)
+
+        self.container = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        self.container.set_margin_top(12)
+        self.container.set_margin_bottom(12)
+        self.container.set_margin_start(30)
+        self.container.set_margin_end(30)
+
+        self.listbox = Gtk.ListBox()
+        self.listbox.add_css_class("boxed-list")
+        self.listbox.set_selection_mode(Gtk.SelectionMode.NONE)
+        self.listbox.connect("row-activated", self.__on_row_activated)
+
+        self.container.append(self.listbox)
+        self.scroll.set_child(self.container)
+
+    def __create_default_empty_status(self):
+        self.empty_status = BaseStatusPage()
+        self.empty_status.set_status(
+            _("No items found"),
+            _("There are no entries to show."),
+            "dialog-warning-symbolic",
+        )
+
+    def set_empty_status(self, title: str, subtitle: str, icon_name: str):
+        self.empty_status.set_status(title, subtitle, icon_name)
+
+    def __on_row_activated(self, listbox, row):
+        self.emit("row-activated", row)
+
+    def show_empty(self):
+        self.stack.set_state("empty")
+
+    def show_list(self):
+        self.stack.set_state("list")
+
+    def clear(self):
+        self.listbox.remove_all()
+
+    def add_row(self, row: Gtk.Widget):
+        self.listbox.append(row)
+
+    def set_filter_func(self, func):
+        self.listbox.set_filter_func(func)
+
+    def set_sort_func(self, func):
+        self.listbox.set_sort_func(func)
+

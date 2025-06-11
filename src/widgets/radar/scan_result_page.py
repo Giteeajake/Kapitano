@@ -8,7 +8,7 @@ class ScanResultPage(BaseStatusPage):
         super().__init__()
 
         self.scan_another_button = Gtk.Button(label=_("Scan Another"))
-        self.check_infection_button = Gtk.Button(label=_("Check Infection"))
+        self.identify_threat_button = Gtk.Button(label=_("Identify Threat"))
         self.recheck_readiness_button = Gtk.Button(label=_("Recheck Readiness"))
 
     def set_condition(
@@ -29,7 +29,7 @@ class ScanResultPage(BaseStatusPage):
                         "face-cool-symbolic",
                     )
                 else:
-                    self.add_button(self.check_infection_button, destructive=True)
+                    self.add_button(self.identify_threat_button, destructive=True)
                     self.set_status(
                         _("Hostile Contact"),
                         _("Battle stations, prepare to engage!"),
@@ -52,8 +52,8 @@ class ScanResultPage(BaseStatusPage):
     def connect_scan_another(self, callback):
         self.scan_another_button.connect("clicked", callback)
 
-    def connect_check_infection(self, callback):
-        self.check_infection_button.connect("clicked", callback)
+    def connect_identify_threat(self, callback):
+        self.identify_threat_button.connect("clicked", callback)
 
     def connect_recheck_readiness(self, callback):
         self.recheck_readiness_button.connect("clicked", callback)

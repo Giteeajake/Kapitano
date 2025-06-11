@@ -1,4 +1,4 @@
-from gi.repository import Gtk, GLib, GObject
+from gi.repository import Gtk, Gdk, Gio, GLib, GObject
 from .base_status_page import BaseStatusPage
 from .clamav import scan_for_malware, extract_infections_from_scan_result
 from .i18n import _
@@ -33,6 +33,15 @@ class ScanTargetSelector(BaseStatusPage):
         self.add_button(self.select_files_button)
         self.add_button(self.select_folders_button)
 
+    def assess_infection_risk(self, scan_success: bool, message: str):
+        infections = []
+
+        if scan_success:
+            infections = extract_infections_from_scan_result(message)
+
+        is_safe = not bool(infections)
+        self.emit("scan-finish", scan_success, is_safe, infections)
+
     def open_selector(self, target_type: str):
         def on_selection_complete(dialog, result):
             try:
@@ -54,7 +63,6 @@ class ScanTargetSelector(BaseStatusPage):
                         ),
                     )
             except GLib.Error as e:
-                # TODO: Add toast or dialog here
                 pass
 
         dialog = Gtk.FileDialog()
@@ -64,11 +72,3 @@ class ScanTargetSelector(BaseStatusPage):
         elif target_type == "folders":
             dialog.select_multiple_folders(self.window, None, on_selection_complete)
 
-    def assess_infection_risk(self, scan_success: bool, message: str):
-        infections = []
-
-        if scan_success:
-            infections = extract_infections_from_scan_result(message)
-
-        is_safe = not bool(infections)
-        self.emit("scan-finish", scan_success, is_safe, infections)
