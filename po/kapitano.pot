@@ -8,46 +8,65 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-11 08:19+0000\n"
+"POT-Creation-Date: 2025-06-12 11:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
-msgid "kapitano"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
+msgid "Kapitano"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;"
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
-msgid "Kapitano"
-msgstr ""
-
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
-msgid "Keep the summary shorter, between 10 and 35 characters"
+#: src/config/ui_config.py:6
+msgid "Stay safe from malware"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
-msgid "No description"
+msgid ""
+"I be Kapitano, yer loyal captain on the digital seas, ever watchful for "
+"malware, viruses, and threats!"
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
-msgid "Developer name"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:11
+msgid ""
+"With a sharp eye and a sleek deck, I scan files, chase down digital dangers, "
+"and keep a tidy log of all encounters."
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:56
-msgid "A caption"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
+msgid ""
+"Stay vigilant, sail smooth — and may yer system stay safe and yer scans stay "
+"ever clean!"
 msgstr ""
 
-#: src/config/ui_config.py:6
-msgid "Let your study light the stars"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:35
+msgid "Enjoy a clean result"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:39
+msgid "Review detected threats"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:43
+msgid "Scan files and folders"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
+msgid "View scan reports"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:51
+msgid "Update malware definitions"
 msgstr ""
 
 #: src/config/ui_config.py:7
@@ -91,7 +110,7 @@ msgid "Scan Another"
 msgstr ""
 
 #: src/widgets/radar/scan_result_page.py:11
-msgid "Check Infection"
+msgid "Identify Threat"
 msgstr ""
 
 #: src/widgets/radar/scan_result_page.py:12
@@ -130,36 +149,27 @@ msgstr ""
 msgid "Update malware definitions before scanning."
 msgstr ""
 
-#: src/widgets/logbook/logbook.py:49
+#: src/widgets/logbook/logbook.py:13
 msgid "All Clear"
 msgstr ""
 
-#: src/widgets/logbook/logbook.py:50
+#: src/widgets/logbook/logbook.py:14
 msgid "No hostiles logged during operation."
 msgstr ""
 
-#: src/widgets/logbook/logbook.py:72
+#: src/widgets/logbook/logbook.py:30
 #, python-brace-format
-msgid "{count} threat"
+msgid "{n} hostile(s)"
 msgstr ""
 
-#: src/widgets/logbook/logbook.py:74
-#, python-brace-format
-msgid "{count} threats"
-msgstr ""
-
-#: src/widgets/window.py:70
+#: src/widgets/window.py:69
 msgid "Radar"
 msgstr ""
 
-#: src/widgets/window.py:75
+#: src/widgets/window.py:74
 msgid "Logbook"
 msgstr ""
 
-#: src/widgets/window.py:82
+#: src/widgets/window.py:86
 msgid "Update"
-msgstr ""
-
-#: src/widgets/window.py:87
-msgid "Bridge"
 msgstr ""
