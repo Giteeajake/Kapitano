@@ -28,7 +28,7 @@
         "*.pc",
         "*.c",
         "*.h",
-	"*.la",
+        "*.la",
         "*.a"
     ],
     "modules": [
@@ -66,7 +66,7 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://www.clamav.net/downloads/production/clamav-1.4.2.tar.gz",
+                    "url": "https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.4.2/clamav-1.4.2.tar.gz",
                     "sha256": "8c92f8ade2a8f2c9d6688d1d63ee57f6caf965d74dce06d0971c6709c8e6c04c"
                 }
             ]
@@ -78,7 +78,8 @@
             "sources": [
                 {
                     "type": "git",
-                    "url": "file:///var/home/xyra/Proyectos"
+                    "url": "https://codeberg.org/zynequ/Kapitano.git",
+                    "commit": "e44576ed2aee719bbeebad662bb1488658f9d4b1"
                 }
             ]
         }

@@ -30,7 +30,7 @@ Open and free, sailing under the [GPL-3.0-or-later](https://www.gnu.org/licenses
 * **JSON-C:** [MIT License](https://opensource.org/licenses/MIT) — [see their terms](https://github.com/json-c/json-c).
 * **ClamAV:** [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) with extra scrolls — [check their tomes](https://github.com/Cisco-Talos/clamav#licensing).
 
-## 🤝 Join us!
+## 🤝 Join Us!
 
 Help make our ship stronger, me hearties — translate, code, or just spread the word across the seven seas!
 
