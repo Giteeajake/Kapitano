@@ -11,6 +11,9 @@ from .app_config import APP_ID
 from .paths_config import BASE_RESOURCE_PATH
 from .shortcuts_config import SHORTCUTS
 
+from .logbook_store import clear_all_log_entries
+from .preferences_store import get_preference_bool
+
 
 class MainApplication(Adw.Application):
     def __init__(self):
@@ -20,12 +23,7 @@ class MainApplication(Adw.Application):
             resource_base_path=BASE_RESOURCE_PATH,
         )
         self.__register_app_actions()
-
-    def do_activate(self):
-        win = self.props.active_window
-        if not win:
-            win = Window(application=self)
-        win.present()
+        self.connect("shutdown", self.__on_shutdown)
 
     def __create_action(self, name, callback, shortcuts=None):
         action = Gio.SimpleAction.new(name, None)
@@ -46,6 +44,16 @@ class MainApplication(Adw.Application):
                 lambda action, param=None, h=handler: h(self),
                 shortcuts=shortcuts,
             )
+
+    def __on_shutdown(self, app):
+        if get_preference_bool("logbook", "delete_on_exit"):
+            clear_all_log_entries()
+
+    def do_activate(self):
+        win = self.props.active_window
+        if not win:
+            win = Window(application=self)
+        win.present()
 
 
 def main(version):

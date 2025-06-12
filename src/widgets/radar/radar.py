@@ -103,3 +103,4 @@ class Radar(Gtk.Box):
             last_logbook_entry, application=self.application, transient_for=self.window
         )
         dialog.present()
+

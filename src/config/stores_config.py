@@ -5,10 +5,13 @@ DEFAULT_FRESHCLAM_CONFIG = {
     "DatabaseDirectory": CLAMAV_DATABASE_DIR,
 }
 
+
+"""
+IMPORTANT:
+- 'clamscan' keys must be boolean and exactly correspond to
+  valid clamscan CLI flags (underscores replaced by hyphens).
+"""
 DEFAULT_PREFERENCES = {
-    "radar": {
-        "notify_on_scan_end": "true"
-    },
     "clamscan": {
         "recursive": "false",
         "detect_pua": "false",
@@ -19,6 +22,6 @@ DEFAULT_PREFERENCES = {
         "delete_on_exit": "false"
     },
     "freshclam": {
-        "auto_update_on_start": "true"
+        "auto_update_on_start": "false"
     }
 }

@@ -27,8 +27,8 @@ def create_switch_suffix_widget(row_def):
 
 
 def create_suffix_widget(row_def):
-    stype = row_def.get("suffix_type")
-    if stype == "switch":
+    mode = row_def.get("mode")
+    if mode == "switch":
         return create_switch_suffix_widget(row_def)
 
     # Add other suffix types here if needed
@@ -36,7 +36,13 @@ def create_suffix_widget(row_def):
     return None
 
 
-def create_action_row(group, title: str, subtitle: Optional[str] = None, suffix_widget: Optional[Gtk.Widget] = None):
+def create_action_row(
+    group,
+    title: str,
+    subtitle: Optional[str] = None,
+    suffix_widget: Optional[Gtk.Widget] = None,
+    on_activate: Optional[callable] = None,
+):
     row = Adw.ActionRow()
     row.set_title(title)
 
@@ -47,7 +53,12 @@ def create_action_row(group, title: str, subtitle: Optional[str] = None, suffix_
         row.add_suffix(suffix_widget)
         row.set_activatable_widget(suffix_widget)
 
+    if on_activate:
+        row.set_activatable(True)
+        row.connect("activated", lambda r: on_activate())
+
     group.add(row)
+
 
 
 class PreferencesWindow(Adw.PreferencesWindow):
@@ -73,11 +84,12 @@ class PreferencesWindow(Adw.PreferencesWindow):
                 for row_def in group_def.get("rows", []):
                     title = row_def.get("title")
                     subtitle = row_def.get("subtitle")
-                    suffix = row_def.get("suffix")
+                    mode = row_def.get("mode")
+                    suffix_widget = create_suffix_widget(row_def)
+                    on_activate = row_def.get("on_activate") if mode == "action" else None
 
                     if title:
-                        suffix_widget = create_suffix_widget(row_def)
-                        create_action_row(group, title, subtitle, suffix_widget)
+                        create_action_row(group, title, subtitle, suffix_widget, on_activate)
 
                 page.add(group)
 

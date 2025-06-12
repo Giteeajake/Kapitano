@@ -46,7 +46,7 @@ def __eradicate_logbook_db():
         os.remove(LOGBOOK_DB_PATH)
 
 
-def clear_logbook():
+def clear_all_log_entries():
     with __connect() as conn:
         cursor = conn.cursor()
         cursor.execute("DELETE FROM logbook")

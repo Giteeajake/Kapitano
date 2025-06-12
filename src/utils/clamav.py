@@ -1,9 +1,21 @@
 from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
+from .stores_config import DEFAULT_PREFERENCES
 from .process import report_result, run_async_process
 from .freshclam_config_store import load_freshclam_config
+from .preferences_store import get_preference_bool
 
 # Ensure the config file exists before any of the methods that rely on it
 load_freshclam_config()
+
+
+def get_clamscan_args_from_preferences() -> list[str]:
+    args = []
+
+    for key in DEFAULT_PREFERENCES["clamscan"].keys():
+        if get_preference_bool("clamscan", key):
+            args.append("--" + key.replace("_", "-"))
+
+    return args
 
 
 def scan_for_malware(target: list[str], callback: callable) -> None:
@@ -11,15 +23,14 @@ def scan_for_malware(target: list[str], callback: callable) -> None:
         report_result(callback, False, "No files to scan")
         return
 
-    command_args = [
-        "clamscan",
-        "--no-summary",  # Disable summary at end of scanning
-        "-i",  # Only print infected files
-        "-r",  # Scan subdirectories recursively
-        "-d",  # Load virus database from sandbox
-        CLAMAV_DATABASE_DIR,
-    ]
-    command_args += target  # Targets to scan
+    command_args = ["clamscan", "--no-summary", "-i"]
+
+    # Inject dynamic args based on preferences
+    command_args += get_clamscan_args_from_preferences()
+
+    # Append database dir and target paths
+    command_args += ["-d", CLAMAV_DATABASE_DIR]
+    command_args += target
 
     run_async_process(command_args, callback)
 

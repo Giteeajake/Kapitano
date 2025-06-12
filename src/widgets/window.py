@@ -2,6 +2,7 @@ from gi.repository import Adw, Gtk, Gio
 from .i18n import _
 from .paths_config import WINDOW_RESOURCE_PATH, USER_DATA_DIR
 from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
+from .preferences_store import get_preference_bool
 
 from .radar import Radar
 from .logbook import Logbook
@@ -25,9 +26,7 @@ class Window(Adw.ApplicationWindow):
         self.__setup_header_bar()
         self.__setup_toolbar_view()
         self.__add_menu_items()
-        self.__add_radar_tab()
-        self.__add_logbook_tab()
-        self.__add_update_tab()
+        self.__handle_startup_routing()
 
     def __setup_title(self):
         self.set_title(APP_NAME)
@@ -66,7 +65,7 @@ class Window(Adw.ApplicationWindow):
 
     def __add_radar_tab(self):
         self.radar = Radar(application=self.application, window=self)
-        self.radar.connect("hostile-contact", self.__on_hostile_contact)
+        self.radar.connect("hostile-contact", lambda w: self.logbook.reload())
         self.view_stack.add_titled(self.radar, "radar", _("Radar"))
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
@@ -77,11 +76,24 @@ class Window(Adw.ApplicationWindow):
             "x-office-document-symbolic"
         )
 
-    def __add_update_tab(self):
-        self.update = Update()
+    def __add_update_tab(self, auto_update_mode=False):
+        self.update = Update(auto_update_mode)
+        if auto_update_mode:
+            self.update.connect("auto-update-success", lambda w: self.__render_main_interface())
+
         self.view_stack.add_titled(self.update, "update", _("Update"))
         self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
 
-    def __on_hostile_contact(self, widget):
-        self.logbook.reload()
+    def __render_main_interface(self):
+        for page in self.view_stack.get_pages():
+            self.view_stack.remove(page.get_child())
 
+        self.__add_radar_tab()
+        self.__add_logbook_tab()
+        self.__add_update_tab()
+
+    def __handle_startup_routing(self):
+        if get_preference_bool("freshclam", "auto_update_on_start"):
+            self.__add_update_tab(auto_update_mode=True)
+        else:
+            self.__render_main_interface()
