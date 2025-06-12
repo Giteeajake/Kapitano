@@ -48,7 +48,7 @@ UPDATE_SETTINGS_GROUP = {
     "rows": [
         {
             "key": "freshclam.auto_update_on_start",
-            "title": _("Update malware database at startup"),
+            "title": _("Update malware database at launch"),
             "mode": "switch",
         },
     ],
