@@ -2,7 +2,7 @@
   <img src="assets/logo.png" width="150"/>
 </p>
 
-# ⚓ Ahoy, matey!
+# Ahoy, matey!
 
 I be **Kapitano**, yer fearless captain o' the digital seas — a trusty **malware hunter** set to keep yer **Linux** shipshape from foul threats!
 
