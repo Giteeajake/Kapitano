@@ -12,7 +12,6 @@ class Update(Gtk.Box):
         "auto-update-success": (GObject.SIGNAL_RUN_FIRST, None, ()),
     }
 
-
     def __init__(self, auto_update_mode):
         super().__init__(orientation=Gtk.Orientation.VERTICAL)
         self.set_hexpand(True)
@@ -79,4 +78,3 @@ class Update(Gtk.Box):
                 _("Unable to refresh malware definitions!"),
                 "face-sick-symbolic",
             )
-

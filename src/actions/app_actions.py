@@ -3,6 +3,7 @@ from .preferences_window import PreferencesWindow
 from .shortcuts_dialog import ShortcutsDialog
 from .preferences_config import PREFERENCES_STRUCTURE
 
+
 def on_quit_action(app, *args):
     app.quit()
 
@@ -20,7 +21,9 @@ def on_shortcuts_action(app, *args):
 
 def on_preferences_action(app, *args):
     win = app.props.active_window
-    preferences = PreferencesWindow(structure=PREFERENCES_STRUCTURE, application=app, transient_for=win)
+    preferences = PreferencesWindow(
+        structure=PREFERENCES_STRUCTURE, application=app, transient_for=win
+    )
     preferences.present()
 
 

@@ -8,8 +8,8 @@ def create_switch_suffix_widget(row_def):
     switch.set_valign(Gtk.Align.CENTER)
 
     key = row_def.get("key")
-    if key and '.' in key:
-        section, pref_key = key.split('.', 1)
+    if key and "." in key:
+        section, pref_key = key.split(".", 1)
         current_value = get_preference_bool(section, pref_key)
         switch.set_active(current_value)
 
@@ -60,7 +60,6 @@ def create_action_row(
     group.add(row)
 
 
-
 class PreferencesWindow(Adw.PreferencesWindow):
     __gtype_name__ = "PreferencesWindow"
 
@@ -86,12 +85,15 @@ class PreferencesWindow(Adw.PreferencesWindow):
                     subtitle = row_def.get("subtitle")
                     mode = row_def.get("mode")
                     suffix_widget = create_suffix_widget(row_def)
-                    on_activate = row_def.get("on_activate") if mode == "action" else None
+                    on_activate = (
+                        row_def.get("on_activate") if mode == "action" else None
+                    )
 
                     if title:
-                        create_action_row(group, title, subtitle, suffix_widget, on_activate)
+                        create_action_row(
+                            group, title, subtitle, suffix_widget, on_activate
+                        )
 
                 page.add(group)
 
             self.add(page)
-

@@ -18,10 +18,6 @@ DEFAULT_PREFERENCES = {
         "detect_structured": "false",
         "heuristic_alerts": "true",
     },
-    "logbook": {
-        "delete_on_exit": "false"
-    },
-    "freshclam": {
-        "auto_update_on_start": "false"
-    }
+    "logbook": {"delete_on_exit": "false"},
+    "freshclam": {"auto_update_on_start": "false"},
 }

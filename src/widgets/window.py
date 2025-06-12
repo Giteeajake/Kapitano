@@ -79,7 +79,9 @@ class Window(Adw.ApplicationWindow):
     def __add_update_tab(self, auto_update_mode=False):
         self.update = Update(auto_update_mode)
         if auto_update_mode:
-            self.update.connect("auto-update-success", lambda w: self.__render_main_interface())
+            self.update.connect(
+                "auto-update-success", lambda w: self.__render_main_interface()
+            )
 
         self.view_stack.add_titled(self.update, "update", _("Update"))
         self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
