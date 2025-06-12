@@ -6,9 +6,10 @@ gi.require_version("Adw", "1")
 
 from gi.repository import Gtk, Gio, Adw, GLib, Gdk
 from .window import Window
+from .app_actions import ALL_APP_ACTIONS
 from .app_config import APP_ID
 from .paths_config import BASE_RESOURCE_PATH
-from .app_actions import ALL_APP_ACTIONS, DEFAULT_SHORTCUTS
+from .shortcuts_config import SHORTCUTS
 
 
 class MainApplication(Adw.Application):
@@ -34,11 +35,16 @@ class MainApplication(Adw.Application):
             self.set_accels_for_action(f"app.{name}", shortcuts)
 
     def __register_app_actions(self):
+        flat_shortcuts = {}
+        for group_shortcuts in SHORTCUTS.values():
+            flat_shortcuts.update(group_shortcuts)
+
         for name, handler in ALL_APP_ACTIONS.items():
+            shortcuts = flat_shortcuts.get(name, [])
             self.__create_action(
                 name,
                 lambda action, param=None, h=handler: h(self),
-                shortcuts=DEFAULT_SHORTCUTS.get(name, []),
+                shortcuts=shortcuts,
             )
 
 

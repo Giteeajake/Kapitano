@@ -5,9 +5,10 @@ from .logbook_store import get_logbook_entries, delete_logbook_entry
 
 
 class Logbook(BaseListView):
-    def __init__(self, application):
+    def __init__(self, application, window):
         super().__init__()
         self.application = application
+        self.window = window
         self.set_empty_status(
             _("All Clear"),
             _("No hostiles logged during operation."),
@@ -44,7 +45,9 @@ class Logbook(BaseListView):
     def __on_row_activated(self, widget, row):
         entry = getattr(row, "entry", None)
         if entry:
-            dialog = LogbookEntryDialog(self.application, entry)
+            dialog = LogbookEntryDialog(
+                entry, application=self.application, transient_for=self.window
+            )
             dialog.present()
 
     def __on_delete_row(self, widget, row):

@@ -29,8 +29,6 @@ class Window(Adw.ApplicationWindow):
         self.__add_logbook_tab()
         self.__add_update_tab()
 
-        self.__add_test_tab()
-
     def __setup_title(self):
         self.set_title(APP_NAME)
 
@@ -73,10 +71,10 @@ class Window(Adw.ApplicationWindow):
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
     def __add_logbook_tab(self):
-        self.logbook = Logbook(application=self.application)
+        self.logbook = Logbook(application=self.application, window=self)
         self.view_stack.add_titled(self.logbook, "logbook", _("Logbook"))
         self.view_stack.get_page(self.logbook).set_icon_name(
-            "x-office-calendar-symbolic"
+            "x-office-document-symbolic"
         )
 
     def __add_update_tab(self):
@@ -87,19 +85,3 @@ class Window(Adw.ApplicationWindow):
     def __on_hostile_contact(self, widget):
         self.logbook.reload()
 
-    def __add_test_tab(self):
-
-        from .preferences_store import (
-            list_preferences_keys,
-            get_preference_int,
-            set_preference_int,
-            delete_preference,
-        )
-
-        set_preference_int("languages", "old", 6783924794287549090803)
-        # delete_preference("languages", "old")
-        label = get_preference_int("languages", "old")
-        # label = "a"
-
-        self.test = Gtk.Label(label=label)
-        self.view_stack.add_titled(self.test, "test", _("test"))

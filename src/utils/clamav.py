@@ -69,7 +69,7 @@ def get_clamav_version(on_ready: callable) -> None:
 
 
 def update_malware_definitions(on_ready: callable) -> None:
-    command_args = ["freshclam", f"--config-file={CLAMAV_FRESHCLAM_CONFIG_PATH}"]
+    command_args = ["freshclam", "--quiet", f"--config-file={CLAMAV_FRESHCLAM_CONFIG_PATH}"]
 
     def handle_result(success: bool, message: str):
         on_ready(success, message)

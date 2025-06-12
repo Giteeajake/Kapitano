@@ -3,6 +3,8 @@ import shutil
 import tempfile
 import configparser
 import threading
+import fcntl
+from contextlib import contextmanager
 from .paths_config import PREFERENCES_PATH
 from .stores_config import DEFAULT_PREFERENCES
 
@@ -14,6 +16,26 @@ __config_cache: configparser.ConfigParser | None = None
 __config_lock = threading.RLock()
 
 
+@contextmanager
+def flock_shared(file_obj):
+    """Context manager for shared (read) lock on a file object."""
+    fcntl.flock(file_obj.fileno(), fcntl.LOCK_SH)
+    try:
+        yield
+    finally:
+        fcntl.flock(file_obj.fileno(), fcntl.LOCK_UN)
+
+
+@contextmanager
+def flock_exclusive(file_obj):
+    """Context manager for exclusive (write) lock on a file object."""
+    fcntl.flock(file_obj.fileno(), fcntl.LOCK_EX)
+    try:
+        yield
+    finally:
+        fcntl.flock(file_obj.fileno(), fcntl.LOCK_UN)
+
+
 def __read_config() -> configparser.ConfigParser:
     global __config_cache
     with __config_lock:
@@ -22,12 +44,14 @@ def __read_config() -> configparser.ConfigParser:
             if os.path.exists(PREFERENCES_PATH):
                 try:
                     with open(PREFERENCES_PATH, "r", encoding="utf-8") as f:
-                        config.read_file(f)
+                        with flock_shared(f):
+                            config.read_file(f)
                 except Exception:
                     __write_preferences(DEFAULT_PREFERENCES)
                     config = configparser.ConfigParser(interpolation=None)
                     with open(PREFERENCES_PATH, "r", encoding="utf-8") as f:
-                        config.read_file(f)
+                        with flock_shared(f):
+                            config.read_file(f)
             __config_cache = config
         return __config_cache
 
@@ -40,7 +64,15 @@ def __write_config_atomic(config: configparser.ConfigParser):
         ) as tmpfile:
             config.write(tmpfile)
             tmp_path = tmpfile.name
-        shutil.move(tmp_path, PREFERENCES_PATH)
+
+        with open(PREFERENCES_PATH, "a+") as f:
+            with flock_exclusive(f):
+                try:
+                    shutil.move(tmp_path, PREFERENCES_PATH)
+                except Exception:
+                    os.remove(tmp_path)
+                    raise
+
         __config_cache = config
 
 

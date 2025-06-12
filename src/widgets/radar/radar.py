@@ -17,6 +17,7 @@ class Radar(Gtk.Box):
     def __init__(self, application, window):
         super().__init__(orientation=Gtk.Orientation.VERTICAL)
         self.application = application
+        self.window = window
         self.set_hexpand(True)
         self.set_vexpand(True)
 
@@ -26,7 +27,7 @@ class Radar(Gtk.Box):
         self.stack = ConditionalStack()
 
         # Create and add views
-        self.scan_target_selector = ScanTargetSelector(window)
+        self.scan_target_selector = ScanTargetSelector(self.window)
         self.scan_target_selector.connect("scan-start", self.__on_scan_start)
         self.scan_target_selector.connect("scan-finish", self.__on_scan_finish)
 
@@ -98,5 +99,7 @@ class Radar(Gtk.Box):
 
     def __on_scan_finish_identify_threat(self, widget):
         last_logbook_entry = get_logbook_entries(limit=1)[0]
-        dialog = LogbookEntryDialog(self.application, last_logbook_entry)
+        dialog = LogbookEntryDialog(
+            last_logbook_entry, application=self.application, transient_for=self.window
+        )
         dialog.present()

@@ -6,8 +6,19 @@ DEFAULT_FRESHCLAM_CONFIG = {
 }
 
 DEFAULT_PREFERENCES = {
-    "languages": {"old": "44", "new": "33"},
-    "network": {
-        "new retry": "44",
+    "radar": {
+        "notify_on_scan_end": "true"
     },
+    "clamscan": {
+        "recursive": "false",
+        "detect_pua": "false",
+        "detect_structured": "false",
+        "heuristic_alerts": "true",
+    },
+    "logbook": {
+        "delete_on_exit": "false"
+    },
+    "freshclam": {
+        "auto_update_on_start": "true"
+    }
 }
