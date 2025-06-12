@@ -31,23 +31,23 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://codeberg.org/zynequ/Kapitano/raw/commit/dd777fb222c012e0e3f4fb830998f81ae9f4ced5/assets/condition_green.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/condition_green.png</image>
       <caption>Enjoy a clean result</caption>
     </screenshot>
     <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/raw/commit/dd777fb222c012e0e3f4fb830998f81ae9f4ced5/assets/hostile_contact.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/hostile_contact.png</image>
       <caption>Review detected threats</caption>
     </screenshot>
     <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/raw/commit/dd777fb222c012e0e3f4fb830998f81ae9f4ced5/assets/radar.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/radar.png</image>
       <caption>Scan files and folders</caption>
     </screenshot>
     <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/raw/commit/dd777fb222c012e0e3f4fb830998f81ae9f4ced5/assets/logbook.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/logbook.png</image>
       <caption>View scan reports</caption>
     </screenshot>
     <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/raw/commit/dd777fb222c012e0e3f4fb830998f81ae9f4ced5/assets/update.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/update.png</image>
       <caption>Update malware definitions</caption>
     </screenshot>
   </screenshots>
