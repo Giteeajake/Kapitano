@@ -23,7 +23,6 @@ KAPITANO = _("Kapitano")
 STAY_SAFE_FROM_MALWARE = _("Stay safe from malware")
 COMMUNITY_CONTRIBUTORS = _("Community Contributors")
 MAIN_MENU = _("Main Menu")
-PREFERENCES_LABEL = _("Preferences")
 KEYBOARD_SHORTCUTS = _("Keyboard Shortcuts")
 ABOUT_KAPITANO = _("About Kapitano")
 
