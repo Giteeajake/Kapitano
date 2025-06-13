@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 11:26+0000\n"
+"PO-Revision-Date: 2025-06-13 12:00+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -181,84 +181,84 @@ msgstr "Никаких команд не предусмотрено."
 
 #: src/messages/messages.py:37
 msgid "This action is not permitted."
-msgstr ""
+msgstr "Это действие недопустимо."
 
 #: src/messages/messages.py:38
 msgid "The output is binary."
-msgstr ""
+msgstr "Вывод является двоичным."
 
 #. utils/ui_helpers.py
 #: src/messages/messages.py:41
 msgid "Hostiles"
-msgstr ""
+msgstr "Враги"
 
 #: src/messages/messages.py:42
 msgid "Report"
-msgstr ""
+msgstr "Отчёт"
 
 #: src/messages/messages.py:43
 msgid "Date"
-msgstr ""
+msgstr "Дата"
 
 #: src/messages/messages.py:44
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "Обнаружены враги"
 
 #: src/messages/messages.py:45
 msgid "Duration"
-msgstr ""
+msgstr "Длительность"
 
 #: src/messages/messages.py:46
 msgid "Engine"
-msgstr ""
+msgstr "Двигатель"
 
 #. widgets/base/base_list_view.py
 #: src/messages/messages.py:49
 msgid "No items found"
-msgstr ""
+msgstr "Объектов не найдено"
 
 #: src/messages/messages.py:50
 msgid "There are no entries to show."
-msgstr ""
+msgstr "Нет записей для показа."
 
 #: src/messages/messages.py:51
 msgid "Delete"
-msgstr ""
+msgstr "Удалить"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:54
 msgid "All Clear"
-msgstr ""
+msgstr "Всё чисто"
 
 #: src/messages/messages.py:55
 msgid "No hostiles logged during operation."
-msgstr ""
+msgstr "Во время операции врагов не зафиксировано."
 
 #: src/messages/messages.py:56
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} враждебный(ые)"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:59
 msgid "Scan Another"
-msgstr ""
+msgstr "Сканировать другой"
 
 #: src/messages/messages.py:60
 msgid "Identify Threat"
-msgstr ""
+msgstr "Определить угрозу"
 
 #: src/messages/messages.py:61
 msgid "Recheck Readiness"
-msgstr ""
+msgstr "Перепроверить готовность"
 
 #: src/messages/messages.py:62
 msgid "Condition Green"
-msgstr ""
+msgstr "Состояние Зелёный"
 
 #: src/messages/messages.py:63
 msgid "All systems secure!"
-msgstr ""
+msgstr "Все системы защищены!"
 
 #: src/messages/messages.py:64
 msgid "Hostile Contact"
