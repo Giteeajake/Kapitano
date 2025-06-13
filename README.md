@@ -20,6 +20,10 @@ Yer fearless captain o' the digital seas, huntin' malware to keep Linux shipshap
 
 Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o' paint and sharper cutlasses!
 
+## ❓ Frequently Asked Questions
+
+Have questions, matey? [Look here!](https://codeberg.org/zynequ/Kapitano/wiki)
+
 ## 📜 License
 
 Open and free, sailing under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) banner.
