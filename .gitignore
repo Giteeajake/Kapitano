@@ -2,3 +2,4 @@ build/
 builddir/
 .flatpak-builder/
 *.tmp
+page.codeberg.zynequ.*.json

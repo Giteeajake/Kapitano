@@ -10,7 +10,7 @@ Yer fearless captain o' the digital seas, huntin' malware to keep Linux shipshap
   <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
 </a>
 
-## 🦜 What be me tale?
+## 🦜 Mission
 
 * 🔍 Scans yer files for hidden curses an' malware
 * ☠️ Sniffs out viruses, rogue stowaways, and unwanted scallywags
@@ -18,7 +18,7 @@ Yer fearless captain o' the digital seas, huntin' malware to keep Linux shipshap
 * 🔄 Can fetch fresh threat maps — if ye let it — to steer clear o' danger
 * 🧼 Sleek looks, smooth sailin' — all thanks to GTK 4 and libadwaita!
 
-Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o' paint and sharper cutlasses!
+Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o' paint!
 
 ## ❓ Frequently Asked Questions
 
@@ -28,7 +28,7 @@ Have questions, matey? [Look here!](https://codeberg.org/zynequ/Kapitano/wiki)
 
 Open and free, sailing under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) banner.
 
-### 📦 Modules
+#### 📦 Dependencies
 
 * **Logo:** A fine pirate emblem forged by Smashicons on Flaticon — [open their treasure map](https://www.flaticon.com/free-icons/pirate).
 * **JSON-C:** [MIT License](https://opensource.org/licenses/MIT) — [see their terms](https://github.com/json-c/json-c).
