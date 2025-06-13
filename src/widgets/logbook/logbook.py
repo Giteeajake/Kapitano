@@ -1,7 +1,11 @@
-from .i18n import _
 from .base_list_view import BaseListView
 from .logbook_entry_dialog import LogbookEntryDialog
 from .logbook_store import get_logbook_entries, delete_logbook_entry
+from .messages import (
+    ALL_CLEAR,
+    NO_HOSTILES_LOGGED_DURING_OPERATION,
+    HOSTILE_COUNT,
+)
 
 
 class Logbook(BaseListView):
@@ -10,8 +14,8 @@ class Logbook(BaseListView):
         self.application = application
         self.window = window
         self.set_empty_status(
-            _("All Clear"),
-            _("No hostiles logged during operation."),
+            ALL_CLEAR,
+            NO_HOSTILES_LOGGED_DURING_OPERATION,
             "weather-clear-symbolic",
         )
         self.connect("row-activated", self.__on_row_activated)
@@ -27,7 +31,7 @@ class Logbook(BaseListView):
 
         for entry in entries:
             title = entry["timestamp"]
-            subtitle = _("{n} hostile(s)").format(n=entry["hostile_count"])
+            subtitle = HOSTILE_COUNT.format(n=entry["hostile_count"])
             self.add_row(
                 title=title,
                 subtitle=subtitle,

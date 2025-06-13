@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-12 14:23+0000\n"
+"POT-Creation-Date: 2025-06-13 06:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,149 +27,54 @@ msgid "GTK;"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
-#: src/config/ui_config.py:6
 msgid "Stay safe from malware"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid ""
-"I be Kapitano, yer loyal captain on the digital seas, ever watchful for "
-"malware, viruses, and threats!"
-msgstr ""
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:11
-msgid ""
-"With a sharp eye and a sleek deck, I scan files, chase down digital dangers, "
-"and keep a tidy log of all encounters."
+"Yer trusty antivirus captain o' the digital seas, huntin' malware, viruses, "
+"and threats!"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
-"Stay vigilant, sail smooth — and may yer system stay safe and yer scans stay "
-"ever clean!"
+"🔍 Scans files an' folders for hidden dangers, spyware, an' harmful software."
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:35
-msgid "Enjoy a clean result"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
+msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:39
-msgid "Review detected threats"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
+msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:43
-msgid "Scan files and folders"
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
+msgid ""
+"🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
+"guarded."
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
+msgid "May no malware darken yer deck again! 🏴‍☠️"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
+msgid "Review suspicious finds"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
+msgid "No dangers spotted"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
+msgid "Scan files and folders"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
 msgid "View scan reports"
 msgstr ""
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:51
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
-msgstr ""
-
-#: src/config/ui_config.py:7
-msgid "Community Contributors"
-msgstr ""
-
-#: src/config/ui_config.py:9
-msgid "Main Menu"
-msgstr ""
-
-#: src/config/ui_config.py:11
-msgid "Preferences"
-msgstr ""
-
-#: src/config/ui_config.py:12
-msgid "Keyboard Shortcuts"
-msgstr ""
-
-#: src/config/ui_config.py:13
-msgid "About Kapitano"
-msgstr ""
-
-#: src/widgets/radar/scan_target_selector.py:18
-msgid "Awaiting Orders"
-msgstr ""
-
-#: src/widgets/radar/scan_target_selector.py:19
-msgid "Designate targets to initiate scan."
-msgstr ""
-
-#: src/widgets/radar/scan_target_selector.py:23
-msgid "Select Files"
-msgstr ""
-
-#: src/widgets/radar/scan_target_selector.py:24
-msgid "Select Folders"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:10
-msgid "Scan Another"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:11
-msgid "Identify Threat"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:12
-msgid "Recheck Readiness"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:27
-msgid "Condition Green"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:28
-msgid "All systems secure!"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:34
-msgid "Hostile Contact"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:35
-msgid "Battle stations, prepare to engage!"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:40
-msgid "Mission Abort"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:41
-msgid "Red alert! Damage control teams, report!"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:47
-msgid "Not Combat-Ready"
-msgstr ""
-
-#: src/widgets/radar/scan_result_page.py:48
-msgid "Update malware definitions before scanning."
-msgstr ""
-
-#: src/widgets/logbook/logbook.py:13
-msgid "All Clear"
-msgstr ""
-
-#: src/widgets/logbook/logbook.py:14
-msgid "No hostiles logged during operation."
-msgstr ""
-
-#: src/widgets/logbook/logbook.py:30
-#, python-brace-format
-msgid "{n} hostile(s)"
-msgstr ""
-
-#: src/widgets/window.py:69
-msgid "Radar"
-msgstr ""
-
-#: src/widgets/window.py:74
-msgid "Logbook"
-msgstr ""
-
-#: src/widgets/window.py:86
-msgid "Update"
 msgstr ""

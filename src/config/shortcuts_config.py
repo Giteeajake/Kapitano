@@ -1,17 +1,24 @@
-from .i18n import _
+from .messages import (
+    QUIT,
+    PREFERENCES,
+    ABOUT,
+    SHOW_SHORTCUTS,
+    GENERAL,
+)
 
 SHORTCUT_TITLES = {
-    "quit": _("Quit"),
-    "preferences": _("Preferences"),
-    "about": _("About"),
-    "shortcuts": _("Show Shortcuts"),
+    "quit": QUIT,
+    "preferences": PREFERENCES,
+    "about": ABOUT,
+    "shortcuts": SHOW_SHORTCUTS,
 }
 
 SHORTCUTS = {
-    _("General"): {
+    GENERAL: {
         "quit": ["<primary>q"],
         "about": ["F1"],
         "preferences": ["<primary>comma"],
         "shortcuts": ["<primary>slash"],
     },
 }
+

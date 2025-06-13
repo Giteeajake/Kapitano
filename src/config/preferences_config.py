@@ -1,4 +1,15 @@
-from .i18n import _
+from .messages import (
+    SCAN_DIRECTORIES_RECURSIVELY,
+    DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
+    DETECT_SENSITIVE_DATA,
+    SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
+    ENABLE_HEURISTIC_ALERTING,
+    DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
+    UPDATE_MALWARE_DATABASE_AT_LAUNCH,
+    RADAR,
+    LOGBOOK,
+    UPDATE,
+)
 
 """
 IMPORTANT:
@@ -12,23 +23,23 @@ RADAR_SCAN_OPTIONS_GROUP = {
     "rows": [
         {
             "key": "clamscan.recursive",
-            "title": _("Scan directories recursively"),
+            "title": SCAN_DIRECTORIES_RECURSIVELY,
             "mode": "switch",
         },
         {
             "key": "clamscan.detect_pua",
-            "title": _("Detect potentially unwanted applications"),
+            "title": DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
             "mode": "switch",
         },
         {
             "key": "clamscan.detect_structured",
-            "title": _("Detect sensitive data"),
-            "subtitle": _("Social Security Numbers and credit card details"),
+            "title": DETECT_SENSITIVE_DATA,
+            "subtitle": SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
             "mode": "switch",
         },
         {
             "key": "clamscan.heuristic_alerts",
-            "title": _("Enable heuristic alerting"),
+            "title": ENABLE_HEURISTIC_ALERTING,
             "mode": "switch",
         },
     ],
@@ -38,7 +49,7 @@ LOGBOOK_SETTINGS_GROUP = {
     "rows": [
         {
             "key": "logbook.delete_on_exit",
-            "title": _("Delete logs automatically on exit"),
+            "title": DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
             "mode": "switch",
         }
     ],
@@ -48,17 +59,16 @@ UPDATE_SETTINGS_GROUP = {
     "rows": [
         {
             "key": "freshclam.auto_update_on_start",
-            "title": _("Update malware database at launch"),
+            "title": UPDATE_MALWARE_DATABASE_AT_LAUNCH,
             "mode": "switch",
         },
     ],
 }
 
-
 # --- Pages ---
 
 RADAR_PAGE = {
-    "title": _("Radar"),
+    "title": RADAR,
     "icon": "find-location-symbolic",
     "groups": [
         RADAR_SCAN_OPTIONS_GROUP,
@@ -66,7 +76,7 @@ RADAR_PAGE = {
 }
 
 LOGBOOK_PAGE = {
-    "title": _("Logbook"),
+    "title": LOGBOOK,
     "icon": "x-office-document-symbolic",
     "groups": [
         LOGBOOK_SETTINGS_GROUP,
@@ -74,7 +84,7 @@ LOGBOOK_PAGE = {
 }
 
 UPDATE_PAGE = {
-    "title": _("Update"),
+    "title": UPDATE,
     "icon": "view-refresh-symbolic",
     "groups": [
         UPDATE_SETTINGS_GROUP,
@@ -88,3 +98,4 @@ PREFERENCES_STRUCTURE = [
     LOGBOOK_PAGE,
     UPDATE_PAGE,
 ]
+

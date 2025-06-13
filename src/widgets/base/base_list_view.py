@@ -1,7 +1,11 @@
 from gi.repository import Gtk, GObject, Adw
-from .i18n import _
 from .base_status_page import BaseStatusPage
 from .conditional_stack import ConditionalStack
+from .messages import (
+    NO_ITEMS_FOUND,
+    NO_ENTRIES_TO_SHOW,
+    DELETE,
+)
 
 
 class BaseListView(Gtk.Box):
@@ -45,8 +49,8 @@ class BaseListView(Gtk.Box):
     def __create_default_empty_status(self):
         self.empty_status = BaseStatusPage()
         self.empty_status.set_status(
-            _("No items found"),
-            _("There are no entries to show."),
+            NO_ITEMS_FOUND,
+            NO_ENTRIES_TO_SHOW,
             "dialog-warning-symbolic",
         )
 
@@ -100,7 +104,7 @@ class BaseListView(Gtk.Box):
         activatable: bool = True,
         selectable: bool = True,
         suffix_icon_name: str = "window-close-symbolic",
-        suffix_tooltip: str = _("Delete"),
+        suffix_tooltip: str = DELETE,
         on_suffix_button_click: callable = None,
     ):
         row = Adw.ActionRow(title=title, subtitle=subtitle)

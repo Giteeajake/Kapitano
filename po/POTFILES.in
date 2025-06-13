@@ -5,8 +5,4 @@ data/page.codeberg.zynequ.Kapitano.desktop.in
 data/page.codeberg.zynequ.Kapitano.metainfo.xml.in
 data/page.codeberg.zynequ.Kapitano.gschema.xml
 
-src/config/ui_config.py
-src/widgets/radar/scan_target_selector.py
-src/widgets/radar/scan_result_page.py
-src/widgets/logbook/logbook.py
-src/widgets/window.py
+src/messages/messages.py

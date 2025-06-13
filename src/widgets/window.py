@@ -1,5 +1,4 @@
 from gi.repository import Adw, Gtk, Gio
-from .i18n import _
 from .paths_config import WINDOW_RESOURCE_PATH, USER_DATA_DIR
 from .ui_config import APP_NAME, MENU_TOOLTIP_TEXT, MENU_ITEMS
 from .preferences_store import get_preference_bool
@@ -8,6 +7,11 @@ from .radar import Radar
 from .logbook import Logbook
 from .update import Update
 
+from .messages import (
+    RADAR,
+    LOGBOOK,
+    UPDATE
+)
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
 class Window(Adw.ApplicationWindow):
@@ -66,12 +70,12 @@ class Window(Adw.ApplicationWindow):
     def __add_radar_tab(self):
         self.radar = Radar(application=self.application, window=self)
         self.radar.connect("hostile-contact", lambda w: self.logbook.reload())
-        self.view_stack.add_titled(self.radar, "radar", _("Radar"))
+        self.view_stack.add_titled(self.radar, "radar", RADAR)
         self.view_stack.get_page(self.radar).set_icon_name("find-location-symbolic")
 
     def __add_logbook_tab(self):
         self.logbook = Logbook(application=self.application, window=self)
-        self.view_stack.add_titled(self.logbook, "logbook", _("Logbook"))
+        self.view_stack.add_titled(self.logbook, "logbook", LOGBOOK)
         self.view_stack.get_page(self.logbook).set_icon_name(
             "x-office-document-symbolic"
         )
@@ -83,7 +87,7 @@ class Window(Adw.ApplicationWindow):
                 "auto-update-success", lambda w: self.__render_main_interface()
             )
 
-        self.view_stack.add_titled(self.update, "update", _("Update"))
+        self.view_stack.add_titled(self.update, "update", UPDATE)
         self.view_stack.get_page(self.update).set_icon_name("view-refresh-symbolic")
 
     def __render_main_interface(self):

@@ -3,6 +3,10 @@ from .stores_config import DEFAULT_PREFERENCES
 from .process import report_result, run_async_process
 from .freshclam_config_store import load_freshclam_config
 from .preferences_store import get_preference_bool
+from .messages import (
+    NO_FILES_AVAILABLE_FOR_SCANNING,
+    UNKNOWN
+)
 
 # Ensure the config file exists before any of the methods that rely on it
 load_freshclam_config()
@@ -20,7 +24,7 @@ def get_clamscan_args_from_preferences() -> list[str]:
 
 def scan_for_malware(target: list[str], callback: callable) -> None:
     if not target:
-        report_result(callback, False, "No files to scan")
+        report_result(callback, False, NO_FILES_AVAILABLE_FOR_SCANNING)
         return
 
     command_args = ["clamscan", "--no-summary", "-i"]
@@ -51,7 +55,7 @@ def extract_infections_from_scan_result(message: str) -> list:
 
 
 def __extract_clamav_version_info(message: str) -> dict:
-    result = {"engine": "Unknown", "db_version": "Unknown", "db_date": "Unknown"}
+    result = {"engine": UNKNOWN, "db_version": UNKNOWN, "db_date": UNKNOWN}
 
     try:
         parts = message.strip().split("/")
@@ -94,6 +98,6 @@ def update_malware_definitions(on_ready: callable) -> None:
 
 def is_ready_to_scan(version_info: dict) -> bool:
     return all(
-        version_info.get(key) != "Unknown"
+        version_info.get(key) != UNKNOWN
         for key in ("engine", "db_version", "db_date")
     )

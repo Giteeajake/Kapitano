@@ -1,4 +1,12 @@
-from .i18n import _
+from .messages import (
+    HOSTILES,
+    REPORT,
+    DATE,
+    HOSTILES_DETECTED,
+    DURATION,
+    ENGINE,
+    UNKNOWN,
+)
 
 
 def get_logbook_structure(entry):
@@ -13,7 +21,7 @@ def get_logbook_structure(entry):
 
         structure.append(
             {
-                "title": _("Hostiles"),
+                "title": HOSTILES,
                 "icon": "face-devilish-symbolic",
                 "groups": [{"rows": hostiles_rows}],
             }
@@ -25,29 +33,29 @@ def get_logbook_structure(entry):
         value = entry.get(key)
         if value:
             engine_parts.append(str(value))
-    engine_info = "\n".join(engine_parts) if engine_parts else _("Unknown")
+    engine_info = "\n".join(engine_parts) if engine_parts else UNKNOWN
 
     structure.append(
         {
-            "title": _("Report"),
+            "title": REPORT,
             "icon": "x-office-presentation-symbolic",
             "groups": [
                 {
                     "rows": [
                         {
-                            "title": _("Date"),
+                            "title": DATE,
                             "subtitle": entry["timestamp"],
                         },
                         {
-                            "title": _("Hostiles Detected"),
+                            "title": HOSTILES_DETECTED,
                             "subtitle": str(entry["hostile_count"]),
                         },
                         {
-                            "title": _("Duration"),
-                            "subtitle": entry.get("duration") or _("Unknown"),
+                            "title": DURATION,
+                            "subtitle": entry.get("duration") or UNKNOWN,
                         },
                         {
-                            "title": _("Engine"),
+                            "title": ENGINE,
                             "subtitle": engine_info,
                         },
                     ],
@@ -57,3 +65,4 @@ def get_logbook_structure(entry):
     )
 
     return structure
+

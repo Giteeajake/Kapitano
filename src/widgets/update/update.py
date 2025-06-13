@@ -1,9 +1,14 @@
 from gi.repository import Gtk, GLib, GObject
-from .i18n import _
 from .conditional_stack import ConditionalStack
 from .base_status_page import BaseStatusPage
 from .progress_page import ProgressPage
 from .clamav import get_clamav_version, update_malware_definitions
+from .messages import (
+    CHECK_FOR_UPDATES,
+    UNKNOWN,
+    LOGISTICS_FAILURE,
+    UNABLE_TO_REFRESH_DEFINITIONS,
+)
 
 
 class Update(Gtk.Box):
@@ -34,7 +39,7 @@ class Update(Gtk.Box):
     def __create_status_view(self):
         self.status_page = BaseStatusPage()
 
-        self.update_button = Gtk.Button(label=_("Check for Updates"))
+        self.update_button = Gtk.Button(label=CHECK_FOR_UPDATES)
         self.update_button.connect("clicked", self.__on_update_button_clicked)
         self.status_page.add_button(self.update_button, suggested=True)
 
@@ -46,7 +51,7 @@ class Update(Gtk.Box):
 
     def __on_version_info_ready(self, version_info: dict):
         db_date = version_info["db_date"]
-        is_db_ready = db_date != "Unknown"
+        is_db_ready = db_date != UNKNOWN
 
         self.status_page.set_status(
             version_info["engine"],
@@ -74,7 +79,8 @@ class Update(Gtk.Box):
                 self.emit("auto-update-success")
         else:
             self.status_page.set_status(
-                _("Logistics Failure"),
-                _("Unable to refresh malware definitions!"),
+                LOGISTICS_FAILURE,
+                UNABLE_TO_REFRESH_DEFINITIONS,
                 "face-sick-symbolic",
             )
+

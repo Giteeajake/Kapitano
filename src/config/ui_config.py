@@ -1,14 +1,23 @@
 from gi.repository import Gtk
-from .i18n import _
-from .app_config import APP, TRANSLATE_CREDITS_URL
+from .app_config import TRANSLATE_CREDITS_URL
+from .messages import (
+    KAPITANO,
+    STAY_SAFE_FROM_MALWARE,
+    COMMUNITY_CONTRIBUTORS,
+    MAIN_MENU,
+    PREFERENCES_LABEL,
+    KEYBOARD_SHORTCUTS,
+    ABOUT_KAPITANO,
+)
 
-APP_NAME = _(APP)
-APP_SUMMARY = _("Stay safe from malware")
-APP_TRANSLATOR_CREDITS = _("Community Contributors") + TRANSLATE_CREDITS_URL
+APP_NAME = KAPITANO
+APP_SUMMARY = STAY_SAFE_FROM_MALWARE
+APP_TRANSLATOR_CREDITS = COMMUNITY_CONTRIBUTORS + TRANSLATE_CREDITS_URL
 
-MENU_TOOLTIP_TEXT = _("Main Menu")
+MENU_TOOLTIP_TEXT = MAIN_MENU
 MENU_ITEMS = [
-    (_("Preferences"), "app.preferences"),
-    (_("Keyboard Shortcuts"), "app.shortcuts"),
-    (_("About Kapitano"), "app.about"),
+    (PREFERENCES_LABEL, "app.preferences"),
+    (KEYBOARD_SHORTCUTS, "app.shortcuts"),
+    (ABOUT_KAPITANO, "app.about"),
 ]
+

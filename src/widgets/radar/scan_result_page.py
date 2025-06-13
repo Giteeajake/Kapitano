@@ -1,15 +1,27 @@
 from gi.repository import Gtk
 from .base_status_page import BaseStatusPage
-from .i18n import _
+from .messages import (
+    SCAN_ANOTHER,
+    IDENTIFY_THREAT,
+    RECHECK_READINESS,
+    CONDITION_GREEN,
+    ALL_SYSTEMS_SECURE,
+    HOSTILE_CONTACT,
+    BATTLE_STATIONS,
+    MISSION_ABORT,
+    DAMAGE_CONTROL,
+    NOT_COMBAT_READY,
+    UPDATE_MALWARE_DEFINITIONS,
+)
 
 
 class ScanResultPage(BaseStatusPage):
     def __init__(self):
         super().__init__()
 
-        self.scan_another_button = Gtk.Button(label=_("Scan Another"))
-        self.identify_threat_button = Gtk.Button(label=_("Identify Threat"))
-        self.recheck_readiness_button = Gtk.Button(label=_("Recheck Readiness"))
+        self.scan_another_button = Gtk.Button(label=SCAN_ANOTHER)
+        self.identify_threat_button = Gtk.Button(label=IDENTIFY_THREAT)
+        self.recheck_readiness_button = Gtk.Button(label=RECHECK_READINESS)
 
     def set_condition(
         self,
@@ -24,28 +36,28 @@ class ScanResultPage(BaseStatusPage):
             if scan_success:
                 if is_safe:
                     self.set_status(
-                        _("Condition Green"),
-                        _("All systems secure!"),
+                        CONDITION_GREEN,
+                        ALL_SYSTEMS_SECURE,
                         "face-cool-symbolic",
                     )
                 else:
                     self.add_button(self.identify_threat_button, destructive=True)
                     self.set_status(
-                        _("Hostile Contact"),
-                        _("Battle stations, prepare to engage!"),
+                        HOSTILE_CONTACT,
+                        BATTLE_STATIONS,
                         "face-devilish-symbolic",
                     )
             else:
                 self.set_status(
-                    _("Mission Abort"),
-                    _("Red alert! Damage control teams, report!"),
+                    MISSION_ABORT,
+                    DAMAGE_CONTROL,
                     "computer-fail-symbolic",
                 )
         else:
             self.add_button(self.recheck_readiness_button, suggested=True)
             self.set_status(
-                _("Not Combat-Ready"),
-                _("Update malware definitions before scanning."),
+                NOT_COMBAT_READY,
+                UPDATE_MALWARE_DEFINITIONS,
                 "face-uncertain-symbolic",
             )
 
@@ -57,3 +69,4 @@ class ScanResultPage(BaseStatusPage):
 
     def connect_recheck_readiness(self, callback):
         self.recheck_readiness_button.connect("clicked", callback)
+

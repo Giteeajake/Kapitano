@@ -47,6 +47,7 @@ kapitano_sources = [
   'config/shortcuts_config.py',
   'config/stores_config.py',
   'config/ui_config.py',
+  'messages/messages.py',
   'stores/freshclam_config_store.py',
   'stores/logbook_store.py',
   'stores/preferences_store.py',
