@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 11:02+0000\n"
+"PO-Revision-Date: 2025-06-13 11:06+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -139,7 +139,7 @@ msgstr "О"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Показать горячие клавиши"
 
 #: src/messages/messages.py:19
 msgid "General"
