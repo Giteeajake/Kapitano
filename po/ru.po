@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 10:31+0000\n"
+"PO-Revision-Date: 2025-06-13 10:42+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -77,19 +77,19 @@ msgstr "Пусть ни одна вредоносная программа бо�
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
-msgstr ""
+msgstr "Проверьте подозрительные находки"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
 msgid "No dangers spotted"
-msgstr ""
+msgstr "Опасностей не замечено"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
 msgid "Scan files and folders"
-msgstr ""
+msgstr "Сканирование файлов и папок"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
 msgid "View scan reports"
-msgstr ""
+msgstr "Просмотр отчётов о сканировании"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
