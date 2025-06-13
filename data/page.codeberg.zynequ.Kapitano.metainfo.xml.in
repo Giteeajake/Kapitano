@@ -24,6 +24,7 @@
   <url type="homepage">https://codeberg.org/zynequ/Kapitano</url>
   <url type="bugtracker">https://codeberg.org/zynequ/Kapitano/issues</url>
   <url type="translate">https://translate.codeberg.org/projects/kapitano</url>
+  <url type="faq">https://codeberg.org/zynequ/Kapitano/wiki</url>
 
   <translation type="gettext">kapitano</translation>
   <launchable type="desktop-id">page.codeberg.zynequ.Kapitano.desktop</launchable>
