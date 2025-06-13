@@ -35,26 +35,32 @@
   </branding>
 
   <screenshots>
+
     <screenshot type="default">
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/condition_green.png</image>
-      <caption>Enjoy a clean result</caption>
-    </screenshot>
-    <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/hostile_contact.png</image>
-      <caption>Review detected threats</caption>
+      <caption>Review suspicious finds</caption>
     </screenshot>
+
+    <screenshot>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/condition_green.png</image>
+      <caption>No dangers spotted</caption>
+    </screenshot>
+
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/radar.png</image>
       <caption>Scan files and folders</caption>
     </screenshot>
+
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/logbook.png</image>
       <caption>View scan reports</caption>
     </screenshot>
+
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/update.png</image>
       <caption>Update malware definitions</caption>
     </screenshot>
+
   </screenshots>
 
   <releases>
