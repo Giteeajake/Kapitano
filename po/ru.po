@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 10:22+0000\n"
+"PO-Revision-Date: 2025-06-13 10:31+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -34,36 +34,46 @@ msgstr "GTK;"
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:23
 msgid "Stay safe from malware"
-msgstr ""
+msgstr "Защититесь от вредоносных программ"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid ""
 "Yer trusty antivirus captain o' the digital seas, huntin' malware, viruses, "
 "and threats!"
 msgstr ""
+"Ваш надежный антивирус - капитан цифровых морей, охотящийся за вредоносными "
+"программами, вирусами и угрозами!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
 "🔍 Scans files an' folders for hidden dangers, spyware, an' harmful software."
 msgstr ""
+"🔍 Проверяет файлы и папки на наличие скрытых угроз, шпионских программ и "
+"вредоносного ПО."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
 msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
 msgstr ""
+"☠️ Обнаруживает трояны, черви, бэкдоры, рекламное ПО и нежелательные "
+"программы."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
 msgstr ""
+"📜 Регистрирует каждую инфекцию, предупреждения и подозрительные находки в "
+"вашей сети."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
 msgid ""
 "🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
 "guarded."
 msgstr ""
+"🔄 Находит свежие определения вирусов — если вы разрешите — чтобы держать "
+"вашу систему под защитой."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "May no malware darken yer deck again! 🏴‍☠️"
-msgstr ""
+msgstr "Пусть ни одна вредоносная программа больше не омрачит вашу палубу! 🏴‍☠️"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
