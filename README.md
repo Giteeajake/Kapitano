@@ -2,9 +2,9 @@
   <img src="assets/logo.png" width="150"/>
 </p>
 
-# Ahoy, matey!
+# Kapitano
 
-I be **Kapitano**, yer fearless captain o' the digital seas — a trusty **malware hunter** set to keep yer **Linux** shipshape from foul threats!
+Yer fearless captain o' the digital seas, huntin' malware to keep Linux shipshape!
 
 <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'>
   <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
@@ -12,15 +12,15 @@ I be **Kapitano**, yer fearless captain o' the digital seas — a trusty **malwa
 
 ## 🦜 What be me tale?
 
-* 🔍 Scans yer files and treasure troves for hidden dangers and cursed malware
-* ☠️ Sniffs out viruses, suspicious rogues, and those sneaky “potentially unwanted” scallywags
-* 📜 Keeps a tidy logbook o' all yer battles won and threats vanquished
-* 🔄 Fetches fresh malware maps automatically, so ye're never caught off guard in the stormy seas
-* 🧼 Looks sleek and runs smooth, decked out in a shiny GTK 4 and libadwaita ensemble!
+* 🔍 Scans yer files for hidden curses an' malware
+* ☠️ Sniffs out viruses, rogue stowaways, and unwanted scallywags
+* 📜 Keeps record o' every threat ye catch in the net
+* 🔄 Can fetch fresh threat maps — if ye let it — to steer clear o' danger
+* 🧼 Sleek looks, smooth sailin' — all thanks to GTK 4 and libadwaita!
 
-Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o’ paint and sharper cutlasses!
+Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o' paint and sharper cutlasses!
 
-## ⚓ License
+## 📜 License
 
 Open and free, sailing under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) banner.
 
@@ -41,12 +41,10 @@ Help make our ship stronger, me hearties — translate, code, or just spread the
 
 ## 🧑‍✈️ The Crew
 
-A hearty thanks to all ye brave sailors who’ve kept this ship seaworthy!
-
-[Meet the crew](https://codeberg.org/zynequ/Kapitano/activity/contributors)
+A hearty thanks to all ye brave sailors who’ve kept this ship seaworthy — [Meet the crew!](https://codeberg.org/zynequ/Kapitano/activity/contributors)
 
 ---
 
-Contributions welcome, matey. We sail under the flag of freedom — libre and open source, through and through. 🏴‍☠️⚓
+Contributions welcome, matey. We sail under the flag of freedom — libre and open source, through and through. ⚓
 
-May yer scans be clean and yer logs be tidy.
+May no malware darken yer deck again! 🏴‍☠️
