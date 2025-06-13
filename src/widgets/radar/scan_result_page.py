@@ -69,4 +69,3 @@ class ScanResultPage(BaseStatusPage):
 
     def connect_recheck_readiness(self, callback):
         self.recheck_readiness_button.connect("clicked", callback)
-

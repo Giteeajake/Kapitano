@@ -3,10 +3,7 @@ from .stores_config import DEFAULT_PREFERENCES
 from .process import report_result, run_async_process
 from .freshclam_config_store import load_freshclam_config
 from .preferences_store import get_preference_bool
-from .messages import (
-    NO_FILES_AVAILABLE_FOR_SCANNING,
-    UNKNOWN
-)
+from .messages import NO_FILES_AVAILABLE_FOR_SCANNING, UNKNOWN
 
 # Ensure the config file exists before any of the methods that rely on it
 load_freshclam_config()
@@ -98,6 +95,5 @@ def update_malware_definitions(on_ready: callable) -> None:
 
 def is_ready_to_scan(version_info: dict) -> bool:
     return all(
-        version_info.get(key) != UNKNOWN
-        for key in ("engine", "db_version", "db_date")
+        version_info.get(key) != UNKNOWN for key in ("engine", "db_version", "db_date")
     )

@@ -7,11 +7,8 @@ from .radar import Radar
 from .logbook import Logbook
 from .update import Update
 
-from .messages import (
-    RADAR,
-    LOGBOOK,
-    UPDATE
-)
+from .messages import RADAR, LOGBOOK, UPDATE
+
 
 @Gtk.Template(resource_path=WINDOW_RESOURCE_PATH)
 class Window(Adw.ApplicationWindow):

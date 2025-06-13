@@ -4,7 +4,9 @@ from .i18n import _
 SCAN_DIRECTORIES_RECURSIVELY = _("Scan directories recursively")
 DETECT_POTENTIALLY_UNWANTED_APPLICATIONS = _("Detect potentially unwanted applications")
 DETECT_SENSITIVE_DATA = _("Detect sensitive data")
-SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS = _("Social Security Numbers and credit card details")
+SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS = _(
+    "Social Security Numbers and credit card details"
+)
 ENABLE_HEURISTIC_ALERTING = _("Enable heuristic alerting")
 DELETE_LOGS_AUTOMATICALLY_ON_EXIT = _("Delete logs automatically on exit")
 UPDATE_MALWARE_DATABASE_AT_LAUNCH = _("Update malware database at launch")

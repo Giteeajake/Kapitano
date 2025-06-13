@@ -83,4 +83,3 @@ class Update(Gtk.Box):
                 UNABLE_TO_REFRESH_DEFINITIONS,
                 "face-sick-symbolic",
             )
-

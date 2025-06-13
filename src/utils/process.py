@@ -1,11 +1,6 @@
 from gi.repository import Gio, GLib
 from .paths_config import CLAMAV_EXECUTABLES
-from .messages import (
-    ERROR,
-    NO_COMMAND_PROVIDED,
-    ACTION_NOT_PERMITTED,
-    OUTPUT_IS_BINARY
-)
+from .messages import ERROR, NO_COMMAND_PROVIDED, ACTION_NOT_PERMITTED, OUTPUT_IS_BINARY
 
 
 def report_result(callback: callable, success: bool, message: str) -> None:

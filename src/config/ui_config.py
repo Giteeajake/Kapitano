@@ -20,4 +20,3 @@ MENU_ITEMS = [
     (KEYBOARD_SHORTCUTS, "app.shortcuts"),
     (ABOUT_KAPITANO, "app.about"),
 ]
-

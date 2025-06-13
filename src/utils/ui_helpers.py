@@ -65,4 +65,3 @@ def get_logbook_structure(entry):
     )
 
     return structure
-

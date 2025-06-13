@@ -7,4 +7,4 @@ class LogbookEntryDialog(PreferencesWindow):
 
     def __init__(self, log_entry, **kwargs):
         structure = get_logbook_structure(log_entry)
-        super().__init__(structure=structure, search_enabled=False, **kwargs)
+        super().__init__(structure=structure, **kwargs)

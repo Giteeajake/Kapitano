@@ -21,4 +21,3 @@ SHORTCUTS = {
         "shortcuts": ["<primary>slash"],
     },
 }
-
