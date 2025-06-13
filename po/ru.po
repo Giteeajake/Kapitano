@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 10:42+0000\n"
+"PO-Revision-Date: 2025-06-13 11:02+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -93,49 +93,49 @@ msgstr "Просмотр отчётов о сканировании"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
-msgstr ""
+msgstr "Обновление определений вредоносных программ"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:4
 msgid "Scan directories recursively"
-msgstr ""
+msgstr "Рекурсивное сканирование каталогов"
 
 #: src/messages/messages.py:5
 msgid "Detect potentially unwanted applications"
-msgstr ""
+msgstr "Обнаружение потенциально нежелательных приложений"
 
 #: src/messages/messages.py:6
 msgid "Detect sensitive data"
-msgstr ""
+msgstr "Обнаружение чувствительных данных"
 
 #: src/messages/messages.py:8
 msgid "Social Security Numbers and credit card details"
-msgstr ""
+msgstr "Номера социального страхования и данные кредитных карт"
 
 #: src/messages/messages.py:10
 msgid "Enable heuristic alerting"
-msgstr ""
+msgstr "Включить эвристические оповещения"
 
 #: src/messages/messages.py:11
 msgid "Delete logs automatically on exit"
-msgstr ""
+msgstr "Автоматически удалять журналы при выходе"
 
 #: src/messages/messages.py:12
 msgid "Update malware database at launch"
-msgstr ""
+msgstr "Обновление базы данных вредоносных программ при запуске"
 
 #. config/shortcuts_config.py
 #: src/messages/messages.py:15
 msgid "Quit"
-msgstr ""
+msgstr "Выйти"
 
 #: src/messages/messages.py:16 src/messages/messages.py:26
 msgid "Preferences"
-msgstr ""
+msgstr "Параметры"
 
 #: src/messages/messages.py:17
 msgid "About"
-msgstr ""
+msgstr "О"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
