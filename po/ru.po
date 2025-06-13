@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 11:06+0000\n"
+"PO-Revision-Date: 2025-06-13 11:26+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -143,41 +143,41 @@ msgstr "Показать горячие клавиши"
 
 #: src/messages/messages.py:19
 msgid "General"
-msgstr ""
+msgstr "Общие"
 
 #: src/messages/messages.py:24
 msgid "Community Contributors"
-msgstr ""
+msgstr "Участники сообщества"
 
 #: src/messages/messages.py:25
 msgid "Main Menu"
-msgstr ""
+msgstr "Главное меню"
 
 #: src/messages/messages.py:27
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Комбинации клавиш"
 
 #: src/messages/messages.py:28
 msgid "About Kapitano"
-msgstr ""
+msgstr "О Капитане"
 
 #. utils/clamav.py
 #: src/messages/messages.py:31
 msgid "No files available for scanning."
-msgstr ""
+msgstr "Нет файлов для сканирования."
 
 #: src/messages/messages.py:32
 msgid "Unknown"
-msgstr ""
+msgstr "Неизвестно"
 
 #. utils/process.py
 #: src/messages/messages.py:35
 msgid "Error"
-msgstr ""
+msgstr "Ошибка"
 
 #: src/messages/messages.py:36
 msgid "No command provided."
-msgstr ""
+msgstr "Никаких команд не предусмотрено."
 
 #: src/messages/messages.py:37
 msgid "This action is not permitted."
