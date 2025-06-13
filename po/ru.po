@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-13 08:17+0000\n"
-"PO-Revision-Date: 2025-06-13 12:00+0000\n"
+"PO-Revision-Date: 2025-06-13 13:37+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
@@ -27,7 +27,6 @@ msgid "Kapitano"
 msgstr "Капитан"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
-#, fuzzy
 msgid "GTK;"
 msgstr "GTK;"
 
@@ -262,67 +261,67 @@ msgstr "Все системы защищены!"
 
 #: src/messages/messages.py:64
 msgid "Hostile Contact"
-msgstr ""
+msgstr "Враждебный контакт"
 
 #: src/messages/messages.py:65
 msgid "Battle stations, prepare to engage!"
-msgstr ""
+msgstr "Боевые посты, приготовиться к бою!"
 
 #: src/messages/messages.py:66
 msgid "Mission Abort"
-msgstr ""
+msgstr "Задание отменено"
 
 #: src/messages/messages.py:67
 msgid "Red alert! Damage control teams, report!"
-msgstr ""
+msgstr "Красная тревога! Команды контроля повреждений, доложите!"
 
 #: src/messages/messages.py:68
 msgid "Not Combat-Ready"
-msgstr ""
+msgstr "Не готов к бою"
 
 #: src/messages/messages.py:69
 msgid "Update malware definitions before scanning."
-msgstr ""
+msgstr "Обновите определения вредоносных программ перед сканированием."
 
 #. widgets/radar/scan_target_selector.py
 #: src/messages/messages.py:72
 msgid "Awaiting Orders"
-msgstr ""
+msgstr "Ожидание распоряжений"
 
 #: src/messages/messages.py:73
 msgid "Designate targets to initiate scan."
-msgstr ""
+msgstr "Определите цели для запуска сканирования."
 
 #: src/messages/messages.py:74
 msgid "Select Files"
-msgstr ""
+msgstr "Выбрать файлы"
 
 #: src/messages/messages.py:75
 msgid "Select Folders"
-msgstr ""
+msgstr "Выбрать папки"
 
 #. widgets/update/update.py
 #: src/messages/messages.py:78
 msgid "Check for Updates"
-msgstr ""
+msgstr "Проверить обновления"
 
 #: src/messages/messages.py:79
 msgid "Logistics Failure"
-msgstr ""
+msgstr "Сбой логистики"
 
 #: src/messages/messages.py:80
 msgid "Unable to refresh malware definitions!"
-msgstr ""
+msgstr "Не удалось обновить определения вредоносных программ!"
 
 #. widgets/window.py
 #: src/messages/messages.py:83
 msgid "Radar"
-msgstr ""
+msgstr "Радар"
 
 #: src/messages/messages.py:84
 msgid "Logbook"
-msgstr ""
+msgstr "Журнал"
 
 #: src/messages/messages.py:85
 msgid "Update"
-msgstr ""
+msgstr "Обновить"
