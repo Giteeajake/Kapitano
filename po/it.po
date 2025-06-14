@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-13 12:00+0000\n"
+"PO-Revision-Date: 2025-06-14 07:08+0000\n"
 "Last-Translator: albanobattistella <albanobattistella@noreply.codeberg.org>\n"
 "Language-Team: Italian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/it/>\n"
@@ -35,55 +35,35 @@ msgid "Stay safe from malware"
 msgstr "Proteggiti dal malware"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
-#, fuzzy
-#| msgid ""
-#| "Yer trusty antivirus captain o' the digital seas, huntin' malware, "
-#| "viruses, and threats!"
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
-msgstr ""
-"Il tuo fidato antivirus, capitano dei mari digitali, a caccia di malware, "
-"virus e minacce!"
+msgstr "Il tuo capitano antivirus per rilevare malware, virus e minacce!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
-#, fuzzy
-#| msgid ""
-#| "🔍 Scans files an' folders for hidden dangers, spyware, an' harmful "
-#| "software."
 msgid ""
 "Scans files and folders for hidden dangers, spyware, and harmful software."
 msgstr ""
-"🔍 Esegue la scansione di file e cartelle alla ricerca di pericoli nascosti, "
+"Esegue la scansione di file e cartelle alla ricerca di pericoli nascosti, "
 "spyware e software dannosi."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
-#, fuzzy
-#| msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
-msgstr "☠️ Rileva trojan, worm, backdoor, adware e programmi indesiderati."
+msgstr "Rileva trojan, worm, backdoor, adware e programmi indesiderati."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
-#, fuzzy
-#| msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
 msgid "Logs every infection, alert, and suspicious finding on your system."
-msgstr ""
-"📜 Registra ogni infezione, avvisa, per un 'rilevamento sospetto' nella tua "
-"rete."
+msgstr "Registra ogni infezione, avviso e rilevamento sospetto sul tuo sistema."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
-#, fuzzy
-#| msgid ""
-#| "🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
-#| "guarded."
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
 msgstr ""
-"🔄 Recupera nuove definizioni dei virus, se lo consenti, per proteggere il "
-"tuo sistema."
+"Aggiorna regolarmente le definizioni dei virus, se lo consenti, per "
+"proteggere il tuo sistema."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
-msgstr ""
+msgstr "Manteniamo il tuo sistema sicuro e protetto ogni giorno!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
