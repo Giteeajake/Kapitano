@@ -38,27 +38,27 @@
   <screenshots>
 
     <screenshot type="default">
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/hostile_contact.png</image>
-      <caption>Review suspicious finds</caption>
-    </screenshot>
-
-    <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/condition_green.png</image>
-      <caption>No dangers spotted</caption>
-    </screenshot>
-
-    <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/radar.png</image>
-      <caption>Scan files and folders</caption>
-    </screenshot>
-
-    <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/logbook.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/logbook.png</image>
       <caption>View scan reports</caption>
     </screenshot>
 
     <screenshot>
-      <image>https://codeberg.org/zynequ/Kapitano/media/commit/9f0983abcd4bbf25290121bea74aec41d783ea11/assets/update.png</image>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/radar.png</image>
+      <caption>Scan files and folders</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/hostile_contact.png</image>
+      <caption>Review suspicious finds</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/condition_green.png</image>
+      <caption>No dangers spotted</caption>
+    </screenshot>
+
+    <screenshot>
+      <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/update.png</image>
       <caption>Update malware definitions</caption>
     </screenshot>
 
