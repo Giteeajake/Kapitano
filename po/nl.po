@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the kapitano package.
 # Vistaus <vistaus@noreply.codeberg.org>, 2025.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-13 09:52+0000\n"
-"Last-Translator: Vistaus <vistaus@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-14 07:08+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: Dutch <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/nl/>\n"
 "Language: nl\n"
@@ -35,55 +36,39 @@ msgid "Stay safe from malware"
 msgstr "Bescherm uzelf tegen malware"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
-#, fuzzy
-#| msgid ""
-#| "Yer trusty antivirus captain o' the digital seas, huntin' malware, "
-#| "viruses, and threats!"
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
 msgstr ""
-"Uw nederige antivirusbutler van het digitale landgoed, die ongenode gasten "
-"buitenhoudt!"
+"Jouw antiviruskapitein voor het opsporen van malware, virussen en "
+"bedreigingen!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
-#, fuzzy
-#| msgid ""
-#| "🔍 Scans files an' folders for hidden dangers, spyware, an' harmful "
-#| "software."
 msgid ""
 "Scans files and folders for hidden dangers, spyware, and harmful software."
 msgstr ""
-"🔍 Scant bestanden en mappen op gevaren, spyware en schadelijke software."
+"Scant bestanden en mappen op verborgen gevaren, spyware en schadelijke "
+"software."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
-#, fuzzy
-#| msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
 msgstr ""
-"☠️ Detecteert trojaanse paarden, wormen, backdoors, adware en ongewenste "
-"programma's."
+"Detecteert trojaanse paarden, wormen, backdoors, adware en ongewenste "
+"programma’s."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
-#, fuzzy
-#| msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
 msgid "Logs every infection, alert, and suspicious finding on your system."
-msgstr ""
-"📜 Logt elke infectie, waarschuwing en verdachte zaken in uw etablissement."
+msgstr "Logt elke infectie, waarschuwing en verdachte vondst op je systeem."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
-#, fuzzy
-#| msgid ""
-#| "🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
-#| "guarded."
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
 msgstr ""
-"🔄 Voorziet u dagelijks van verse virusdefinities — indien u akkoord gaat — "
-"om uw systeem veilig te houden."
+"Werkt virusdefinities regelmatig bij — als je dat toestaat — om je systeem "
+"beschermd te houden."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
-msgstr ""
+msgstr "Houdt je systeem elke dag veilig en betrouwbaar!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
