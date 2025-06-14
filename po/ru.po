@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the kapitano package.
 # semicov <semicov@noreply.codeberg.org>, 2025.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-14 07:08+0000\n"
-"Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-14 13:30+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
 "Language: ru\n"
@@ -24,7 +25,7 @@ msgstr ""
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
 #: src/messages/messages.py:22
 msgid "Kapitano"
-msgstr "Капитан"
+msgstr "Капитано"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;"
