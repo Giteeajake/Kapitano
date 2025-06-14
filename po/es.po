@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-05 10:47+0000\n"
+"PO-Revision-Date: 2025-06-14 13:30+0000\n"
 "Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: Spanish <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/es/>\n"
@@ -23,11 +23,11 @@ msgstr ""
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
 #: src/messages/messages.py:22
 msgid "Kapitano"
-msgstr ""
+msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;"
-msgstr ""
+msgstr "GTK;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:23
