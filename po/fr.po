@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the kapitano package.
 # Hoscko <hoscko@noreply.codeberg.org>, 2025.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-14 06:26+0000\n"
-"Last-Translator: Hoscko <hoscko@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-14 07:08+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
 "Language-Team: French <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/fr/>\n"
 "Language: fr\n"
@@ -31,62 +32,45 @@ msgstr "GTK;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:23
-#, fuzzy
 msgid "Stay safe from malware"
-msgstr "Restez en sécurité"
+msgstr "Restez protégé contre les logiciels malveillants"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
-#, fuzzy
-#| msgid ""
-#| "Yer trusty antivirus captain o' the digital seas, huntin' malware, "
-#| "viruses, and threats!"
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
 msgstr ""
-"Votre capitaine antivirus des mers numériques, chasseur de logiciel "
-"malveillant, virus, et menaces !"
+"Votre capitaine antivirus pour détecter les malwares, virus et autres "
+"menaces !"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
-#, fuzzy
-#| msgid ""
-#| "🔍 Scans files an' folders for hidden dangers, spyware, an' harmful "
-#| "software."
 msgid ""
 "Scans files and folders for hidden dangers, spyware, and harmful software."
 msgstr ""
-"🔍 Analysez des fichiers et dossiers pour des dangers dissimulés, logiciel "
-"espion, et logiciel nocif."
+"Analyse les fichiers et dossiers à la recherche de dangers cachés, de "
+"logiciels espions et de programmes nuisibles."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
-#, fuzzy
-#| msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
 msgstr ""
-"☠️ Détecte chevaux de Troie, vers, portes dérobées, publiciel, et programmes "
-"non souhaités."
+"Détecte chevaux de Troie, vers, portes dérobées, publiciels et programmes "
+"indésirables."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
-#, fuzzy
-#| msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
 msgid "Logs every infection, alert, and suspicious finding on your system."
 msgstr ""
-"📜 Enregistre toute les infections, alerte, et 'trouvailles suspicieuse' "
-"dans votre filet."
+"Enregistre chaque infection, alerte et élément suspect trouvé sur votre "
+"système."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
-#, fuzzy
-#| msgid ""
-#| "🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
-#| "guarded."
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
 msgstr ""
-"🔄 Recherche les nouvelles menaces - si nous le pouvons - pour garder votre "
-"système sûr."
+"Met à jour régulièrement les définitions de virus — si vous l'autorisez — "
+"pour garder votre système protégé."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
-msgstr ""
+msgstr "Protège votre système au quotidien, en toute sécurité !"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
@@ -240,9 +224,8 @@ msgstr "Supprimer"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:53
-#, fuzzy
 msgid "All Clear"
-msgstr "Fin d'alerte"
+msgstr "Rien à signaler"
 
 #: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
@@ -263,12 +246,10 @@ msgid "Identify Threat"
 msgstr "Identifier de la menace"
 
 #: src/messages/messages.py:60
-#, fuzzy
 msgid "Recheck Readiness"
 msgstr "Revérifier la préparation"
 
 #: src/messages/messages.py:61
-#, fuzzy
 msgid "Condition Green"
 msgstr "Condition verte"
 
@@ -289,7 +270,6 @@ msgid "Mission Abort"
 msgstr "Mission annulée"
 
 #: src/messages/messages.py:66
-#, fuzzy
 msgid "Red alert! Damage control teams, report!"
 msgstr "Alerte rouge ! Équipe d'analyse, au rapport !"
 
