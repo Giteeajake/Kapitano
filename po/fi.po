@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-14 15:58+0000\n"
+"PO-Revision-Date: 2025-06-14 21:48+0000\n"
 "Last-Translator: artnay <artnay@noreply.codeberg.org>\n"
 "Language-Team: Finnish <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/fi/>\n"
@@ -54,13 +54,15 @@ msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "Logs every infection, alert, and suspicious finding on your system."
-msgstr ""
+msgstr "Lokittaa jokaisen tartunnan, hälytyksen ja epäilyttävän löydöksen."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
 msgstr ""
+"Päivittää virusmääritykset säännöllisesti, jos sallit, pitääkseen "
+"järjestelmän suojattuna."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
@@ -68,7 +70,7 @@ msgstr "Pitää järjestelmäsi turvassa ja suojattuna joka päivä!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
-msgstr ""
+msgstr "Katselmoi epäilyttävät löydökset"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
 msgid "No dangers spotted"
@@ -181,7 +183,7 @@ msgstr "Tuloste on binääriä."
 #. utils/ui_helpers.py
 #: src/messages/messages.py:40
 msgid "Hostiles"
-msgstr ""
+msgstr "Viholliset"
 
 #: src/messages/messages.py:41
 msgid "Report"
@@ -193,7 +195,7 @@ msgstr "Päivä"
 
 #: src/messages/messages.py:43
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "Vihollisia havaittu"
 
 #: src/messages/messages.py:44
 msgid "Duration"
@@ -228,7 +230,7 @@ msgstr "Operaation aikana ei kohdattu vihamielistä toimintaa."
 #: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} vihollista"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:58
@@ -253,19 +255,19 @@ msgstr "Kaikki turvassa!"
 
 #: src/messages/messages.py:63
 msgid "Hostile Contact"
-msgstr ""
+msgstr "Vihollinen kohdattu"
 
 #: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
-msgstr ""
+msgstr "Taisteluasemiin, valmistautukaa puolustautumaan!"
 
 #: src/messages/messages.py:65
 msgid "Mission Abort"
-msgstr ""
+msgstr "Tehtävä keskeytetty"
 
 #: src/messages/messages.py:66
 msgid "Red alert! Damage control teams, report!"
-msgstr ""
+msgstr "Punainen hälytys! Raportoikaa vauriot!"
 
 #: src/messages/messages.py:67
 msgid "Not Combat-Ready"
