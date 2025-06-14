@@ -4,51 +4,62 @@
 
 # Kapitano
 
-Yer fearless captain o' the digital seas, huntin' malware to keep Linux shipshape!
+A modern, user-friendly malware scanner for Linux.
 
 <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'>
   <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
 </a>
 
-## 🦜 Mission
 
-* 🔍 Scans yer files for hidden curses an' malware
-* ☠️ Sniffs out viruses, rogue stowaways, and unwanted scallywags
-* 📜 Keeps record o' every threat ye catch in the net
-* 🔄 Can fetch fresh threat maps — if ye let it — to steer clear o' danger
-* 🧼 Sleek looks, smooth sailin' — all thanks to GTK 4 and libadwaita!
+## About
 
-Inspired by [ClamTk](https://github.com/dave-theunsub/clamtk), but crafted from scratch with a fresh coat o' paint!
+Kapitano is a personal hobby project with no corporate backing. I'm not affiliated with ClamAV, Cisco Talos, or any other organization. 
 
-## ❓ Frequently Asked Questions
+As a solo developer and FOSS supporter, this is my way of learning and giving back to the community.
 
-Have questions, matey? [Look here!](https://codeberg.org/zynequ/Kapitano/wiki)
+Development time is limited, but if you find Kapitano useful, feel free to contribute via pull requests or buy me a coffee.
 
-## 📜 License
 
-Open and free, sailing under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) banner.
+## Mission
 
-#### 📦 Dependencies
+* 🔍 Scan files and folders for malware
+* ☠️ Detect viruses, unwanted software, and threats
+* 📜 View logs of past scans
+* 🔄 Update virus definitions using ClamAV
+* 🧼 Built with GTK 4 and libadwaita for a polished experience
 
-* **Logo:** A fine pirate emblem forged by Smashicons on Flaticon — [open their treasure map](https://www.flaticon.com/free-icons/pirate).
-* **JSON-C:** [MIT License](https://opensource.org/licenses/MIT) — [see their terms](https://github.com/json-c/json-c).
-* **ClamAV:** [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) with extra scrolls — [check their tomes](https://github.com/Cisco-Talos/clamav#licensing).
 
-## 🤝 Join Us!
+## Support
 
-Help make our ship stronger, me hearties — translate, code, or just spread the word across the seven seas!
+Need help or more information?  
+Check out the [wiki](https://codeberg.org/zynequ/Kapitano/wiki) for FAQs and build instructions.
+
+
+## License
+
+This project is licensed under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html).
+
+### Disclaimer
+
+Kapitano is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of **MERCHANTABILITY** or **FITNESS FOR A PARTICULAR PURPOSE**. See the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.html) for more details.
+
+### Dependencies
+
+* **Logo:** Icon by Smashicons on Flaticon — [source](https://www.flaticon.com/free-icons/pirate)
+* **JSON-C:** [MIT License](https://opensource.org/licenses/MIT) — [repository](https://github.com/json-c/json-c)
+* **ClamAV:** [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) — [license info](https://github.com/Cisco-Talos/clamav#licensing)
+
+
+## Contributing
+
+Contributions are welcome — whether code, translations, or feedback.
 
 <a href="https://translate.codeberg.org/engage/kapitano/">
   <img src="https://translate.codeberg.org/widget/kapitano/kapitano/horizontal-auto.svg" />
 </a>
 
 
-## 🧑‍✈️ The Crew
+## Thank You
 
-A hearty thanks to all ye brave sailors who’ve kept this ship seaworthy — [Meet the crew!](https://codeberg.org/zynequ/Kapitano/activity/contributors)
+Thanks to [all contributors](https://codeberg.org/zynequ/Kapitano/activity/contributors) and users who support the project.  
 
----
-
-Contributions welcome, matey. We sail under the flag of freedom — libre and open source, through and through. ⚓
-
-May no malware darken yer deck again! 🏴‍☠️
