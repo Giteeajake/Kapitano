@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-14 13:30+0000\n"
-"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-14 21:48+0000\n"
+"Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/ru/>\n"
 "Language: ru\n"
@@ -119,7 +119,7 @@ msgstr "Автоматически удалять журналы при выхо
 
 #: src/messages/messages.py:12
 msgid "Update malware database at launch"
-msgstr "Обновление базы данных вредоносных программ при запуске"
+msgstr "Обновление базы вредоносных программ при запуске"
 
 #. config/shortcuts_config.py
 #: src/messages/messages.py:15
@@ -132,7 +132,7 @@ msgstr "Параметры"
 
 #: src/messages/messages.py:17
 msgid "About"
-msgstr "О"
+msgstr "О приложении"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
@@ -156,7 +156,7 @@ msgstr "Комбинации клавиш"
 
 #: src/messages/messages.py:27
 msgid "About Kapitano"
-msgstr "О Капитане"
+msgstr "О Капитано"
 
 #. utils/clamav.py
 #: src/messages/messages.py:30
