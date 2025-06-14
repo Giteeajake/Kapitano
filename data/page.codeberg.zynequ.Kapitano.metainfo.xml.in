@@ -7,14 +7,14 @@
   <name>Kapitano</name>
   <summary>Stay safe from malware</summary>
   <description>
-    <p>Yer trusty antivirus captain o' the digital seas, huntin' malware, viruses, and threats!</p>
+    <p>Your antivirus captain for detecting malware, viruses, and threats!</p>
     <ul>
-      <li>🔍 Scans files an' folders for hidden dangers, spyware, an' harmful software.</li>
-      <li>☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs.</li>
-      <li>📜 Logs every infection, alert, an' suspicious findin' in yer net.</li>
-      <li>🔄 Fetches fresh virus definitions — if ye allow — to keep yer system guarded.</li>
+      <li>Scans files and folders for hidden dangers, spyware, and harmful software.</li>
+      <li>Detects trojans, worms, backdoors, adware, and unwanted programs.</li>
+      <li>Logs every infection, alert, and suspicious finding on your system.</li>
+      <li>Updates virus definitions regularly—if you allow—to keep your system protected.</li>
     </ul>
-    <p>May no malware darken yer deck again! 🏴‍☠️</p>
+    <p>Keeping your system safe and secure every day!</p>
   </description>
 
   <developer id="page.codeberg.zynequ">
