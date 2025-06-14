@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-13 08:17+0000\n"
+"POT-Creation-Date: 2025-06-14 06:26+0000\n"
 "PO-Revision-Date: 2025-06-14 06:26+0000\n"
 "Last-Translator: Hoscko <hoscko@noreply.codeberg.org>\n"
 "Language-Team: French <https://translate.codeberg.org/projects/kapitano/"
@@ -36,43 +36,57 @@ msgid "Stay safe from malware"
 msgstr "Restez en sécurité"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
-msgid ""
-"Yer trusty antivirus captain o' the digital seas, huntin' malware, viruses, "
-"and threats!"
+#, fuzzy
+#| msgid ""
+#| "Yer trusty antivirus captain o' the digital seas, huntin' malware, "
+#| "viruses, and threats!"
+msgid "Your antivirus captain for detecting malware, viruses, and threats!"
 msgstr ""
 "Votre capitaine antivirus des mers numériques, chasseur de logiciel "
 "malveillant, virus, et menaces !"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
+#, fuzzy
+#| msgid ""
+#| "🔍 Scans files an' folders for hidden dangers, spyware, an' harmful "
+#| "software."
 msgid ""
-"🔍 Scans files an' folders for hidden dangers, spyware, an' harmful software."
+"Scans files and folders for hidden dangers, spyware, and harmful software."
 msgstr ""
 "🔍 Analysez des fichiers et dossiers pour des dangers dissimulés, logiciel "
 "espion, et logiciel nocif."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
-msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
+#, fuzzy
+#| msgid "☠️ Detects trojans, worms, backdoors, adware, an' unwanted programs."
+msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
 msgstr ""
 "☠️ Détecte chevaux de Troie, vers, portes dérobées, publiciel, et programmes "
 "non souhaités."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
-msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
+#, fuzzy
+#| msgid "📜 Logs every infection, alert, an' suspicious findin' in yer net."
+msgid "Logs every infection, alert, and suspicious finding on your system."
 msgstr ""
 "📜 Enregistre toute les infections, alerte, et 'trouvailles suspicieuse' "
 "dans votre filet."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
+#, fuzzy
+#| msgid ""
+#| "🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
+#| "guarded."
 msgid ""
-"🔄 Fetches fresh virus definitions — if ye allow — to keep yer system "
-"guarded."
+"Updates virus definitions regularly—if you allow—to keep your system "
+"protected."
 msgstr ""
 "🔄 Recherche les nouvelles menaces - si nous le pouvons - pour garder votre "
 "système sûr."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
-msgid "May no malware darken yer deck again! 🏴‍☠️"
-msgstr "Qu'aucune menace n'assombrisse votre horizon ! 🏴‍☠️"
+msgid "Keeping your system safe and secure every day!"
+msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
@@ -128,7 +142,7 @@ msgstr "Mettre à jour la base virale au lancement"
 msgid "Quit"
 msgstr "Quitter"
 
-#: src/messages/messages.py:16 src/messages/messages.py:26
+#: src/messages/messages.py:16
 msgid "Preferences"
 msgstr "Paramètres"
 
@@ -152,180 +166,183 @@ msgstr "Contributeurs"
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/messages/messages.py:27
+#: src/messages/messages.py:26
 msgid "Keyboard Shortcuts"
 msgstr "Raccourcis claviers"
 
-#: src/messages/messages.py:28
+#: src/messages/messages.py:27
 msgid "About Kapitano"
 msgstr "À propos de Kapitano"
 
 #. utils/clamav.py
-#: src/messages/messages.py:31
+#: src/messages/messages.py:30
 msgid "No files available for scanning."
 msgstr "Aucun fichier disponible à l'analyse."
 
-#: src/messages/messages.py:32
+#: src/messages/messages.py:31
 msgid "Unknown"
 msgstr "Inconnu"
 
 #. utils/process.py
-#: src/messages/messages.py:35
+#: src/messages/messages.py:34
 msgid "Error"
 msgstr "Erreur"
 
-#: src/messages/messages.py:36
+#: src/messages/messages.py:35
 msgid "No command provided."
 msgstr "Aucune commande reçue."
 
-#: src/messages/messages.py:37
+#: src/messages/messages.py:36
 msgid "This action is not permitted."
 msgstr "Cette action n'est pas permise."
 
-#: src/messages/messages.py:38
+#: src/messages/messages.py:37
 msgid "The output is binary."
 msgstr "Le résultat est binaire."
 
 #. utils/ui_helpers.py
-#: src/messages/messages.py:41
+#: src/messages/messages.py:40
 msgid "Hostiles"
 msgstr "Menaces"
 
-#: src/messages/messages.py:42
+#: src/messages/messages.py:41
 msgid "Report"
 msgstr "Rapport"
 
-#: src/messages/messages.py:43
+#: src/messages/messages.py:42
 msgid "Date"
 msgstr "Date"
 
-#: src/messages/messages.py:44
+#: src/messages/messages.py:43
 msgid "Hostiles Detected"
 msgstr "Menaces détectées"
 
-#: src/messages/messages.py:45
+#: src/messages/messages.py:44
 msgid "Duration"
 msgstr "Durée"
 
-#: src/messages/messages.py:46
+#: src/messages/messages.py:45
 msgid "Engine"
 msgstr "Moteur"
 
 #. widgets/base/base_list_view.py
-#: src/messages/messages.py:49
+#: src/messages/messages.py:48
 msgid "No items found"
 msgstr "Aucun résultat"
 
-#: src/messages/messages.py:50
+#: src/messages/messages.py:49
 msgid "There are no entries to show."
 msgstr "Il n'y a pas de résultat à afficher."
 
-#: src/messages/messages.py:51
+#: src/messages/messages.py:50
 msgid "Delete"
 msgstr "Supprimer"
 
 #. widgets/logbook/logbook.py
-#: src/messages/messages.py:54
+#: src/messages/messages.py:53
 #, fuzzy
 msgid "All Clear"
 msgstr "Fin d'alerte"
 
-#: src/messages/messages.py:55
+#: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
 msgstr "Aucune menace détectée durant l'analyse."
 
-#: src/messages/messages.py:56
+#: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
 msgstr "{n} menace(s)"
 
 #. widgets/radar/scan_result_page.py
-#: src/messages/messages.py:59
+#: src/messages/messages.py:58
 msgid "Scan Another"
 msgstr "Analyser un autre"
 
-#: src/messages/messages.py:60
+#: src/messages/messages.py:59
 msgid "Identify Threat"
 msgstr "Identifier de la menace"
 
-#: src/messages/messages.py:61
+#: src/messages/messages.py:60
 #, fuzzy
 msgid "Recheck Readiness"
 msgstr "Revérifier la préparation"
 
-#: src/messages/messages.py:62
+#: src/messages/messages.py:61
 #, fuzzy
 msgid "Condition Green"
 msgstr "Condition verte"
 
-#: src/messages/messages.py:63
+#: src/messages/messages.py:62
 msgid "All systems secure!"
 msgstr "Systèmes sécurisés !"
 
-#: src/messages/messages.py:64
+#: src/messages/messages.py:63
 msgid "Hostile Contact"
 msgstr "Contact hostile"
 
-#: src/messages/messages.py:65
+#: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
 msgstr "Postes de combat, préparez l'assault !"
 
-#: src/messages/messages.py:66
+#: src/messages/messages.py:65
 msgid "Mission Abort"
 msgstr "Mission annulée"
 
-#: src/messages/messages.py:67
+#: src/messages/messages.py:66
 #, fuzzy
 msgid "Red alert! Damage control teams, report!"
 msgstr "Alerte rouge ! Équipe d'analyse, au rapport !"
 
-#: src/messages/messages.py:68
+#: src/messages/messages.py:67
 msgid "Not Combat-Ready"
 msgstr "Pas prêt pour la bataille"
 
-#: src/messages/messages.py:69
+#: src/messages/messages.py:68
 msgid "Update malware definitions before scanning."
 msgstr "Mettre à jour la base virale avant d'analyser."
 
 #. widgets/radar/scan_target_selector.py
-#: src/messages/messages.py:72
+#: src/messages/messages.py:71
 msgid "Awaiting Orders"
 msgstr "En attente des ordres"
 
-#: src/messages/messages.py:73
+#: src/messages/messages.py:72
 msgid "Designate targets to initiate scan."
 msgstr "Désignez des cibles pour commencer l'analyse."
 
-#: src/messages/messages.py:74
+#: src/messages/messages.py:73
 msgid "Select Files"
 msgstr "Sélectionner des fichiers"
 
-#: src/messages/messages.py:75
+#: src/messages/messages.py:74
 msgid "Select Folders"
 msgstr "Sélectionner des dossiers"
 
 #. widgets/update/update.py
-#: src/messages/messages.py:78
+#: src/messages/messages.py:77
 msgid "Check for Updates"
 msgstr "Vérifier les mises à jour"
 
-#: src/messages/messages.py:79
+#: src/messages/messages.py:78
 msgid "Logistics Failure"
 msgstr "Échec logistique"
 
-#: src/messages/messages.py:80
+#: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
 msgstr "Impossible de mettre la jour la base virale !"
 
 #. widgets/window.py
-#: src/messages/messages.py:83
+#: src/messages/messages.py:82
 msgid "Radar"
 msgstr "Radar"
 
-#: src/messages/messages.py:84
+#: src/messages/messages.py:83
 msgid "Logbook"
 msgstr "Registre"
 
-#: src/messages/messages.py:85
+#: src/messages/messages.py:84
 msgid "Update"
 msgstr "Mettre à jour"
+
+#~ msgid "May no malware darken yer deck again! 🏴‍☠️"
+#~ msgstr "Qu'aucune menace n'assombrisse votre horizon ! 🏴‍☠️"
