@@ -45,7 +45,7 @@ class ScanResultPage(BaseStatusPage):
                     self.set_status(
                         HOSTILE_CONTACT,
                         BATTLE_STATIONS,
-                        "face-devilish-symbolic",
+                        "dialog-warning-symbolic",
                     )
             else:
                 self.set_status(
