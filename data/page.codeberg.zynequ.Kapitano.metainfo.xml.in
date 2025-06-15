@@ -66,6 +66,16 @@
 
   <releases>
 
+    <release version="1.1.1" date="2025-06-15">
+      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.1</url>
+      <description translate="no">
+        <p>Added new languages</p>
+        <ul>
+          <li>Finnish (@artnay), Spanish (@Chrissy), Turkish (@quirxkaan), Simplified Chinese (@poesty)</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="1.1" date="2025-06-14">
       <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1</url>
       <description translate="no">
