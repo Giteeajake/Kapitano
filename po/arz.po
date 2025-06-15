@@ -7,305 +7,316 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2025-06-15 15:34+0000\n"
+"Last-Translator: ygames1914A <ygames1914a@noreply.codeberg.org>\n"
+"Language-Team: Arabic (Egyptian) <https://translate.codeberg.org/projects/"
+"kapitano/kapitano/arz/>\n"
 "Language: arz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? "
+"2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) "
+"? 4 : 5))));\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
 #: src/messages/messages.py:22
 msgid "Kapitano"
-msgstr ""
+msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;"
-msgstr ""
+msgstr "GTK;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:23
 msgid "Stay safe from malware"
-msgstr ""
+msgstr "خليك في امان من الفايرس"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
 msgstr ""
+"كابتن الأنتي فايروس بتاعك علشان يكتشف البرامج الضارة، الفيروسات، والتهديدات!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
 "Scans files and folders for hidden dangers, spyware, and harmful software."
 msgstr ""
+"بيفحص الملفات والفولدرات علشان يكتشف المخاطر المخفية، وبرامج التجسس، "
+"والبرامج الضارة."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
 msgstr ""
+"بيكشف التروجنات، والديدان، والباكدورز، والإعلانات المزعجة، والبرامج اللي مش "
+"مرغوب فيها."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "Logs every infection, alert, and suspicious finding on your system."
-msgstr ""
+msgstr ".يسجل كل اصابة, تحذيرات, الاكتشافات المشبوهة علي جهازك"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
 msgstr ""
+"بيحدّث تعريفات الفيروسات بشكل منتظم — لو سمحتله — علشان يفضل جهازك محمي."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
-msgstr ""
+msgstr "بيخلي جهازك امن ومحمي كل يوم!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
-msgstr ""
+msgstr "راجع الاكتشافات الغريبة اللي اكتُشفت"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
 msgid "No dangers spotted"
-msgstr ""
+msgstr "مفيش أي مخاطر اتكشفت"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
 msgid "Scan files and folders"
-msgstr ""
+msgstr "افحص الملفات و الفولدرات"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
 msgid "View scan reports"
-msgstr ""
+msgstr "شوف تقارير الفحص"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
-msgstr ""
+msgstr "حدث تعريفات الفيروسات"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:4
 msgid "Scan directories recursively"
-msgstr ""
+msgstr "افحص كل الفولدرات اللي جوه بعضها"
 
 #: src/messages/messages.py:5
 msgid "Detect potentially unwanted applications"
-msgstr ""
+msgstr "اكشف البرامج اللي ممكن تكون غير مرغوب فيها"
 
 #: src/messages/messages.py:6
 msgid "Detect sensitive data"
-msgstr ""
+msgstr "اكشف البيانات الحساسة"
 
 #: src/messages/messages.py:8
 msgid "Social Security Numbers and credit card details"
-msgstr ""
+msgstr "أرقام الضمان الاجتماعي وتفاصيل كروت الائتمان"
 
 #: src/messages/messages.py:10
 msgid "Enable heuristic alerting"
-msgstr ""
+msgstr "شغّل التنبيهات الذكية"
 
 #: src/messages/messages.py:11
 msgid "Delete logs automatically on exit"
-msgstr ""
+msgstr "امسح السجلات تلقائيًا عند الخروج"
 
 #: src/messages/messages.py:12
 msgid "Update malware database at launch"
-msgstr ""
+msgstr "حدث قاعدة بيانات الفايروات عن فتح البرنامج"
 
 #. config/shortcuts_config.py
 #: src/messages/messages.py:15
 msgid "Quit"
-msgstr ""
+msgstr "خروج"
 
 #: src/messages/messages.py:16
 msgid "Preferences"
-msgstr ""
+msgstr "الإعدادات"
 
 #: src/messages/messages.py:17
 msgid "About"
-msgstr ""
+msgstr "عن"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "اظهار الاختصارات"
 
 #: src/messages/messages.py:19
 msgid "General"
-msgstr ""
+msgstr "عام"
 
 #: src/messages/messages.py:24
 msgid "Community Contributors"
-msgstr ""
+msgstr "المساهمون في المجتمع"
 
 #: src/messages/messages.py:25
 msgid "Main Menu"
-msgstr ""
+msgstr "القائمة الرئيسية"
 
 #: src/messages/messages.py:26
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "اختصارات الكيبورد"
 
 #: src/messages/messages.py:27
 msgid "About Kapitano"
-msgstr ""
+msgstr "عن Kapitano"
 
 #. utils/clamav.py
 #: src/messages/messages.py:30
 msgid "No files available for scanning."
-msgstr ""
+msgstr "مفيش ملفات متاحة للفحص."
 
 #: src/messages/messages.py:31
 msgid "Unknown"
-msgstr ""
+msgstr "غير معروف"
 
 #. utils/process.py
 #: src/messages/messages.py:34
 msgid "Error"
-msgstr ""
+msgstr "خظأ"
 
 #: src/messages/messages.py:35
 msgid "No command provided."
-msgstr ""
+msgstr "مفيش أمر تم تحديده."
 
 #: src/messages/messages.py:36
 msgid "This action is not permitted."
-msgstr ""
+msgstr "الإجراء ده غير مسموح بيه."
 
 #: src/messages/messages.py:37
 msgid "The output is binary."
-msgstr ""
+msgstr "الناتج بصيغة ثنائية (Binary)."
 
 #. utils/ui_helpers.py
 #: src/messages/messages.py:40
 msgid "Hostiles"
-msgstr ""
+msgstr "التهديدات"
 
 #: src/messages/messages.py:41
 msgid "Report"
-msgstr ""
+msgstr "تقرير"
 
 #: src/messages/messages.py:42
 msgid "Date"
-msgstr ""
+msgstr "التاريخ"
 
 #: src/messages/messages.py:43
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "تم اكتشاف تهديدات"
 
 #: src/messages/messages.py:44
 msgid "Duration"
-msgstr ""
+msgstr "مدة"
 
 #: src/messages/messages.py:45
 msgid "Engine"
-msgstr ""
+msgstr "محرك"
 
 #. widgets/base/base_list_view.py
 #: src/messages/messages.py:48
 msgid "No items found"
-msgstr ""
+msgstr "مفيش عناصر موجودة"
 
 #: src/messages/messages.py:49
 msgid "There are no entries to show."
-msgstr ""
+msgstr "مفيش أي بيانات للعرض."
 
 #: src/messages/messages.py:50
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:53
 msgid "All Clear"
-msgstr ""
+msgstr "كلو تمام"
 
 #: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
-msgstr ""
+msgstr "مفيش تهديدات تم تسجيلها أثناء العملية."
 
 #: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} تهديد"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:58
 msgid "Scan Another"
-msgstr ""
+msgstr "افحص حاجة تانية"
 
 #: src/messages/messages.py:59
 msgid "Identify Threat"
-msgstr ""
+msgstr "تعرّف على التهديد"
 
 #: src/messages/messages.py:60
 msgid "Recheck Readiness"
-msgstr ""
+msgstr "أعد التحقق من الجاهزية"
 
 #: src/messages/messages.py:61
 msgid "Condition Green"
-msgstr ""
+msgstr "الوضع آمن"
 
 #: src/messages/messages.py:62
 msgid "All systems secure!"
-msgstr ""
+msgstr "كل الأنظمة مؤمّنة!"
 
 #: src/messages/messages.py:63
 msgid "Hostile Contact"
-msgstr ""
+msgstr "اشتباك مع عدو"
 
 #: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
-msgstr ""
+msgstr "أماكنكم، استعدوا للهجوم!"
 
 #: src/messages/messages.py:65
 msgid "Mission Abort"
-msgstr ""
+msgstr "إلغاء المهمة"
 
 #: src/messages/messages.py:66
 msgid "Red alert! Damage control teams, report!"
-msgstr ""
+msgstr "إنذار أحمر! فرق إصلاح الأعطال, بلغوا الحالة!"
 
 #: src/messages/messages.py:67
 msgid "Not Combat-Ready"
-msgstr ""
+msgstr "مش جاهز للقتال"
 
 #: src/messages/messages.py:68
 msgid "Update malware definitions before scanning."
-msgstr ""
+msgstr "حدث تعريفات الفايروسات قبل اما تعمل فحص."
 
 #. widgets/radar/scan_target_selector.py
 #: src/messages/messages.py:71
 msgid "Awaiting Orders"
-msgstr ""
+msgstr "في انتظار الأوامر"
 
 #: src/messages/messages.py:72
 msgid "Designate targets to initiate scan."
-msgstr ""
+msgstr "حدد الأهداف عشان تبدأ الفحص."
 
 #: src/messages/messages.py:73
 msgid "Select Files"
-msgstr ""
+msgstr "اختر الملفات"
 
 #: src/messages/messages.py:74
 msgid "Select Folders"
-msgstr ""
+msgstr "اختر الفولدرات"
 
 #. widgets/update/update.py
 #: src/messages/messages.py:77
 msgid "Check for Updates"
-msgstr ""
+msgstr "افحص التحديثات"
 
 #: src/messages/messages.py:78
 msgid "Logistics Failure"
-msgstr ""
+msgstr "فشل لوجستي"
 
 #: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
-msgstr ""
+msgstr "مش قادر أحدّث تعريفات الفيروسات!"
 
 #. widgets/window.py
 #: src/messages/messages.py:82
 msgid "Radar"
-msgstr ""
+msgstr "رادار"
 
 #: src/messages/messages.py:83
 msgid "Logbook"
-msgstr ""
+msgstr "سجل الأحداث"
 
 #: src/messages/messages.py:84
 msgid "Update"
-msgstr ""
+msgstr "تحديث"
