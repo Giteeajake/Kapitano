@@ -2,81 +2,85 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the kapitano package.
 # taijuin <taijuin@noreply.codeberg.org>, 2025.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2025-06-15 21:16+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://"
+"translate.codeberg.org/projects/kapitano/kapitano/zh_Hant/>\n"
 "Language: zh_Hant\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
 #: src/messages/messages.py:22
 msgid "Kapitano"
-msgstr ""
+msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;"
-msgstr ""
+msgstr "GTK;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:23
 msgid "Stay safe from malware"
-msgstr ""
+msgstr "遠離惡意軟體"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
-msgstr ""
+msgstr "您的防毒隊長，用於偵測惡意軟體、病毒和威脅！"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
 "Scans files and folders for hidden dangers, spyware, and harmful software."
-msgstr ""
+msgstr "掃描檔案和資料夾，找出隱藏的危險、間諜軟體和有害軟體。"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
-msgstr ""
+msgstr "偵測木馬程式、蠕蟲、後門程式、廣告軟體和有害程式。"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "Logs every infection, alert, and suspicious finding on your system."
-msgstr ""
+msgstr "記錄系統上的每個感染、警示和可疑發現。"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
 msgid ""
 "Updates virus definitions regularly—if you allow—to keep your system "
 "protected."
-msgstr ""
+msgstr "定期更新病毒定義檔 - 如果您允許的話 - 以保護您的系統。"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
 msgid "Keeping your system safe and secure every day!"
-msgstr ""
+msgstr "讓您的系統每天都安全無虞！"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
 msgid "Review suspicious finds"
-msgstr ""
+msgstr "檢視可疑發現"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
 msgid "No dangers spotted"
-msgstr ""
+msgstr "未發現危險"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
 msgid "Scan files and folders"
-msgstr ""
+msgstr "掃描檔案和資料夾"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
 msgid "View scan reports"
-msgstr ""
+msgstr "查看掃描報告"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
-msgstr ""
+msgstr "更新惡意軟體定義檔"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:4
