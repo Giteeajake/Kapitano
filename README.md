@@ -6,17 +6,11 @@
 
 A modern, user-friendly malware scanner for Linux.
 
-<a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'>
-  <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
-</a>
 
-### Community Builds
-
-These packages are maintained by the community and may not always be up to date. If you encounter any issues, please reach out to the respective maintainer instead of reporting them upstream.
-
-| Type     | URL                                                                                                                    | Maintainer |
+| Platform     | Link                                                                                                                    | Maintainer |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
 | Arch Linux | [![AUR](https://img.shields.io/aur/version/kapitano?style=for-the-badge)](https://aur.archlinux.org/packages/kapitano) | [Pantelis Panayiotou](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=kapitano)       |
+| Flathub | <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'><img width='100' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/></a> | zynequ     |
 
 
 ## About
