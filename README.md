@@ -10,14 +10,18 @@ A modern, user-friendly malware scanner for Linux.
   <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
 </a>
 
+### Community Builds
+
+These packages are maintained by the community and may not always be up to date. If you encounter any issues, please reach out to the respective maintainer instead of reporting them upstream.
+
+| Type     | URL                                                                                                                    | Maintainer |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Arch Linux | [![AUR](https://img.shields.io/aur/version/kapitano?style=for-the-badge)](https://aur.archlinux.org/packages/kapitano) | [Pantelis Panayiotou](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=kapitano)       |
+
 
 ## About
 
-Kapitano is a personal hobby project with no corporate backing. I'm not affiliated with ClamAV, Cisco Talos, or any other organization. 
-
-As a solo developer and FOSS supporter, this is my way of learning and giving back to the community.
-
-Development time is limited, but if you find Kapitano useful, feel free to contribute via pull requests or buy me a coffee.
+Kapitano is a personal hobby project with no corporate backing. I'm not affiliated with ClamAV, Cisco Talos, or any other organization. As a solo developer and FOSS supporter, this is my way of learning and giving back to the community. Development time is limited, but if you find Kapitano useful, feel free to contribute via pull requests or buy me a coffee.
 
 
 ## Mission
