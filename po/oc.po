@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-16 10:57+0000\n"
+"PO-Revision-Date: 2025-06-17 11:09+0000\n"
 "Last-Translator: quenty_occitania <quenty_occitania@noreply.codeberg.org>\n"
 "Language-Team: Occitan <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/oc/>\n"
@@ -67,7 +67,7 @@ msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
 msgid "No dangers spotted"
-msgstr ""
+msgstr "Cap de perilh pas detectat"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
 msgid "Scan files and folders"
@@ -75,11 +75,11 @@ msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
 msgid "View scan reports"
-msgstr ""
+msgstr "Veire lo rapòrt d'analisi"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
 msgid "Update malware definitions"
-msgstr ""
+msgstr "Actualizar las definicions d'amenaças"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:4
@@ -113,142 +113,142 @@ msgstr ""
 #. config/shortcuts_config.py
 #: src/messages/messages.py:15
 msgid "Quit"
-msgstr ""
+msgstr "Quitar"
 
 #: src/messages/messages.py:16
 msgid "Preferences"
-msgstr ""
+msgstr "Preferéncias"
 
 #: src/messages/messages.py:17
 msgid "About"
-msgstr ""
+msgstr "A prepaus"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Afichar los acorchis"
 
 #: src/messages/messages.py:19
 msgid "General"
-msgstr ""
+msgstr "General"
 
 #: src/messages/messages.py:24
 msgid "Community Contributors"
-msgstr ""
+msgstr "Contributors de la comunitat"
 
 #: src/messages/messages.py:25
 msgid "Main Menu"
-msgstr ""
+msgstr "Menú principal"
 
 #: src/messages/messages.py:26
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Acorchis de clavièr"
 
 #: src/messages/messages.py:27
 msgid "About Kapitano"
-msgstr ""
+msgstr "A prepaus de Kapitano"
 
 #. utils/clamav.py
 #: src/messages/messages.py:30
 msgid "No files available for scanning."
-msgstr ""
+msgstr "Cap de fichièr pas disponible per examèn"
 
 #: src/messages/messages.py:31
 msgid "Unknown"
-msgstr ""
+msgstr "Desconegut"
 
 #. utils/process.py
 #: src/messages/messages.py:34
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 #: src/messages/messages.py:35
 msgid "No command provided."
-msgstr ""
+msgstr "Cap de comanda pas provesida"
 
 #: src/messages/messages.py:36
 msgid "This action is not permitted."
-msgstr ""
+msgstr "Aquesta accion es pas permesa."
 
 #: src/messages/messages.py:37
 msgid "The output is binary."
-msgstr ""
+msgstr "La sortida es binària"
 
 #. utils/ui_helpers.py
 #: src/messages/messages.py:40
 msgid "Hostiles"
-msgstr ""
+msgstr "Ostilitats"
 
 #: src/messages/messages.py:41
 msgid "Report"
-msgstr ""
+msgstr "Rapòrt"
 
 #: src/messages/messages.py:42
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: src/messages/messages.py:43
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "Amenaças detectada"
 
 #: src/messages/messages.py:44
 msgid "Duration"
-msgstr ""
+msgstr "Durada"
 
 #: src/messages/messages.py:45
 msgid "Engine"
-msgstr ""
+msgstr "Motor"
 
 #. widgets/base/base_list_view.py
 #: src/messages/messages.py:48
 msgid "No items found"
-msgstr ""
+msgstr "Cap d'element pas trobat"
 
 #: src/messages/messages.py:49
 msgid "There are no entries to show."
-msgstr ""
+msgstr "I a pas res a mostrar."
 
 #: src/messages/messages.py:50
 msgid "Delete"
-msgstr ""
+msgstr "Suprimir"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:53
 msgid "All Clear"
-msgstr ""
+msgstr "Tot net"
 
 #: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
-msgstr ""
+msgstr "Cap d’amanaças pas enregistradas pendent l'operacion"
 
 #: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} ostilitat(s)"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:58
 msgid "Scan Another"
-msgstr ""
+msgstr "Verificar un autre"
 
 #: src/messages/messages.py:59
 msgid "Identify Threat"
-msgstr ""
+msgstr "Identificar las amenaças"
 
 #: src/messages/messages.py:60
 msgid "Recheck Readiness"
-msgstr ""
+msgstr "Tornar verificar la potinga"
 
 #: src/messages/messages.py:61
 msgid "Condition Green"
-msgstr ""
+msgstr "Ara rai"
 
 #: src/messages/messages.py:62
 msgid "All systems secure!"
-msgstr ""
+msgstr "Totes los sistèmas son segurs !"
 
 #: src/messages/messages.py:63
 msgid "Hostile Contact"
-msgstr ""
+msgstr "Contacte ostil"
 
 #: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
@@ -256,7 +256,7 @@ msgstr ""
 
 #: src/messages/messages.py:65
 msgid "Mission Abort"
-msgstr ""
+msgstr "Mission abandonada"
 
 #: src/messages/messages.py:66
 msgid "Red alert! Damage control teams, report!"
@@ -273,7 +273,7 @@ msgstr ""
 #. widgets/radar/scan_target_selector.py
 #: src/messages/messages.py:71
 msgid "Awaiting Orders"
-msgstr ""
+msgstr "En espèra d’òrdre"
 
 #: src/messages/messages.py:72
 msgid "Designate targets to initiate scan."
@@ -281,20 +281,20 @@ msgstr ""
 
 #: src/messages/messages.py:73
 msgid "Select Files"
-msgstr ""
+msgstr "Seleccionar de fichièrs"
 
 #: src/messages/messages.py:74
 msgid "Select Folders"
-msgstr ""
+msgstr "Seleccionar de dossièrs"
 
 #. widgets/update/update.py
 #: src/messages/messages.py:77
 msgid "Check for Updates"
-msgstr ""
+msgstr "Recercar las mesas a jorn"
 
 #: src/messages/messages.py:78
 msgid "Logistics Failure"
-msgstr ""
+msgstr "Fracàs logistic"
 
 #: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
@@ -303,12 +303,12 @@ msgstr ""
 #. widgets/window.py
 #: src/messages/messages.py:82
 msgid "Radar"
-msgstr ""
+msgstr "Radar"
 
 #: src/messages/messages.py:83
 msgid "Logbook"
-msgstr ""
+msgstr "Jornal"
 
 #: src/messages/messages.py:84
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
