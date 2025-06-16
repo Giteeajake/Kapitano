@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-14 07:08+0000\n"
-"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-16 10:56+0000\n"
+"Last-Translator: carinhena <carinhena@noreply.codeberg.org>\n"
 "Language-Team: Portuguese <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/pt/>\n"
 "Language: pt\n"
@@ -38,7 +38,7 @@ msgstr "Protege os marujos de malware"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
-msgstr "O teu capitão antivírus para detetar malware, vírus e ameaças!"
+msgstr "O teu capitão antivírus para detectar malware, vírus e ameaças!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
@@ -54,7 +54,7 @@ msgstr "Avista trojans, worms, backdoors, adware, e todo e qualquer problema."
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "Logs every infection, alert, and suspicious finding on your system."
 msgstr ""
-"Regista todas as infeções, alertas e descobertas suspeitas no teu sistema."
+"Registra todas as infeções, alertas e descobertas suspeitas no teu sistema."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
 msgid ""
