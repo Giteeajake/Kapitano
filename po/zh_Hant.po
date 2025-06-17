@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-15 21:23+0000\n"
-"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-17 11:09+0000\n"
+"Last-Translator: taijuin <taijuin@noreply.codeberg.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.codeberg.org/projects/kapitano/kapitano/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -295,7 +295,7 @@ msgstr "檢查更新"
 
 #: src/messages/messages.py:78
 msgid "Logistics Failure"
-msgstr "後勤失敗"
+msgstr "物流失敗"
 
 #: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
