@@ -43,7 +43,7 @@ Kapitano is distributed in the hope that it will be useful, but **WITHOUT ANY WA
 
 ### Dependencies
 
-* **Logo:** Icon by Smashicons on Flaticon — [source](https://www.flaticon.com/free-icons/pirate)
+* **Icon:** [Pilot icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/pilot)
 * **JSON-C:** [MIT License](https://opensource.org/licenses/MIT) — [repository](https://github.com/json-c/json-c)
 * **ClamAV:** [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) — [license info](https://github.com/Cisco-Talos/clamav#licensing)
 
