@@ -66,32 +66,12 @@
 
   <releases>
 
-    <release version="1.1.1" date="2025-06-15">
-      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.1</url>
+    <release version="1.1.2" date="2025-06-18">
+      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.2</url>
       <description translate="no">
-        <p>Added new languages</p>
+        <p>New languages and icon</p>
         <ul>
-          <li>Finnish (@artnay), Spanish (@Chrissy), Turkish (@quirxkaan), Simplified Chinese (@poesty)</li>
-        </ul>
-      </description>
-    </release>
-
-    <release version="1.1" date="2025-06-14">
-      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1</url>
-      <description translate="no">
-        <p>Added new languages</p>
-        <ul>
-          <li>Dutch (@Vistaus), Esperanto (@zynequ), French (@Hoscko), Italian (@albanobattistella), Portuguese (@carinhena, @N4ta), Russian (@semicov)</li>
-        </ul>
-      </description>
-    </release>
-
-    <release version="1.0" date="2025-06-12">
-      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.0</url>
-      <description translate="no">
-        <p>Initial release</p>
-        <ul>
-          <li>Kapitano sets sail, ready to hunt malware and guard yer digital seas!</li>
+          <li>Finnish (@artnay), Egyptian Arabic (@ygames1914A), Traditional Chinese (@taijuin), Occitan (@quenty_occitania), Estonian (@jrtcdbrg)</li>
         </ul>
       </description>
     </release>
