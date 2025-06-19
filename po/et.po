@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-17 20:15+0000\n"
+"PO-Revision-Date: 2025-06-20 05:43+0000\n"
 "Last-Translator: Priit Jõerüüt <jrtcdbrg@noreply.codeberg.org>\n"
 "Language-Team: Estonian <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/et/>\n"
@@ -179,96 +179,96 @@ msgstr "See tegevus pole lubatud."
 
 #: src/messages/messages.py:37
 msgid "The output is binary."
-msgstr ""
+msgstr "Väljund on binaarne."
 
 #. utils/ui_helpers.py
 #: src/messages/messages.py:40
 msgid "Hostiles"
-msgstr ""
+msgstr "Vaenulik tarkvara"
 
 #: src/messages/messages.py:41
 msgid "Report"
-msgstr ""
+msgstr "Aruanne"
 
 #: src/messages/messages.py:42
 msgid "Date"
-msgstr ""
+msgstr "Kuupäev"
 
 #: src/messages/messages.py:43
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "Tuvastasin vaenulikku tarkvara"
 
 #: src/messages/messages.py:44
 msgid "Duration"
-msgstr ""
+msgstr "Kestus"
 
 #: src/messages/messages.py:45
 msgid "Engine"
-msgstr ""
+msgstr "Viirusetõrjemootor"
 
 #. widgets/base/base_list_view.py
 #: src/messages/messages.py:48
 msgid "No items found"
-msgstr ""
+msgstr "Ühtegi objekti ei leidunud"
 
 #: src/messages/messages.py:49
 msgid "There are no entries to show."
-msgstr ""
+msgstr "Pole ühtegi kirjet, mida näidata."
 
 #: src/messages/messages.py:50
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:53
 msgid "All Clear"
-msgstr ""
+msgstr "Kõik on korras"
 
 #: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
-msgstr ""
+msgstr "Töö ajal pole logitud vaenulikku tarkvara andmeid."
 
 #: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} vaenuliku tarkvara komponent(i)"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:58
 msgid "Scan Another"
-msgstr ""
+msgstr "Skaneeri mõnda muud kohta"
 
 #: src/messages/messages.py:59
 msgid "Identify Threat"
-msgstr ""
+msgstr "Tuvasta oht"
 
 #: src/messages/messages.py:60
 msgid "Recheck Readiness"
-msgstr ""
+msgstr "Kontrolli valmidust uuesti"
 
 #: src/messages/messages.py:61
 msgid "Condition Green"
-msgstr ""
+msgstr "Kood „roheline“"
 
 #: src/messages/messages.py:62
 msgid "All systems secure!"
-msgstr ""
+msgstr "Kõik on korras!"
 
 #: src/messages/messages.py:63
 msgid "Hostile Contact"
-msgstr ""
+msgstr "Tuvastasin vaenulikku tarkvara"
 
 #: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
-msgstr ""
+msgstr "Valmis tegutsema!"
 
 #: src/messages/messages.py:65
 msgid "Mission Abort"
-msgstr ""
+msgstr "Katkestatud"
 
 #: src/messages/messages.py:66
 msgid "Red alert! Damage control teams, report!"
-msgstr ""
+msgstr "Kood „punane“! Kõik asuvad tegutsema!"
 
 #: src/messages/messages.py:67
 msgid "Not Combat-Ready"
@@ -302,11 +302,11 @@ msgstr "Kontrolli uuendusi"
 
 #: src/messages/messages.py:78
 msgid "Logistics Failure"
-msgstr ""
+msgstr "Logistikaviga"
 
 #: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
-msgstr ""
+msgstr "Viirusetõrje andmekogu polnud võimalik uuendada!"
 
 #. widgets/window.py
 #: src/messages/messages.py:82
