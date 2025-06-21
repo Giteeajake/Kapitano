@@ -2,13 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the kapitano package.
 # MightyShadow702 <mightyshadow702@noreply.codeberg.org>, 2025.
+# Atalanttore <atalanttore@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-20 05:43+0000\n"
-"Last-Translator: MightyShadow702 <mightyshadow702@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-06-21 20:58+0000\n"
+"Last-Translator: Atalanttore <atalanttore@noreply.codeberg.org>\n"
 "Language-Team: German <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/de/>\n"
 "Language: de\n"
@@ -99,14 +100,12 @@ msgid "Detect sensitive data"
 msgstr "Sensible Daten erkennen"
 
 #: src/messages/messages.py:8
-#, fuzzy
 msgid "Social Security Numbers and credit card details"
-msgstr "Sozialversicherungs- und Kreditkartennummer Details"
+msgstr "Sozialversicherungsnummern- und Kreditkartendetails"
 
 #: src/messages/messages.py:10
-#, fuzzy
 msgid "Enable heuristic alerting"
-msgstr "Live-Scannen aktivieren"
+msgstr "Heuristische Alarmierung aktivieren"
 
 #: src/messages/messages.py:11
 msgid "Delete logs automatically on exit"
@@ -169,9 +168,8 @@ msgid "Error"
 msgstr "Fehler"
 
 #: src/messages/messages.py:35
-#, fuzzy
 msgid "No command provided."
-msgstr "Befehl nicht verfügbar."
+msgstr "Kein Befehl angegeben."
 
 #: src/messages/messages.py:36
 msgid "This action is not permitted."
