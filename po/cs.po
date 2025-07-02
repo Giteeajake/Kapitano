@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-07-02 12:48+0000\n"
+"PO-Revision-Date: 2025-07-03 13:08+0000\n"
 "Last-Translator: AsciiWolf <mail@asciiwolf.com>\n"
 "Language-Team: Czech <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/cs/>\n"
@@ -119,202 +119,202 @@ msgstr "Při spuštění aktualizovat databázi malwaru"
 #. config/shortcuts_config.py
 #: src/messages/messages.py:15
 msgid "Quit"
-msgstr ""
+msgstr "Ukončit"
 
 #: src/messages/messages.py:16
 msgid "Preferences"
-msgstr ""
+msgstr "Předvolby"
 
 #: src/messages/messages.py:17
 msgid "About"
-msgstr ""
+msgstr "O aplikaci"
 
 #: src/messages/messages.py:18
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Zobrazit zkratky"
 
 #: src/messages/messages.py:19
 msgid "General"
-msgstr ""
+msgstr "Obecné"
 
 #: src/messages/messages.py:24
 msgid "Community Contributors"
-msgstr ""
+msgstr "Komunitní přispěvatelé"
 
 #: src/messages/messages.py:25
 msgid "Main Menu"
-msgstr ""
+msgstr "Hlavní nabídka"
 
 #: src/messages/messages.py:26
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Klávesové zkratky"
 
 #: src/messages/messages.py:27
 msgid "About Kapitano"
-msgstr ""
+msgstr "O _aplikaci Kapitano"
 
 #. utils/clamav.py
 #: src/messages/messages.py:30
 msgid "No files available for scanning."
-msgstr ""
+msgstr "Žádné dostupné soubory pro skenování."
 
 #: src/messages/messages.py:31
 msgid "Unknown"
-msgstr ""
+msgstr "Neznámé"
 
 #. utils/process.py
 #: src/messages/messages.py:34
 msgid "Error"
-msgstr ""
+msgstr "Chyba"
 
 #: src/messages/messages.py:35
 msgid "No command provided."
-msgstr ""
+msgstr "Nebyl zadán žádný příkaz."
 
 #: src/messages/messages.py:36
 msgid "This action is not permitted."
-msgstr ""
+msgstr "Tato akce není povolena."
 
 #: src/messages/messages.py:37
 msgid "The output is binary."
-msgstr ""
+msgstr "Výstup je binární."
 
 #. utils/ui_helpers.py
 #: src/messages/messages.py:40
 msgid "Hostiles"
-msgstr ""
+msgstr "Hrozby"
 
 #: src/messages/messages.py:41
 msgid "Report"
-msgstr ""
+msgstr "Zpráva"
 
 #: src/messages/messages.py:42
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 #: src/messages/messages.py:43
 msgid "Hostiles Detected"
-msgstr ""
+msgstr "Zjištěny hrozby"
 
 #: src/messages/messages.py:44
 msgid "Duration"
-msgstr ""
+msgstr "Trvání"
 
 #: src/messages/messages.py:45
 msgid "Engine"
-msgstr ""
+msgstr "Jádro"
 
 #. widgets/base/base_list_view.py
 #: src/messages/messages.py:48
 msgid "No items found"
-msgstr ""
+msgstr "Nenalezeny žádné položky"
 
 #: src/messages/messages.py:49
 msgid "There are no entries to show."
-msgstr ""
+msgstr "Žádné záznamy k zobrazení."
 
 #: src/messages/messages.py:50
 msgid "Delete"
-msgstr ""
+msgstr "Vymazat"
 
 #. widgets/logbook/logbook.py
 #: src/messages/messages.py:53
 msgid "All Clear"
-msgstr ""
+msgstr "Vymazat vše"
 
 #: src/messages/messages.py:54
 msgid "No hostiles logged during operation."
-msgstr ""
+msgstr "Během operace nebyly zaznamenány žádné hrozby."
 
 #: src/messages/messages.py:55
 #, python-brace-format
 msgid "{n} hostile(s)"
-msgstr ""
+msgstr "{n} hrozeb"
 
 #. widgets/radar/scan_result_page.py
 #: src/messages/messages.py:58
 msgid "Scan Another"
-msgstr ""
+msgstr "Skenovat další"
 
 #: src/messages/messages.py:59
 msgid "Identify Threat"
-msgstr ""
+msgstr "Identifikovat hrozbu"
 
 #: src/messages/messages.py:60
 msgid "Recheck Readiness"
-msgstr ""
+msgstr "Překontrolovat připravenost"
 
 #: src/messages/messages.py:61
 msgid "Condition Green"
-msgstr ""
+msgstr "Zelený stav"
 
 #: src/messages/messages.py:62
 msgid "All systems secure!"
-msgstr ""
+msgstr "Všechny systémy zabezpečené!"
 
 #: src/messages/messages.py:63
 msgid "Hostile Contact"
-msgstr ""
+msgstr "Nepřátelský kontakt"
 
 #: src/messages/messages.py:64
 msgid "Battle stations, prepare to engage!"
-msgstr ""
+msgstr "Bojové stanice, připravte se k útoku!"
 
 #: src/messages/messages.py:65
 msgid "Mission Abort"
-msgstr ""
+msgstr "Přerušení mise"
 
 #: src/messages/messages.py:66
 msgid "Red alert! Damage control teams, report!"
-msgstr ""
+msgstr "Červený poplach! Týmy pro likvidaci škod, hlaste se!"
 
 #: src/messages/messages.py:67
 msgid "Not Combat-Ready"
-msgstr ""
+msgstr "Není připraveno k boji"
 
 #: src/messages/messages.py:68
 msgid "Update malware definitions before scanning."
-msgstr ""
+msgstr "Před skenováním aktualizujte definice malwaru."
 
 #. widgets/radar/scan_target_selector.py
 #: src/messages/messages.py:71
 msgid "Awaiting Orders"
-msgstr ""
+msgstr "Čeká na rozkazy"
 
 #: src/messages/messages.py:72
 msgid "Designate targets to initiate scan."
-msgstr ""
+msgstr "Určete cíle pro zahájení skenování."
 
 #: src/messages/messages.py:73
 msgid "Select Files"
-msgstr ""
+msgstr "Vybrat soubory"
 
 #: src/messages/messages.py:74
 msgid "Select Folders"
-msgstr ""
+msgstr "Vybrat složky"
 
 #. widgets/update/update.py
 #: src/messages/messages.py:77
 msgid "Check for Updates"
-msgstr ""
+msgstr "Zkontrolovat aktualizace"
 
 #: src/messages/messages.py:78
 msgid "Logistics Failure"
-msgstr ""
+msgstr "Selhání logistiky"
 
 #: src/messages/messages.py:79
 msgid "Unable to refresh malware definitions!"
-msgstr ""
+msgstr "Nelze aktualizovat definice malwaru!"
 
 #. widgets/window.py
 #: src/messages/messages.py:82
 msgid "Radar"
-msgstr ""
+msgstr "Radar"
 
 #: src/messages/messages.py:83
 msgid "Logbook"
-msgstr ""
+msgstr "Záznam"
 
 #: src/messages/messages.py:84
 msgid "Update"
-msgstr ""
+msgstr "Aktualizace"
