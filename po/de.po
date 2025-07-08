@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the kapitano package.
 # MightyShadow702 <mightyshadow702@noreply.codeberg.org>, 2025.
 # Atalanttore <atalanttore@noreply.codeberg.org>, 2025.
+# kayne85 <kayne85@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-06-14 06:26+0000\n"
-"PO-Revision-Date: 2025-06-21 20:58+0000\n"
-"Last-Translator: Atalanttore <atalanttore@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2025-07-09 21:08+0000\n"
+"Last-Translator: kayne85 <kayne85@noreply.codeberg.org>\n"
 "Language-Team: German <https://translate.codeberg.org/projects/kapitano/"
 "kapitano/de/>\n"
 "Language: de\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -37,7 +38,7 @@ msgstr "Bleib sicher vor Malware"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
 msgid "Your antivirus captain for detecting malware, viruses, and threats!"
-msgstr "Dein Antivirus-Kapitän, um Malware, Viren und Threads zu erkennen!"
+msgstr "Dein Antivirus-Kapitän, um Malware, Viren und Gefahren zu erkennen!"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
 msgid ""
@@ -48,7 +49,7 @@ msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
 msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
-msgstr "Erkennt Trojaner, Würmer, Backdoors, Adware und ungewollte Programme."
+msgstr "Erkennt Trojaner, Würmer, Backdoors, Adware und unerwünschte Programme."
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
 msgid "Logs every infection, alert, and suspicious finding on your system."
@@ -137,7 +138,6 @@ msgid "General"
 msgstr "Generell"
 
 #: src/messages/messages.py:24
-#, fuzzy
 msgid "Community Contributors"
 msgstr "Community-Mitwirkende"
 
