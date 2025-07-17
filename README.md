@@ -41,8 +41,8 @@ Kapitano is distributed in the hope that it will be useful, but **WITHOUT ANY WA
 
 Contributions are welcome — whether code, translations, or feedback.
 
-<a href="https://translate.codeberg.org/engage/kapitano/">
-  <img src="https://translate.codeberg.org/widget/kapitano/kapitano/horizontal-auto.svg" />
+<a href="https://translate.codeberg.org/engage/zynequ/">
+  <img src="https://translate.codeberg.org/widget/zynequ/kapitano/horizontal-auto.svg" />
 </a>
 
 
