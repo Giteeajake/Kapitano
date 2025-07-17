@@ -35,48 +35,52 @@
     <color type="primary" scheme_preference="dark">#0a355f</color>
   </branding>
 
-  <screenshots>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
 
+  <screenshots>
     <screenshot type="default">
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/logbook.png</image>
       <caption>View scan reports</caption>
     </screenshot>
-
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/radar.png</image>
       <caption>Scan files and folders</caption>
     </screenshot>
-
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/hostile_contact.png</image>
       <caption>Review suspicious finds</caption>
     </screenshot>
-
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/condition_green.png</image>
       <caption>No dangers spotted</caption>
     </screenshot>
-
     <screenshot>
       <image>https://codeberg.org/zynequ/Kapitano/media/commit/70aa8769f82043b5fa55215cd9ef2a74bce9a099/assets/update.png</image>
       <caption>Update malware definitions</caption>
     </screenshot>
-
   </screenshots>
 
   <releases>
-
-    <release version="1.1.2" date="2025-06-18">
-      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.2</url>
+    <release version="1.1.3" date="2025-07-17">
+      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.3</url>
       <description translate="no">
-        <p>New languages and icon</p>
+        <p>Updated translations</p>
         <ul>
-          <li>Finnish (@artnay), Egyptian Arabic (@ygames1914A), Traditional Chinese (@taijuin), Occitan (@quenty_occitania), Estonian (@jrtcdbrg)</li>
+          <li>Czech (@AsciiWolf)</li>
+          <li>Ukrainian (@SomeTr)</li>
+          <li>Polish (@Merik)</li>
+          <li>German (@MightyShadow702, @kayne85, @Atalanttore)</li>
+          <li>Estonian (@jrtcdbrg)</li>
         </ul>
       </description>
     </release>
-
   </releases>
 
 </component>
-

@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the kapitano package.
+# Merik <merik@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: kapitano\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-14 06:26+0000\n"
+"PO-Revision-Date: 2025-06-21 20:58+0000\n"
+"Last-Translator: Merik <merik@noreply.codeberg.org>\n"
+"Language-Team: Polish <https://translate.codeberg.org/projects/kapitano/"
+"kapitano/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.11.4\n"
+
+#. config/ui_config.py
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:2
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
+#: src/messages/messages.py:22
+msgid "Kapitano"
+msgstr "Kapitano"
+
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:8
+msgid "GTK;"
+msgstr "GTK;"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
+#: src/messages/messages.py:23
+msgid "Stay safe from malware"
+msgstr "Chroń się przed złośliwym oprogramowaniem"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
+msgid "Your antivirus captain for detecting malware, viruses, and threats!"
+msgstr ""
+"Twój kapitan oprogramowania antywirusowego wykrywającego złośliwe "
+"oprogramowanie, wirusy i zagrożenia!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
+msgid ""
+"Scans files and folders for hidden dangers, spyware, and harmful software."
+msgstr ""
+"Skanuje pliki i katalogi w poszukiwaniu ukrytych zagrożeń, oprogramowania "
+"szpiegującego i szkodliwego."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
+msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
+msgstr "Wykrywa trojany, robaki, backdoory, adware i niechciane programy."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
+msgid "Logs every infection, alert, and suspicious finding on your system."
+msgstr "Rejestruje każdą infekcję, alert i podejrzane znalezisko w systemie."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
+msgid ""
+"Updates virus definitions regularly—if you allow—to keep your system "
+"protected."
+msgstr ""
+"Regularnie aktualizuje definicje wirusów (jeśli na to pozwolisz), aby "
+"zapewnić ochronę systemu."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
+msgid "Keeping your system safe and secure every day!"
+msgstr "Dbamy o bezpieczeństwo systemu każdego dnia!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
+msgid "Review suspicious finds"
+msgstr "Przejrzyj podejrzane znaleziska"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
+msgid "No dangers spotted"
+msgstr "Nie zauważono żadnych zagrożeń"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
+msgid "Scan files and folders"
+msgstr "Skanuj pliki i katalogi"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
+msgid "View scan reports"
+msgstr "Wyświetl raporty skanowania"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
+msgid "Update malware definitions"
+msgstr "Zaktualizuj definicje złośliwego oprogramowania"
+
+#. config/preferences_config.py
+#: src/messages/messages.py:4
+msgid "Scan directories recursively"
+msgstr "Skanuj katalogi rekurencyjnie"
+
+#: src/messages/messages.py:5
+msgid "Detect potentially unwanted applications"
+msgstr "Wykryj potencjalnie niechciane aplikacje"
+
+#: src/messages/messages.py:6
+msgid "Detect sensitive data"
+msgstr "Wykryj poufne dane"
+
+#: src/messages/messages.py:8
+msgid "Social Security Numbers and credit card details"
+msgstr "Numery ubezpieczenia społecznego i dane karty kredytowej"
+
+#: src/messages/messages.py:10
+msgid "Enable heuristic alerting"
+msgstr "Włącz alerty heurystyczne"
+
+#: src/messages/messages.py:11
+msgid "Delete logs automatically on exit"
+msgstr "Usuwaj automatycznie dzienniki przy wyjściu"
+
+#: src/messages/messages.py:12
+msgid "Update malware database at launch"
+msgstr "Aktualizuj bazę danych złośliwego oprogramowania przy uruchomieniu"
+
+#. config/shortcuts_config.py
+#: src/messages/messages.py:15
+msgid "Quit"
+msgstr "Wyjdź"
+
+#: src/messages/messages.py:16
+msgid "Preferences"
+msgstr "Preferencje"
+
+#: src/messages/messages.py:17
+msgid "About"
+msgstr "O programie"
+
+#: src/messages/messages.py:18
+msgid "Show Shortcuts"
+msgstr "Pokaż skróty"
+
+#: src/messages/messages.py:19
+msgid "General"
+msgstr "Ogólne"
+
+#: src/messages/messages.py:24
+msgid "Community Contributors"
+msgstr "Współpracownicy społeczności"
+
+#: src/messages/messages.py:25
+msgid "Main Menu"
+msgstr "Menu główne"
+
+#: src/messages/messages.py:26
+msgid "Keyboard Shortcuts"
+msgstr "Skróty klawiaturowe"
+
+#: src/messages/messages.py:27
+msgid "About Kapitano"
+msgstr "O Kapitano"
+
+#. utils/clamav.py
+#: src/messages/messages.py:30
+msgid "No files available for scanning."
+msgstr "Brak plików dostępnych do skanowania."
+
+#: src/messages/messages.py:31
+msgid "Unknown"
+msgstr "Nieznany"
+
+#. utils/process.py
+#: src/messages/messages.py:34
+msgid "Error"
+msgstr "Błąd"
+
+#: src/messages/messages.py:35
+msgid "No command provided."
+msgstr "Nie podano polecenia."
+
+#: src/messages/messages.py:36
+msgid "This action is not permitted."
+msgstr "Ta czynność jest niedozwolona."
+
+#: src/messages/messages.py:37
+msgid "The output is binary."
+msgstr "Dane wyjściowe są binarne."
+
+#. utils/ui_helpers.py
+#: src/messages/messages.py:40
+msgid "Hostiles"
+msgstr "Zagrożenia"
+
+#: src/messages/messages.py:41
+msgid "Report"
+msgstr "Zgłoś"
+
+#: src/messages/messages.py:42
+msgid "Date"
+msgstr "Data"
+
+#: src/messages/messages.py:43
+msgid "Hostiles Detected"
+msgstr "Wykryto zagrożenia"
+
+#: src/messages/messages.py:44
+msgid "Duration"
+msgstr "Czas trwania"
+
+#: src/messages/messages.py:45
+msgid "Engine"
+msgstr "Silnik"
+
+#. widgets/base/base_list_view.py
+#: src/messages/messages.py:48
+msgid "No items found"
+msgstr "Nie znaleziono elementów"
+
+#: src/messages/messages.py:49
+msgid "There are no entries to show."
+msgstr "Brak elementów do wyświetlenia."
+
+#: src/messages/messages.py:50
+msgid "Delete"
+msgstr "Usuń"
+
+#. widgets/logbook/logbook.py
+#: src/messages/messages.py:53
+msgid "All Clear"
+msgstr "Wszystko czyste"
+
+#: src/messages/messages.py:54
+msgid "No hostiles logged during operation."
+msgstr "W trakcie operacji nie zarejestrowano żadnych zagrożeń."
+
+#: src/messages/messages.py:55
+#, python-brace-format
+msgid "{n} hostile(s)"
+msgstr "Zagrożenia: {n}"
+
+#. widgets/radar/scan_result_page.py
+#: src/messages/messages.py:58
+msgid "Scan Another"
+msgstr "Skanuj inny"
+
+#: src/messages/messages.py:59
+msgid "Identify Threat"
+msgstr "Zidentyfikuj zagrożenie"
+
+#: src/messages/messages.py:60
+msgid "Recheck Readiness"
+msgstr "Sprawdź ponownie gotowość"
+
+#: src/messages/messages.py:61
+msgid "Condition Green"
+msgstr "Stan zielony"
+
+#: src/messages/messages.py:62
+msgid "All systems secure!"
+msgstr "Wszystkie systemy są bezpieczne!"
+
+#: src/messages/messages.py:63
+msgid "Hostile Contact"
+msgstr "Kontakt z zagrożeniem"
+
+#: src/messages/messages.py:64
+msgid "Battle stations, prepare to engage!"
+msgstr "Stanowiska bojowe, przygotujcie się do walki!"
+
+#: src/messages/messages.py:65
+msgid "Mission Abort"
+msgstr "Misja przerwana"
+
+#: src/messages/messages.py:66
+msgid "Red alert! Damage control teams, report!"
+msgstr "Czerwony alarm! Zespoły kontroli uszkodzeń, meldunek!"
+
+#: src/messages/messages.py:67
+msgid "Not Combat-Ready"
+msgstr "Niegotowy do walki"
+
+#: src/messages/messages.py:68
+msgid "Update malware definitions before scanning."
+msgstr "Przed skanowaniem zaktualizuj definicje złośliwego oprogramowania."
+
+#. widgets/radar/scan_target_selector.py
+#: src/messages/messages.py:71
+msgid "Awaiting Orders"
+msgstr "Oczekiwanie na polecenia"
+
+#: src/messages/messages.py:72
+msgid "Designate targets to initiate scan."
+msgstr "Wyznacz cele do przeskanowania."
+
+#: src/messages/messages.py:73
+msgid "Select Files"
+msgstr "Wybierz pliki"
+
+#: src/messages/messages.py:74
+msgid "Select Folders"
+msgstr "Wybierz katalogi"
+
+#. widgets/update/update.py
+#: src/messages/messages.py:77
+msgid "Check for Updates"
+msgstr "Sprawdź aktualizacje"
+
+#: src/messages/messages.py:78
+msgid "Logistics Failure"
+msgstr "Niepowodzenie logistyczne"
+
+#: src/messages/messages.py:79
+msgid "Unable to refresh malware definitions!"
+msgstr "Nie można odświeżyć definicji złośliwego oprogramowania!"
+
+#. widgets/window.py
+#: src/messages/messages.py:82
+msgid "Radar"
+msgstr "Radar"
+
+#: src/messages/messages.py:83
+msgid "Logbook"
+msgstr "Dziennik"
+
+#: src/messages/messages.py:84
+msgid "Update"
+msgstr "Aktualizacja"
