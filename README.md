@@ -4,28 +4,19 @@
 
 # Kapitano
 
-A modern, user-friendly malware scanner for Linux.
+Stay safe from malware
 
+<p align="left">
+  <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'>
+    <img width='165' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
+  </a>
+</p>
 
-| Platform     | Link                                                                                                                    | Maintainer |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
-| Arch Linux | [![AUR](https://img.shields.io/aur/version/kapitano?style=for-the-badge)](https://aur.archlinux.org/packages/kapitano) | [Pantelis Panayiotou](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=kapitano)       |
-| Flathub | <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'><img width='100' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/></a> | zynequ     |
-
-
-## About
-
-Kapitano is a personal hobby project with no corporate backing. I'm not affiliated with ClamAV, Cisco Talos, or any other organization. As a solo developer and FOSS supporter, this is my way of learning and giving back to the community. Development time is limited, but if you find Kapitano useful, feel free to contribute via pull requests or buy me a coffee.
-
-
-## Mission
-
-* 🔍 Scan files and folders for malware
-* ☠️ Detect viruses, unwanted software, and threats
-* 📜 View logs of past scans
-* 🔄 Update virus definitions using ClamAV
-* 🧼 Built with GTK 4 and libadwaita for a polished experience
-
+<p align="left">
+  <a href='https://repology.org/project/kapitano/versions'>
+    <img alt='Packaging status' src='https://repology.org/badge/vertical-allrepos/kapitano.svg'/>
+  </a>
+</p>
 
 ## Support
 
@@ -36,8 +27,6 @@ Check out the [wiki](https://codeberg.org/zynequ/Kapitano/wiki) for FAQs and bui
 ## License
 
 This project is licensed under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html).
-
-### Disclaimer
 
 Kapitano is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of **MERCHANTABILITY** or **FITNESS FOR A PARTICULAR PURPOSE**. See the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.html) for more details.
 
