@@ -31,8 +31,8 @@
   <content_rating type="oars-1.1" />
 
   <branding>
-    <color type="primary" scheme_preference="light">#3b9be3</color>
-    <color type="primary" scheme_preference="dark">#0a355f</color>
+    <color type="primary" scheme_preference="light">#8ac8ff</color>
+    <color type="primary" scheme_preference="dark">#4ba3f7</color>
   </branding>
 
   <requires>
