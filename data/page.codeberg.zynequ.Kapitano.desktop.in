@@ -5,6 +5,6 @@ Icon=page.codeberg.zynequ.Kapitano
 Terminal=false
 Type=Application
 Categories=Utility;
-Keywords=GTK;
+Keywords=GTK;GNOME;anti;virus;antivirus;clamtk;clamav;kapitano;capitano;check;file;security;scan;
 StartupNotify=true
 DBusActivatable=true
