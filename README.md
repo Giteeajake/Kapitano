@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/logo.png" width="150"/>
+  <img src="data/icons/hicolor/scalable/apps/page.codeberg.zynequ.Kapitano.svg" width="150"/>
 </p>
 
 # Kapitano
