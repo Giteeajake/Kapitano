@@ -23,7 +23,7 @@
 
   <url type="homepage">https://codeberg.org/zynequ/Kapitano</url>
   <url type="bugtracker">https://codeberg.org/zynequ/Kapitano/issues</url>
-  <url type="translate">https://translate.codeberg.org/engage/kapitano</url>
+  <url type="translate">https://translate.codeberg.org/engage/zynequ</url>
   <url type="faq">https://codeberg.org/zynequ/Kapitano/wiki</url>
 
   <translation type="gettext">kapitano</translation>
@@ -31,8 +31,8 @@
   <content_rating type="oars-1.1" />
 
   <branding>
-    <color type="primary" scheme_preference="light">#3b9be3</color>
-    <color type="primary" scheme_preference="dark">#0a355f</color>
+    <color type="primary" scheme_preference="light">#8ac8ff</color>
+    <color type="primary" scheme_preference="dark">#4ba3f7</color>
   </branding>
 
   <requires>
@@ -68,16 +68,11 @@
   </screenshots>
 
   <releases>
-    <release version="1.1.3" date="2025-07-17">
-      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.3</url>
+    <release version="1.1.4" date="2025-07-18">
+      <url type="details">https://codeberg.org/zynequ/Kapitano/releases/tag/1.1.4</url>
       <description translate="no">
-        <p>Updated translations</p>
         <ul>
-          <li>Czech (@AsciiWolf)</li>
-          <li>Ukrainian (@SomeTr)</li>
-          <li>Polish (@Merik)</li>
-          <li>German (@MightyShadow702, @kayne85, @Atalanttore)</li>
-          <li>Estonian (@jrtcdbrg)</li>
+          <li>New icon (@Hoscko)</li>
         </ul>
       </description>
     </release>
