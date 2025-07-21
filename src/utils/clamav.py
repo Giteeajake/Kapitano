@@ -1,12 +1,13 @@
 from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
 from .stores_config import DEFAULT_PREFERENCES
 from .process import report_result, run_async_process
-from .freshclam_config_store import load_freshclam_config
+from .freshclam_config_store import __initialize_freshclam_config
 from .preferences_store import get_preference_bool
 from .messages import NO_FILES_AVAILABLE_FOR_SCANNING, UNKNOWN
 
-# Ensure the config file exists before any of the methods that rely on it
-load_freshclam_config()
+from .freshclam_config_store import *
+
+print(list_freshclam_keys())
 
 
 def get_clamscan_args_from_preferences() -> list[str]:
