@@ -3,11 +3,12 @@ from .messages import (
     LOGBOOK,
     UPDATE,
     EXTENDED,
-    SCAN_DIRECTORIES_RECURSIVELY,
+    CLAMSCAN_RECURSIVE_TITLE,
+    CLAMSCAN_RECURSIVE_SUBTITLE,
     DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
     DETECT_SENSITIVE_DATA,
     SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
-    ENABLE_HEURISTIC_ALERTING,
+    CLAMSCAN_HEURISTIC_ALERTS_TITLE,
     DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
     UPDATE_MALWARE_DATABASE_AT_LAUNCH,
     ADDITIONAL_DATABASES,
@@ -26,7 +27,7 @@ IMPORTANT:
 
 RADAR_SCAN_OPTIONS_GROUP = {
     "rows": [
-        {"key": "clamscan.recursive", "title": SCAN_DIRECTORIES_RECURSIVELY},
+        {"key": "clamscan.recursive", "title": CLAMSCAN_RECURSIVE_TITLE, "subtitle": CLAMSCAN_RECURSIVE_SUBTITLE},
         {
             "key": "clamscan.detect_pua",
             "title": DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
@@ -36,7 +37,7 @@ RADAR_SCAN_OPTIONS_GROUP = {
             "title": DETECT_SENSITIVE_DATA,
             "subtitle": SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
         },
-        {"key": "clamscan.heuristic_alerts", "title": ENABLE_HEURISTIC_ALERTING},
+        {"key": "clamscan.heuristic_alerts", "title": CLAMSCAN_HEURISTIC_ALERTS_TITLE},
     ],
 }
 
