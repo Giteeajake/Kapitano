@@ -1,39 +1,14 @@
 import os
-import shutil
-import tempfile
-import configparser
 import threading
-import fcntl
-from contextlib import contextmanager
+import configparser
+from io import StringIO
 from .paths_config import PREFERENCES_PATH
 from .stores_config import DEFAULT_PREFERENCES
-
-"""
-Internal core (not for import)
-"""
+from .flock import flock_shared, flock_exclusive
+from .atomic_file import atomic_write_text_file
 
 __config_cache: configparser.ConfigParser | None = None
 __config_lock = threading.RLock()
-
-
-@contextmanager
-def flock_shared(file_obj):
-    """Context manager for shared (read) lock on a file object."""
-    fcntl.flock(file_obj.fileno(), fcntl.LOCK_SH)
-    try:
-        yield
-    finally:
-        fcntl.flock(file_obj.fileno(), fcntl.LOCK_UN)
-
-
-@contextmanager
-def flock_exclusive(file_obj):
-    """Context manager for exclusive (write) lock on a file object."""
-    fcntl.flock(file_obj.fileno(), fcntl.LOCK_EX)
-    try:
-        yield
-    finally:
-        fcntl.flock(file_obj.fileno(), fcntl.LOCK_UN)
 
 
 def __read_config() -> configparser.ConfigParser:
@@ -57,22 +32,16 @@ def __read_config() -> configparser.ConfigParser:
 
 
 def __write_config_atomic(config: configparser.ConfigParser):
-    global __config_cache
     with __config_lock:
-        with tempfile.NamedTemporaryFile(
-            "w", delete=False, encoding="utf-8"
-        ) as tmpfile:
-            config.write(tmpfile)
-            tmp_path = tmpfile.name
+        output = StringIO()
+        config.write(output)
+        lines = output.getvalue().splitlines(keepends=True)
 
         with open(PREFERENCES_PATH, "a+") as f:
             with flock_exclusive(f):
-                try:
-                    shutil.move(tmp_path, PREFERENCES_PATH)
-                except Exception:
-                    os.remove(tmp_path)
-                    raise
+                atomic_write_text_file(PREFERENCES_PATH, lines)
 
+        global __config_cache
         __config_cache = config
 
 
@@ -86,7 +55,6 @@ def __write_preferences(prefs: dict):
 
 
 def __initialize_preferences():
-    """Ensure preferences exist and are migrated if needed."""
     if not os.path.exists(PREFERENCES_PATH):
         __write_preferences(DEFAULT_PREFERENCES)
         return
@@ -136,20 +104,13 @@ def __set_preference(section: str, key: str, value: str):
         __write_config_atomic(config)
 
 
-"""
-Public, type-conscious API
-"""
-
-
 def force_reload_preferences():
-    """Force a reload of preferences from disk (if modified externally)."""
     global __config_cache
     with __config_lock:
         __config_cache = None
 
 
 def reset_preferences():
-    """Reset all preferences to their default values."""
     global __config_cache
     with __config_lock:
         __write_preferences(DEFAULT_PREFERENCES)
@@ -210,5 +171,4 @@ def delete_preference(section: str, key: str):
             __write_config_atomic(config)
 
 
-# Auto-init and migrate
 __initialize_preferences()

@@ -1,5 +1,7 @@
 from typing import Optional
 from gi.repository import Adw, Gtk
+
+from .freshclam_config_store import sync_freshclam_config
 from .preferences_store import get_preference_bool, set_preference_bool
 
 
@@ -16,18 +18,22 @@ def create_switch_suffix_widget(row_def):
         def on_switch_notify(switch, gparam):
             set_preference_bool(section, pref_key, switch.get_active())
 
+            if key.startswith("freshclam"):
+                sync_freshclam_config()
+
         switch.connect("notify::active", on_switch_notify)
     else:
         switch.set_active(False)
 
-    if row_def.get("suffix_disabled", False):
+    if row_def.get("disabled", False):
         switch.set_sensitive(False)
 
     return switch
 
 
 def create_suffix_widget(row_def):
-    mode = row_def.get("mode")
+    mode = row_def.get("mode", "switch")  # default to "switch" if not provided
+
     if mode == "switch":
         return create_switch_suffix_widget(row_def)
 
@@ -77,8 +83,11 @@ class PreferencesWindow(Adw.PreferencesWindow):
 
             for group_def in page_def.get("groups", []):
                 group = Adw.PreferencesGroup()
+
                 if "title" in group_def:
                     group.set_title(group_def["title"])
+                if "subtitle" in group_def:
+                    group.set_description(group_def["subtitle"])
 
                 for row_def in group_def.get("rows", []):
                     title = row_def.get("title")

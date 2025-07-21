@@ -1,22 +1,30 @@
 from .i18n import _
 
-# config/preferences_config.py
-SCAN_DIRECTORIES_RECURSIVELY = _("Scan directories recursively")
-DETECT_POTENTIALLY_UNWANTED_APPLICATIONS = _("Detect potentially unwanted applications")
-DETECT_SENSITIVE_DATA = _("Detect sensitive data")
-SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS = _(
-    "Social Security Numbers and credit card details"
-)
-ENABLE_HEURISTIC_ALERTING = _("Enable heuristic alerting")
-DELETE_LOGS_AUTOMATICALLY_ON_EXIT = _("Delete logs automatically on exit")
-UPDATE_MALWARE_DATABASE_AT_LAUNCH = _("Update malware database at launch")
-
-# config/shortcuts_config.py
+# Generic
 QUIT = _("Quit")
 PREFERENCES = _("Preferences")
 ABOUT = _("About")
 SHOW_SHORTCUTS = _("Show Shortcuts")
 GENERAL = _("General")
+EXTENDED = _("Extended")
+
+# config/preferences_config.py
+CLAMSCAN_RECURSIVE_TITLE = _("Scan folders and all their subfolders")
+CLAMSCAN_RECURSIVE_SUBTITLE = _("May increase scan time significantly")
+DETECT_POTENTIALLY_UNWANTED_APPLICATIONS = _("Detect potentially unwanted applications")
+DETECT_SENSITIVE_DATA = _("Detect sensitive data")
+SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS = _(
+    "Social Security Numbers and credit card details"
+)
+CLAMSCAN_HEURISTIC_ALERTS_TITLE = _("Detect files that behave suspiciously")
+DELETE_LOGS_AUTOMATICALLY_ON_EXIT = _("Delete logs automatically on exit")
+UPDATE_MALWARE_DATABASE_AT_LAUNCH = _("Update malware database at launch")
+ADDITIONAL_DATABASES = _("Additional Databases")
+ADDITIONAL_DATABASES_SUBTITLE = _(
+    "Extra malware signature sources to improve detection rate. May occasionally cause false alerts or impact performance."
+)
+HIGH_FALSE_POSITIVE = _("May increase the risk of false positives")
+SECURITEINFO_SUBTITLE = _("Not available yet because it needs an account to work")
 
 # config/ui_config.py
 KAPITANO = _("Kapitano")

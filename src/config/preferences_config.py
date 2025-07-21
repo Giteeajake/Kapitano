@@ -1,14 +1,20 @@
 from .messages import (
-    SCAN_DIRECTORIES_RECURSIVELY,
-    DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
-    DETECT_SENSITIVE_DATA,
-    SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
-    ENABLE_HEURISTIC_ALERTING,
-    DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
-    UPDATE_MALWARE_DATABASE_AT_LAUNCH,
     RADAR,
     LOGBOOK,
     UPDATE,
+    EXTENDED,
+    CLAMSCAN_RECURSIVE_TITLE,
+    CLAMSCAN_RECURSIVE_SUBTITLE,
+    DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
+    DETECT_SENSITIVE_DATA,
+    SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
+    CLAMSCAN_HEURISTIC_ALERTS_TITLE,
+    DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
+    UPDATE_MALWARE_DATABASE_AT_LAUNCH,
+    ADDITIONAL_DATABASES,
+    ADDITIONAL_DATABASES_SUBTITLE,
+    HIGH_FALSE_POSITIVE,
+    SECURITEINFO_SUBTITLE,
 )
 
 """
@@ -23,45 +29,62 @@ RADAR_SCAN_OPTIONS_GROUP = {
     "rows": [
         {
             "key": "clamscan.recursive",
-            "title": SCAN_DIRECTORIES_RECURSIVELY,
-            "mode": "switch",
+            "title": CLAMSCAN_RECURSIVE_TITLE,
+            "subtitle": CLAMSCAN_RECURSIVE_SUBTITLE,
         },
         {
             "key": "clamscan.detect_pua",
             "title": DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
-            "mode": "switch",
         },
         {
             "key": "clamscan.detect_structured",
             "title": DETECT_SENSITIVE_DATA,
             "subtitle": SOCIAL_SECURITY_NUMBERS_AND_CREDIT_CARD_DETAILS,
-            "mode": "switch",
         },
-        {
-            "key": "clamscan.heuristic_alerts",
-            "title": ENABLE_HEURISTIC_ALERTING,
-            "mode": "switch",
-        },
+        {"key": "clamscan.heuristic_alerts", "title": CLAMSCAN_HEURISTIC_ALERTS_TITLE},
     ],
 }
 
 LOGBOOK_SETTINGS_GROUP = {
     "rows": [
-        {
-            "key": "logbook.delete_on_exit",
-            "title": DELETE_LOGS_AUTOMATICALLY_ON_EXIT,
-            "mode": "switch",
-        }
+        {"key": "logbook.delete_on_exit", "title": DELETE_LOGS_AUTOMATICALLY_ON_EXIT}
     ],
 }
 
 UPDATE_SETTINGS_GROUP = {
     "rows": [
         {
-            "key": "freshclam.auto_update_on_start",
+            "key": "update.auto_update_on_start",
             "title": UPDATE_MALWARE_DATABASE_AT_LAUNCH,
-            "mode": "switch",
+        }
+    ],
+}
+
+FRESHCLAM_DATABASE_SETTINGS_GROUP = {
+    "title": ADDITIONAL_DATABASES,
+    "subtitle": ADDITIONAL_DATABASES_SUBTITLE,
+    "rows": [
+        {"key": "freshclam.use_ditekshen", "title": "Ditekshen"},
+        {"key": "freshclam.use_interserver", "title": "Interserver"},
+        {"key": "freshclam.use_linux_malware_detect", "title": "Linux Malware Detect"},
+        {"key": "freshclam.use_sanesecurity", "title": "Sanesecurity"},
+        {"key": "freshclam.use_bofhland", "title": "Bofhland"},
+        {"key": "freshclam.use_foxhole", "title": "Foxhole"},
+        {
+            "key": "freshclam.use_foxhole_extended",
+            "title": f"Foxhole {EXTENDED}",
+            "subtitle": HIGH_FALSE_POSITIVE,
         },
+        {"key": "freshclam.use_porcupine", "title": "Porcupine"},
+        {"key": "freshclam.use_winnow", "title": "Winnow"},
+        {
+            "key": "freshclam.use_securiteinfo",
+            "title": "SecuriteInfo",
+            "subtitle": SECURITEINFO_SUBTITLE,
+            "disabled": True,
+        },
+        {"key": "freshclam.use_twinclams", "title": "TwinClams"},
+        {"key": "freshclam.use_urlhaus", "title": "URLhaus"},
     ],
 }
 
@@ -70,25 +93,19 @@ UPDATE_SETTINGS_GROUP = {
 RADAR_PAGE = {
     "title": RADAR,
     "icon": "find-location-symbolic",
-    "groups": [
-        RADAR_SCAN_OPTIONS_GROUP,
-    ],
+    "groups": [RADAR_SCAN_OPTIONS_GROUP],
 }
 
 LOGBOOK_PAGE = {
     "title": LOGBOOK,
     "icon": "x-office-document-symbolic",
-    "groups": [
-        LOGBOOK_SETTINGS_GROUP,
-    ],
+    "groups": [LOGBOOK_SETTINGS_GROUP],
 }
 
 UPDATE_PAGE = {
     "title": UPDATE,
     "icon": "view-refresh-symbolic",
-    "groups": [
-        UPDATE_SETTINGS_GROUP,
-    ],
+    "groups": [UPDATE_SETTINGS_GROUP, FRESHCLAM_DATABASE_SETTINGS_GROUP],
 }
 
 # --- Combined Structure ---
