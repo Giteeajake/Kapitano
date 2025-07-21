@@ -27,7 +27,11 @@ IMPORTANT:
 
 RADAR_SCAN_OPTIONS_GROUP = {
     "rows": [
-        {"key": "clamscan.recursive", "title": CLAMSCAN_RECURSIVE_TITLE, "subtitle": CLAMSCAN_RECURSIVE_SUBTITLE},
+        {
+            "key": "clamscan.recursive",
+            "title": CLAMSCAN_RECURSIVE_TITLE,
+            "subtitle": CLAMSCAN_RECURSIVE_SUBTITLE,
+        },
         {
             "key": "clamscan.detect_pua",
             "title": DETECT_POTENTIALLY_UNWANTED_APPLICATIONS,
