@@ -7,8 +7,8 @@ from .messages import NO_FILES_AVAILABLE_FOR_SCANNING, UNKNOWN
 
 from .freshclam_config_store import *
 
-set_freshclam_config("sdsadfsasdff", "ss")
-print(get_freshclam_config("DatabaseDirectory"))
+set_freshclam_config("sdsadfsff", "ss")
+print(delete_freshclam_config("sdsadfsff"))
 print(list_freshclam_keys())
 
 

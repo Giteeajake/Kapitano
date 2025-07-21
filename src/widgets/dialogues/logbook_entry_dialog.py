@@ -1,4 +1,4 @@
-from .ui_helpers import get_logbook_structure
+from .logbook_structure import get_logbook_structure
 from .preferences_window import PreferencesWindow
 
 
