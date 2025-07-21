@@ -7,9 +7,9 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-06-29 19:58+0000\n"
+"PO-Revision-Date: 2025-07-22 11:08+0000\n"
 "Last-Translator: SomeTr <sometr@noreply.codeberg.org>\n"
-"Language-Team: Ukrainian <https://translate.codeberg.org/projects/kapitano/"
+"Language-Team: Ukrainian <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -29,6 +29,8 @@ msgstr "Капітано"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTK;GNOME;анти;вірус;антивірус;clamav;kapitano;капітано;перевірка;перевірити;файл;безпека;захист;сканування;сканувати;"
+""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -107,22 +109,20 @@ msgstr "Показати клавіатурні скорочення"
 
 #: src/messages/messages.py:8
 msgid "General"
-msgstr "Загальне"
+msgstr "Загальні"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "Розширені"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "Сканування файлів і папок"
+msgstr "Сканування папок і всіх їхніх підпапок"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "Може значно збільшити час сканування"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -138,7 +138,7 @@ msgstr "Номери соціального страхування та дані
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "Виявляти файли, які поводяться підозріло"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
@@ -150,21 +150,23 @@ msgstr "Оновлювати базу даних шкідливих програ
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "Додаткові бази даних"
 
 #: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
+"Додаткові джерела сигнатур шкідливих програм для підвищення рівня виявлення. "
+"Іноді можуть спричиняти хибні спрацювання або впливати на продуктивність."
 
 #: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "Може збільшити ризик хибних спрацювань"
 
 #: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "Наразі недоступно, оскільки для цього потрібен обліковий запис"
 
 #: src/messages/messages.py:32
 msgid "Community Contributors"
