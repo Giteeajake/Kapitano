@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-21 09:51+0000\n"
+"POT-Creation-Date: 2025-07-21 10:00+0000\n"
 "PO-Revision-Date: 2025-07-03 13:08+0000\n"
 "Last-Translator: AsciiWolf <mail@asciiwolf.com>\n"
 "Language-Team: Czech <https://translate.codeberg.org/projects/kapitano/"
@@ -26,7 +26,7 @@ msgid "Kapitano"
 msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
-msgid "GTK;GNOME;anti;virus;antivirus;clamtk;clamav;kapitano;capitano;check;file;security;scan;"
+msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
