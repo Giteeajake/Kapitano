@@ -1,23 +1,44 @@
 import os
 import threading
-from .paths_config import CLAMAV_FRESHCLAM_CONFIG_PATH
-from .stores_config import DEFAULT_FRESHCLAM_CONFIG
+from typing import List, Tuple
+
 from .flock import flock_shared, flock_exclusive
 from .atomic_file import atomic_write_text_file
+from .preferences_store import get_preference_bool
 
-__config_cache: dict[str, str] | None = None
+from .paths_config import CLAMAV_FRESHCLAM_CONFIG_PATH, CLAMAV_DATABASE_DIR
+from .stores_config import DEFAULT_FRESHCLAM_CONFIG, FRESHCLAM_DATABASE_MAP
+
+__config_reference: List[Tuple[str, str]] | None = (
+    None  # merged base + enabled optional DBs
+)
+__config_cache: List[Tuple[str, str]] | None = None  # actual on-disk config cache
 __config_lock = threading.RLock()
 
 
-def __read_config() -> dict[str, str]:
+def __build_reference_config() -> List[Tuple[str, str]]:
+    config = list(DEFAULT_FRESHCLAM_CONFIG)
+
+    for pref_key, db_list in FRESHCLAM_DATABASE_MAP.items():
+        if get_preference_bool("freshclam", pref_key):
+            config.extend(db_list)
+
+    return config
+
+
+def __read_config() -> List[Tuple[str, str]]:
     global __config_cache
     with __config_lock:
         if __config_cache is not None:
-            return __config_cache.copy()  # prevent external mutation
+            return __config_cache.copy()
 
-        config = {}
+        config: List[Tuple[str, str]] = []
+
         if not os.path.exists(CLAMAV_FRESHCLAM_CONFIG_PATH):
-            __write_config_atomic(DEFAULT_FRESHCLAM_CONFIG)
+            # on first run, write reference config to disk
+            __write_config_atomic(__config_reference)
+            __config_cache = __config_reference
+            return __config_cache.copy()
 
         try:
             with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "r", encoding="utf-8") as f:
@@ -29,7 +50,7 @@ def __read_config() -> dict[str, str]:
                         parts = line.split(None, 1)
                         if len(parts) == 2:
                             key, value = parts
-                            config[key] = value
+                            config.append((key, value))
         except OSError:
             raise
 
@@ -37,11 +58,12 @@ def __read_config() -> dict[str, str]:
         return config.copy()
 
 
-def __write_config_atomic(config: dict[str, str]):
-    lines = [f"{key} {value}\n" for key, value in config.items()]
+def __write_config_atomic(config: List[Tuple[str, str]]):
+    lines = [f"{key} {value}\n" for key, value in config]
 
     with __config_lock:
-        with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "a+") as f:
+        # write with exclusive lock to avoid race
+        with open(CLAMAV_FRESHCLAM_CONFIG_PATH, "w") as f:
             with flock_exclusive(f):
                 atomic_write_text_file(CLAMAV_FRESHCLAM_CONFIG_PATH, lines)
 
@@ -49,26 +71,21 @@ def __write_config_atomic(config: dict[str, str]):
         __config_cache = config.copy()
 
 
-def __initialize_freshclam_config():
-    if not os.path.exists(CLAMAV_FRESHCLAM_CONFIG_PATH):
-        __write_config_atomic(DEFAULT_FRESHCLAM_CONFIG)
-        return
+def initialize_freshclam_config():
+    global __config_reference, __config_cache
 
-    config = __read_config()
-    changed = False
+    with __config_lock:
+        __config_reference = __build_reference_config()
 
-    for key, value in DEFAULT_FRESHCLAM_CONFIG.items():
-        if key not in config:
-            config[key] = value
-            changed = True
+        if not os.path.exists(CLAMAV_FRESHCLAM_CONFIG_PATH):
+            __write_config_atomic(__config_reference)
+            return
 
-    for key in list(config.keys()):
-        if key not in DEFAULT_FRESHCLAM_CONFIG:
-            del config[key]
-            changed = True
+        current_config = set(__read_config())
+        reference_set = set(__config_reference)
 
-    if changed:
-        __write_config_atomic(config)
+        if current_config != reference_set:
+            __write_config_atomic(__config_reference)
 
 
 def force_reload_freshclam_config():
@@ -77,34 +94,35 @@ def force_reload_freshclam_config():
         __config_cache = None
 
 
-def reset_freshclam_config():
-    __write_config_atomic(DEFAULT_FRESHCLAM_CONFIG)
+def sync_freshclam_config():
+    global __config_reference
+    with __config_lock:
+        __config_reference = __build_reference_config()
+        __write_config_atomic(__config_reference)
 
 
-def get_freshclam_config(key: str) -> str | None:
-    return __read_config().get(key)
+def get_freshclam_config(key: str) -> List[str]:
+    return [v for k, v in __read_config() if k == key]
 
 
-def get_freshclam_config_int(key: str) -> int | None:
-    value = get_freshclam_config(key)
-    if value is not None:
+def get_freshclam_config_int(key: str) -> List[int]:
+    values = []
+    for v in get_freshclam_config(key):
         try:
-            return int(value)
+            values.append(int(v))
         except ValueError:
-            return None
-    return None
+            continue
+    return values
 
 
-def get_freshclam_config_bool(key: str) -> bool | None:
-    value = get_freshclam_config(key)
-    if value is not None:
-        return value.lower() in {"1", "true", "yes", "on"}
-    return None
+def get_freshclam_config_bool(key: str) -> List[bool]:
+    truthy = {"1", "true", "yes", "on"}
+    return [v.lower() in truthy for v in get_freshclam_config(key)]
 
 
 def set_freshclam_config(key: str, value: str):
-    config = __read_config()
-    config[key] = value
+    config = [entry for entry in __read_config() if entry[0] != key]
+    config.append((key, value))
     __write_config_atomic(config)
 
 
@@ -117,14 +135,13 @@ def set_freshclam_config_bool(key: str, value: bool):
 
 
 def delete_freshclam_config(key: str):
-    config = __read_config()
-    if key in config:
-        del config[key]
-        __write_config_atomic(config)
+    config = [entry for entry in __read_config() if entry[0] != key]
+    __write_config_atomic(config)
 
 
-def list_freshclam_keys() -> list[str]:
-    return list(__read_config().keys())
+def list_freshclam_keys() -> List[str]:
+    return list({k for k, _ in __read_config()})
 
 
-__initialize_freshclam_config()
+# initialize on module import
+initialize_freshclam_config()

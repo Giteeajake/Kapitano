@@ -96,7 +96,7 @@ class Window(Adw.ApplicationWindow):
         self.__add_update_tab()
 
     def __handle_startup_routing(self):
-        if get_preference_bool("freshclam", "auto_update_on_start"):
+        if get_preference_bool("update", "auto_update_on_start"):
             self.__add_update_tab(auto_update_mode=True)
         else:
             self.__render_main_interface()

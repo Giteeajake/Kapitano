@@ -54,6 +54,7 @@ kapitano_sources = [
   'utils/atomic_file.py',
   'utils/clamav.py',
   'utils/flock.py',
+  'utils/freshclam_db.py',
   'utils/i18n.py',
   'utils/logbook_structure.py',
   'utils/process.py',

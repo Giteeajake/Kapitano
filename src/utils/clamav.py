@@ -1,15 +1,11 @@
 from .paths_config import CLAMAV_DATABASE_DIR, CLAMAV_FRESHCLAM_CONFIG_PATH
 from .stores_config import DEFAULT_PREFERENCES
 from .process import report_result, run_async_process
-from .freshclam_config_store import __initialize_freshclam_config
+from .freshclam_config_store import initialize_freshclam_config
 from .preferences_store import get_preference_bool
 from .messages import NO_FILES_AVAILABLE_FOR_SCANNING, UNKNOWN
 
-from .freshclam_config_store import *
-
-set_freshclam_config("sdsadfsff", "ss")
-print(delete_freshclam_config("sdsadfsff"))
-print(list_freshclam_keys())
+initialize_freshclam_config()
 
 
 def get_clamscan_args_from_preferences() -> list[str]:
