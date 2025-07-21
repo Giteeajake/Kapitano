@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-14 06:26+0000\n"
+"POT-Creation-Date: 2025-07-21 09:51+0000\n"
 "PO-Revision-Date: 2025-06-17 11:09+0000\n"
 "Last-Translator: taijuin <taijuin@noreply.codeberg.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -22,16 +22,16 @@ msgstr ""
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
-#: src/messages/messages.py:22
+#: src/messages/messages.py:29
 msgid "Kapitano"
 msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
-msgid "GTK;"
-msgstr "GTK;"
+msgid "GTK;GNOME;anti;virus;antivirus;clamtk;clamav;kapitano;capitano;check;file;security;scan;"
+msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
-#: src/messages/messages.py:23
+#: src/messages/messages.py:30
 msgid "Stay safe from malware"
 msgstr "遠離惡意軟體"
 
@@ -62,254 +62,279 @@ msgstr "定期更新病毒定義檔 - 如果您允許的話 - 以保護您的系
 msgid "Keeping your system safe and secure every day!"
 msgstr "讓您的系統每天都安全無虞！"
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
-msgid "Review suspicious finds"
-msgstr "檢視可疑發現"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
-msgid "No dangers spotted"
-msgstr "未發現危險"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
-msgid "Scan files and folders"
-msgstr "掃描檔案和資料夾"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:50
 msgid "View scan reports"
 msgstr "查看掃描報告"
 
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:54
+msgid "Scan files and folders"
+msgstr "掃描檔案和資料夾"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:58
+msgid "Review suspicious finds"
+msgstr "檢視可疑發現"
+
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
+msgid "No dangers spotted"
+msgstr "未發現危險"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:66
 msgid "Update malware definitions"
 msgstr "更新惡意軟體定義檔"
 
-#. config/preferences_config.py
+#. Generic
 #: src/messages/messages.py:4
-msgid "Scan directories recursively"
-msgstr "遞迴掃描目錄"
-
-#: src/messages/messages.py:5
-msgid "Detect potentially unwanted applications"
-msgstr "檢測潛在有害應用程式"
-
-#: src/messages/messages.py:6
-msgid "Detect sensitive data"
-msgstr "偵測敏感資料"
-
-#: src/messages/messages.py:8
-msgid "Social Security Numbers and credit card details"
-msgstr "社會安全號碼和信用卡詳細資料"
-
-#: src/messages/messages.py:10
-msgid "Enable heuristic alerting"
-msgstr "啟用啟發式警示"
-
-#: src/messages/messages.py:11
-msgid "Delete logs automatically on exit"
-msgstr "退出時自動刪除記錄"
-
-#: src/messages/messages.py:12
-msgid "Update malware database at launch"
-msgstr "啟動時更新惡意軟體資料庫"
-
-#. config/shortcuts_config.py
-#: src/messages/messages.py:15
 msgid "Quit"
 msgstr "退出"
 
-#: src/messages/messages.py:16
+#: src/messages/messages.py:5
 msgid "Preferences"
 msgstr "偏好設定"
 
-#: src/messages/messages.py:17
+#: src/messages/messages.py:6
 msgid "About"
 msgstr "關於"
 
-#: src/messages/messages.py:18
+#: src/messages/messages.py:7
 msgid "Show Shortcuts"
 msgstr "顯示快捷鍵"
 
-#: src/messages/messages.py:19
+#: src/messages/messages.py:8
 msgid "General"
 msgstr "一般"
 
-#: src/messages/messages.py:24
+#: src/messages/messages.py:9
+msgid "Extended"
+msgstr ""
+
+#. config/preferences_config.py
+#: src/messages/messages.py:12
+msgid "Scan directories recursively"
+msgstr "遞迴掃描目錄"
+
+#: src/messages/messages.py:13
+msgid "Detect potentially unwanted applications"
+msgstr "檢測潛在有害應用程式"
+
+#: src/messages/messages.py:14
+msgid "Detect sensitive data"
+msgstr "偵測敏感資料"
+
+#: src/messages/messages.py:16
+msgid "Social Security Numbers and credit card details"
+msgstr "社會安全號碼和信用卡詳細資料"
+
+#: src/messages/messages.py:18
+msgid "Enable heuristic alerting"
+msgstr "啟用啟發式警示"
+
+#: src/messages/messages.py:19
+msgid "Delete logs automatically on exit"
+msgstr "退出時自動刪除記錄"
+
+#: src/messages/messages.py:20
+msgid "Update malware database at launch"
+msgstr "啟動時更新惡意軟體資料庫"
+
+#: src/messages/messages.py:21
+msgid "Additional Databases"
+msgstr ""
+
+#: src/messages/messages.py:23
+msgid ""
+"Extra malware signature sources to improve detection rate. May occasionally "
+"cause false alerts or impact performance."
+msgstr ""
+
+#: src/messages/messages.py:25
+msgid "May increase the risk of false positives"
+msgstr ""
+
+#: src/messages/messages.py:26
+msgid "Not available yet because it needs an account to work"
+msgstr ""
+
+#: src/messages/messages.py:31
 msgid "Community Contributors"
 msgstr "社群貢獻者"
 
-#: src/messages/messages.py:25
+#: src/messages/messages.py:32
 msgid "Main Menu"
 msgstr "主選單"
 
-#: src/messages/messages.py:26
+#: src/messages/messages.py:33
 msgid "Keyboard Shortcuts"
 msgstr "鍵盤快捷鍵"
 
-#: src/messages/messages.py:27
+#: src/messages/messages.py:34
 msgid "About Kapitano"
 msgstr "關於 Kapitano"
 
 #. utils/clamav.py
-#: src/messages/messages.py:30
+#: src/messages/messages.py:37
 msgid "No files available for scanning."
 msgstr "沒有可供掃描的檔案。"
 
-#: src/messages/messages.py:31
+#: src/messages/messages.py:38
 msgid "Unknown"
 msgstr "未知"
 
 #. utils/process.py
-#: src/messages/messages.py:34
+#: src/messages/messages.py:41
 msgid "Error"
 msgstr "錯誤"
 
-#: src/messages/messages.py:35
+#: src/messages/messages.py:42
 msgid "No command provided."
 msgstr "未提供指令。"
 
-#: src/messages/messages.py:36
+#: src/messages/messages.py:43
 msgid "This action is not permitted."
 msgstr "不允許執行此動作。"
 
-#: src/messages/messages.py:37
+#: src/messages/messages.py:44
 msgid "The output is binary."
 msgstr "輸出為二進位。"
 
 #. utils/ui_helpers.py
-#: src/messages/messages.py:40
+#: src/messages/messages.py:47
 msgid "Hostiles"
 msgstr "敵人"
 
-#: src/messages/messages.py:41
+#: src/messages/messages.py:48
 msgid "Report"
 msgstr "報告"
 
-#: src/messages/messages.py:42
+#: src/messages/messages.py:49
 msgid "Date"
 msgstr "日期"
 
-#: src/messages/messages.py:43
+#: src/messages/messages.py:50
 msgid "Hostiles Detected"
 msgstr "偵測到敵人"
 
-#: src/messages/messages.py:44
+#: src/messages/messages.py:51
 msgid "Duration"
 msgstr "持續時間"
 
-#: src/messages/messages.py:45
+#: src/messages/messages.py:52
 msgid "Engine"
 msgstr "引擎"
 
 #. widgets/base/base_list_view.py
-#: src/messages/messages.py:48
+#: src/messages/messages.py:55
 msgid "No items found"
 msgstr "未找到任何項目"
 
-#: src/messages/messages.py:49
+#: src/messages/messages.py:56
 msgid "There are no entries to show."
 msgstr "沒有可顯示的條目。"
 
-#: src/messages/messages.py:50
+#: src/messages/messages.py:57
 msgid "Delete"
 msgstr "刪除"
 
 #. widgets/logbook/logbook.py
-#: src/messages/messages.py:53
+#: src/messages/messages.py:60
 msgid "All Clear"
 msgstr "全部清除"
 
-#: src/messages/messages.py:54
+#: src/messages/messages.py:61
 msgid "No hostiles logged during operation."
 msgstr "操作期間沒有發現敵人。"
 
-#: src/messages/messages.py:55
+#: src/messages/messages.py:62
 #, python-brace-format
 msgid "{n} hostile(s)"
 msgstr "{n} 敵人"
 
 #. widgets/radar/scan_result_page.py
-#: src/messages/messages.py:58
+#: src/messages/messages.py:65
 msgid "Scan Another"
 msgstr "掃描另一個"
 
-#: src/messages/messages.py:59
+#: src/messages/messages.py:66
 msgid "Identify Threat"
 msgstr "識別威脅"
 
-#: src/messages/messages.py:60
+#: src/messages/messages.py:67
 msgid "Recheck Readiness"
 msgstr "重新檢查準備狀況"
 
-#: src/messages/messages.py:61
+#: src/messages/messages.py:68
 msgid "Condition Green"
 msgstr "綠色狀態"
 
-#: src/messages/messages.py:62
+#: src/messages/messages.py:69
 msgid "All systems secure!"
 msgstr "所有系統安全！"
 
-#: src/messages/messages.py:63
+#: src/messages/messages.py:70
 msgid "Hostile Contact"
 msgstr "敵對接觸"
 
-#: src/messages/messages.py:64
+#: src/messages/messages.py:71
 msgid "Battle stations, prepare to engage!"
 msgstr "戰鬥崗位，準備交戰！"
 
-#: src/messages/messages.py:65
+#: src/messages/messages.py:72
 msgid "Mission Abort"
 msgstr "任務中止"
 
-#: src/messages/messages.py:66
+#: src/messages/messages.py:73
 msgid "Red alert! Damage control teams, report!"
 msgstr "紅色警報！損害控制小組，報告！"
 
-#: src/messages/messages.py:67
+#: src/messages/messages.py:74
 msgid "Not Combat-Ready"
 msgstr "未做好戰鬥準備"
 
-#: src/messages/messages.py:68
+#: src/messages/messages.py:75
 msgid "Update malware definitions before scanning."
 msgstr "掃描前更新惡意軟體定義檔。"
 
 #. widgets/radar/scan_target_selector.py
-#: src/messages/messages.py:71
+#: src/messages/messages.py:78
 msgid "Awaiting Orders"
 msgstr "等待命令"
 
-#: src/messages/messages.py:72
+#: src/messages/messages.py:79
 msgid "Designate targets to initiate scan."
 msgstr "指定目標以啟動掃描。"
 
-#: src/messages/messages.py:73
+#: src/messages/messages.py:80
 msgid "Select Files"
 msgstr "選擇檔案"
 
-#: src/messages/messages.py:74
+#: src/messages/messages.py:81
 msgid "Select Folders"
 msgstr "選擇資料夾"
 
 #. widgets/update/update.py
-#: src/messages/messages.py:77
+#: src/messages/messages.py:84
 msgid "Check for Updates"
 msgstr "檢查更新"
 
-#: src/messages/messages.py:78
+#: src/messages/messages.py:85
 msgid "Logistics Failure"
 msgstr "物流失敗"
 
-#: src/messages/messages.py:79
+#: src/messages/messages.py:86
 msgid "Unable to refresh malware definitions!"
 msgstr "無法更新惡意軟體定義！"
 
 #. widgets/window.py
-#: src/messages/messages.py:82
+#: src/messages/messages.py:89
 msgid "Radar"
 msgstr "雷達"
 
-#: src/messages/messages.py:83
+#: src/messages/messages.py:90
 msgid "Logbook"
 msgstr "日誌"
 
-#: src/messages/messages.py:84
+#: src/messages/messages.py:91
 msgid "Update"
 msgstr "更新"
+
+#~ msgid "GTK;"
+#~ msgstr "GTK;"

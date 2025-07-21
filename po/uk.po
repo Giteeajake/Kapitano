@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-14 06:26+0000\n"
+"POT-Creation-Date: 2025-07-21 09:51+0000\n"
 "PO-Revision-Date: 2025-06-29 19:58+0000\n"
 "Last-Translator: SomeTr <sometr@noreply.codeberg.org>\n"
 "Language-Team: Ukrainian <https://translate.codeberg.org/projects/kapitano/"
@@ -22,16 +22,16 @@ msgstr ""
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
-#: src/messages/messages.py:22
+#: src/messages/messages.py:29
 msgid "Kapitano"
 msgstr "Капітано"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
-msgid "GTK;"
-msgstr "GTK;"
+msgid "GTK;GNOME;anti;virus;antivirus;clamtk;clamav;kapitano;capitano;check;file;security;scan;"
+msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
-#: src/messages/messages.py:23
+#: src/messages/messages.py:30
 msgid "Stay safe from malware"
 msgstr "Захистіться від шкідливих програм"
 
@@ -68,254 +68,279 @@ msgstr ""
 msgid "Keeping your system safe and secure every day!"
 msgstr "Забезпечує захист вашої системи щодня!"
 
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:42
-msgid "Review suspicious finds"
-msgstr "Перевірити підозрілі знахідки"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:47
-msgid "No dangers spotted"
-msgstr "Загроз не виявлено"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:52
-msgid "Scan files and folders"
-msgstr "Сканування файлів і папок"
-
-#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:57
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:50
 msgid "View scan reports"
 msgstr "Перегляд звітів про сканування"
 
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:54
+msgid "Scan files and folders"
+msgstr "Сканування файлів і папок"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:58
+msgid "Review suspicious finds"
+msgstr "Перевірити підозрілі знахідки"
+
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
+msgid "No dangers spotted"
+msgstr "Загроз не виявлено"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:66
 msgid "Update malware definitions"
 msgstr "Оновлення визначень шкідливих програм"
 
-#. config/preferences_config.py
+#. Generic
 #: src/messages/messages.py:4
-msgid "Scan directories recursively"
-msgstr "Сканувати каталоги рекурсивно"
-
-#: src/messages/messages.py:5
-msgid "Detect potentially unwanted applications"
-msgstr "Виявляти потенційно небажані програми"
-
-#: src/messages/messages.py:6
-msgid "Detect sensitive data"
-msgstr "Виявляти конфіденційні дані"
-
-#: src/messages/messages.py:8
-msgid "Social Security Numbers and credit card details"
-msgstr "Номери соціального страхування та дані кредитних карток"
-
-#: src/messages/messages.py:10
-msgid "Enable heuristic alerting"
-msgstr "Увімкнути евристичне сповіщення"
-
-#: src/messages/messages.py:11
-msgid "Delete logs automatically on exit"
-msgstr "Автоматично видаляти журнали при виході"
-
-#: src/messages/messages.py:12
-msgid "Update malware database at launch"
-msgstr "Оновлювати базу даних шкідливих програм під час запуску"
-
-#. config/shortcuts_config.py
-#: src/messages/messages.py:15
 msgid "Quit"
 msgstr "Вихід"
 
-#: src/messages/messages.py:16
+#: src/messages/messages.py:5
 msgid "Preferences"
 msgstr "Налаштування"
 
-#: src/messages/messages.py:17
+#: src/messages/messages.py:6
 msgid "About"
 msgstr "Про програму"
 
-#: src/messages/messages.py:18
+#: src/messages/messages.py:7
 msgid "Show Shortcuts"
 msgstr "Показати клавіатурні скорочення"
 
-#: src/messages/messages.py:19
+#: src/messages/messages.py:8
 msgid "General"
 msgstr "Загальне"
 
-#: src/messages/messages.py:24
+#: src/messages/messages.py:9
+msgid "Extended"
+msgstr ""
+
+#. config/preferences_config.py
+#: src/messages/messages.py:12
+msgid "Scan directories recursively"
+msgstr "Сканувати каталоги рекурсивно"
+
+#: src/messages/messages.py:13
+msgid "Detect potentially unwanted applications"
+msgstr "Виявляти потенційно небажані програми"
+
+#: src/messages/messages.py:14
+msgid "Detect sensitive data"
+msgstr "Виявляти конфіденційні дані"
+
+#: src/messages/messages.py:16
+msgid "Social Security Numbers and credit card details"
+msgstr "Номери соціального страхування та дані кредитних карток"
+
+#: src/messages/messages.py:18
+msgid "Enable heuristic alerting"
+msgstr "Увімкнути евристичне сповіщення"
+
+#: src/messages/messages.py:19
+msgid "Delete logs automatically on exit"
+msgstr "Автоматично видаляти журнали при виході"
+
+#: src/messages/messages.py:20
+msgid "Update malware database at launch"
+msgstr "Оновлювати базу даних шкідливих програм під час запуску"
+
+#: src/messages/messages.py:21
+msgid "Additional Databases"
+msgstr ""
+
+#: src/messages/messages.py:23
+msgid ""
+"Extra malware signature sources to improve detection rate. May occasionally "
+"cause false alerts or impact performance."
+msgstr ""
+
+#: src/messages/messages.py:25
+msgid "May increase the risk of false positives"
+msgstr ""
+
+#: src/messages/messages.py:26
+msgid "Not available yet because it needs an account to work"
+msgstr ""
+
+#: src/messages/messages.py:31
 msgid "Community Contributors"
 msgstr "Учасники спільноти"
 
-#: src/messages/messages.py:25
+#: src/messages/messages.py:32
 msgid "Main Menu"
 msgstr "Головне меню"
 
-#: src/messages/messages.py:26
+#: src/messages/messages.py:33
 msgid "Keyboard Shortcuts"
 msgstr "Клавіатурні скорочення"
 
-#: src/messages/messages.py:27
+#: src/messages/messages.py:34
 msgid "About Kapitano"
 msgstr "Про Капітано"
 
 #. utils/clamav.py
-#: src/messages/messages.py:30
+#: src/messages/messages.py:37
 msgid "No files available for scanning."
 msgstr "Немає файлів для сканування."
 
-#: src/messages/messages.py:31
+#: src/messages/messages.py:38
 msgid "Unknown"
 msgstr "Невідомо"
 
 #. utils/process.py
-#: src/messages/messages.py:34
+#: src/messages/messages.py:41
 msgid "Error"
 msgstr "Помилка"
 
-#: src/messages/messages.py:35
+#: src/messages/messages.py:42
 msgid "No command provided."
 msgstr "Команд не надходило."
 
-#: src/messages/messages.py:36
+#: src/messages/messages.py:43
 msgid "This action is not permitted."
 msgstr "Цю дію не дозволено."
 
-#: src/messages/messages.py:37
+#: src/messages/messages.py:44
 msgid "The output is binary."
 msgstr "Вихідні дані є двійковими."
 
 #. utils/ui_helpers.py
-#: src/messages/messages.py:40
+#: src/messages/messages.py:47
 msgid "Hostiles"
 msgstr "Вороги"
 
-#: src/messages/messages.py:41
+#: src/messages/messages.py:48
 msgid "Report"
 msgstr "Звіт"
 
-#: src/messages/messages.py:42
+#: src/messages/messages.py:49
 msgid "Date"
 msgstr "Дата"
 
-#: src/messages/messages.py:43
+#: src/messages/messages.py:50
 msgid "Hostiles Detected"
 msgstr "Виявлені вороги"
 
-#: src/messages/messages.py:44
+#: src/messages/messages.py:51
 msgid "Duration"
 msgstr "Тривалість"
 
-#: src/messages/messages.py:45
+#: src/messages/messages.py:52
 msgid "Engine"
 msgstr "Рушій"
 
 #. widgets/base/base_list_view.py
-#: src/messages/messages.py:48
+#: src/messages/messages.py:55
 msgid "No items found"
 msgstr "Об'єктів не знайдено"
 
-#: src/messages/messages.py:49
+#: src/messages/messages.py:56
 msgid "There are no entries to show."
 msgstr "Немає записів для показу."
 
-#: src/messages/messages.py:50
+#: src/messages/messages.py:57
 msgid "Delete"
 msgstr "Видалити"
 
 #. widgets/logbook/logbook.py
-#: src/messages/messages.py:53
+#: src/messages/messages.py:60
 msgid "All Clear"
 msgstr "Усе чисто"
 
-#: src/messages/messages.py:54
+#: src/messages/messages.py:61
 msgid "No hostiles logged during operation."
 msgstr "Під час операції ворогів не виявлено."
 
-#: src/messages/messages.py:55
+#: src/messages/messages.py:62
 #, python-brace-format
 msgid "{n} hostile(s)"
 msgstr "{n} ворогів"
 
 #. widgets/radar/scan_result_page.py
-#: src/messages/messages.py:58
+#: src/messages/messages.py:65
 msgid "Scan Another"
 msgstr "Сканувати ще раз"
 
-#: src/messages/messages.py:59
+#: src/messages/messages.py:66
 msgid "Identify Threat"
 msgstr "Ідентифікація загрози"
 
-#: src/messages/messages.py:60
+#: src/messages/messages.py:67
 msgid "Recheck Readiness"
 msgstr "Перевірка готовності"
 
-#: src/messages/messages.py:61
+#: src/messages/messages.py:68
 msgid "Condition Green"
 msgstr "Стан «зелений»"
 
-#: src/messages/messages.py:62
+#: src/messages/messages.py:69
 msgid "All systems secure!"
 msgstr "Усі системи захищені!"
 
-#: src/messages/messages.py:63
+#: src/messages/messages.py:70
 msgid "Hostile Contact"
 msgstr "Ворожий контакт"
 
-#: src/messages/messages.py:64
+#: src/messages/messages.py:71
 msgid "Battle stations, prepare to engage!"
 msgstr "Бойові пости, готуйся до бою!"
 
-#: src/messages/messages.py:65
+#: src/messages/messages.py:72
 msgid "Mission Abort"
 msgstr "Операцію скасовано"
 
-#: src/messages/messages.py:66
+#: src/messages/messages.py:73
 msgid "Red alert! Damage control teams, report!"
 msgstr "Червона тривога! Аварійні бригади, доповідайте!"
 
-#: src/messages/messages.py:67
+#: src/messages/messages.py:74
 msgid "Not Combat-Ready"
 msgstr "Не готовий до бою"
 
-#: src/messages/messages.py:68
+#: src/messages/messages.py:75
 msgid "Update malware definitions before scanning."
 msgstr "Оновіть визначення шкідливих програм перед скануванням."
 
 #. widgets/radar/scan_target_selector.py
-#: src/messages/messages.py:71
+#: src/messages/messages.py:78
 msgid "Awaiting Orders"
 msgstr "Очікування наказів"
 
-#: src/messages/messages.py:72
+#: src/messages/messages.py:79
 msgid "Designate targets to initiate scan."
 msgstr "Визначте цілі для початку сканування."
 
-#: src/messages/messages.py:73
+#: src/messages/messages.py:80
 msgid "Select Files"
 msgstr "Виберіть файли"
 
-#: src/messages/messages.py:74
+#: src/messages/messages.py:81
 msgid "Select Folders"
 msgstr "Виберіть папки"
 
 #. widgets/update/update.py
-#: src/messages/messages.py:77
+#: src/messages/messages.py:84
 msgid "Check for Updates"
 msgstr "Перевірка оновлень"
 
-#: src/messages/messages.py:78
+#: src/messages/messages.py:85
 msgid "Logistics Failure"
 msgstr "Збій логістики"
 
-#: src/messages/messages.py:79
+#: src/messages/messages.py:86
 msgid "Unable to refresh malware definitions!"
 msgstr "Не вдалося оновити визначення шкідливих програм!"
 
 #. widgets/window.py
-#: src/messages/messages.py:82
+#: src/messages/messages.py:89
 msgid "Radar"
 msgstr "Радар"
 
-#: src/messages/messages.py:83
+#: src/messages/messages.py:90
 msgid "Logbook"
 msgstr "Журнал"
 
-#: src/messages/messages.py:84
+#: src/messages/messages.py:91
 msgid "Update"
 msgstr "Оновити"
+
+#~ msgid "GTK;"
+#~ msgstr "GTK;"
