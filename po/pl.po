@@ -7,9 +7,9 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:00+0000\n"
-"PO-Revision-Date: 2025-06-21 20:58+0000\n"
+"PO-Revision-Date: 2025-07-21 10:26+0000\n"
 "Last-Translator: Merik <merik@noreply.codeberg.org>\n"
-"Language-Team: Polish <https://translate.codeberg.org/projects/kapitano/"
+"Language-Team: Polish <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -29,6 +29,8 @@ msgstr "Kapitano"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTK;GNOME;anty;wirus;antywirus;clamav;kapitano;sprawdzanie;plik;bezpieczeństwo;skanowanie;"
+""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:30
@@ -111,7 +113,7 @@ msgstr "Ogólne"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "Rozszerzone"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
@@ -144,21 +146,24 @@ msgstr "Aktualizuj bazę danych złośliwego oprogramowania przy uruchomieniu"
 
 #: src/messages/messages.py:21
 msgid "Additional Databases"
-msgstr ""
+msgstr "Dodatkowe bazy danych"
 
 #: src/messages/messages.py:23
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
+"Dodatkowe źródła sygnatur złośliwego oprogramowania zwiększają skuteczność "
+"wykrywania. Może sporadycznie powodować fałszywe alerty lub wpływać na "
+"wydajność."
 
 #: src/messages/messages.py:25
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "Może zwiększyć ryzyko fałszywie dodatnich wyników"
 
 #: src/messages/messages.py:26
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "Jeszcze niedostępne, ponieważ do działania wymagane jest konto"
 
 #: src/messages/messages.py:31
 msgid "Community Contributors"
