@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-21 10:00+0000\n"
+"POT-Creation-Date: 2025-07-21 10:26+0000\n"
 "PO-Revision-Date: 2025-06-15 04:33+0000\n"
 "Last-Translator: quirxkaan <quirxkaan@noreply.codeberg.org>\n"
 "Language-Team: Turkish <https://translate.codeberg.org/projects/kapitano/"
@@ -21,7 +21,7 @@ msgstr ""
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
-#: src/messages/messages.py:29
+#: src/messages/messages.py:30
 msgid "Kapitano"
 msgstr "Kapitano"
 
@@ -30,7 +30,7 @@ msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
-#: src/messages/messages.py:30
+#: src/messages/messages.py:31
 msgid "Stay safe from malware"
 msgstr "Kötü amaçlı yazılımlardan korunun"
 
@@ -116,232 +116,244 @@ msgstr ""
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-msgid "Scan directories recursively"
-msgstr "Dizinleri özyinelemeli olarak tarayın"
+#, fuzzy
+#| msgid "Scan files and folders"
+msgid "Scan folders and all their subfolders"
+msgstr "Dosyaları ve klasörleri tarayın"
 
 #: src/messages/messages.py:13
+msgid "May increase scan time significantly"
+msgstr ""
+
+#: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
 msgstr "Potansiyel olarak istenmeyen uygulamaları tespit edin"
 
-#: src/messages/messages.py:14
+#: src/messages/messages.py:15
 msgid "Detect sensitive data"
 msgstr "Hassas verileri tespit edin"
 
-#: src/messages/messages.py:16
+#: src/messages/messages.py:17
 msgid "Social Security Numbers and credit card details"
 msgstr "Sosyal Güvenlik Numaraları ve kredi kartı bilgileri"
 
-#: src/messages/messages.py:18
-msgid "Enable heuristic alerting"
-msgstr "Sezgisel uyarıyı etkinleştirin"
-
 #: src/messages/messages.py:19
+msgid "Detect files that behave suspiciously"
+msgstr ""
+
+#: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
 msgstr "Çıkışta günlükleri otomatik olarak sil"
 
-#: src/messages/messages.py:20
+#: src/messages/messages.py:21
 msgid "Update malware database at launch"
 msgstr "Kötü amaçlı yazılım veritabanını başlatma esnasında güncelle"
 
-#: src/messages/messages.py:21
+#: src/messages/messages.py:22
 msgid "Additional Databases"
 msgstr ""
 
-#: src/messages/messages.py:23
+#: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
 
-#: src/messages/messages.py:25
+#: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
 msgstr ""
 
-#: src/messages/messages.py:26
+#: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
 msgstr ""
 
-#: src/messages/messages.py:31
+#: src/messages/messages.py:32
 msgid "Community Contributors"
 msgstr "Topluluk Katılımcıları"
 
-#: src/messages/messages.py:32
+#: src/messages/messages.py:33
 msgid "Main Menu"
 msgstr "Ana Sayfa"
 
-#: src/messages/messages.py:33
+#: src/messages/messages.py:34
 msgid "Keyboard Shortcuts"
 msgstr "Klavye Kısayolları"
 
-#: src/messages/messages.py:34
+#: src/messages/messages.py:35
 msgid "About Kapitano"
 msgstr "Kapitano Hakkında"
 
 #. utils/clamav.py
-#: src/messages/messages.py:37
+#: src/messages/messages.py:38
 msgid "No files available for scanning."
 msgstr "Tarama için kullanılabilir dosya yok."
 
-#: src/messages/messages.py:38
+#: src/messages/messages.py:39
 msgid "Unknown"
 msgstr "Bilinmeyen"
 
 #. utils/process.py
-#: src/messages/messages.py:41
+#: src/messages/messages.py:42
 msgid "Error"
 msgstr "Hata"
 
-#: src/messages/messages.py:42
+#: src/messages/messages.py:43
 msgid "No command provided."
 msgstr "Hiçbir komut sağlanmadı."
 
-#: src/messages/messages.py:43
+#: src/messages/messages.py:44
 msgid "This action is not permitted."
 msgstr "Bu eyleme izin verilmez."
 
-#: src/messages/messages.py:44
+#: src/messages/messages.py:45
 msgid "The output is binary."
 msgstr "Çıktı ikilidir (binary)."
 
 #. utils/ui_helpers.py
-#: src/messages/messages.py:47
+#: src/messages/messages.py:48
 msgid "Hostiles"
 msgstr "Tehditler"
 
-#: src/messages/messages.py:48
+#: src/messages/messages.py:49
 msgid "Report"
 msgstr "Bildir"
 
-#: src/messages/messages.py:49
+#: src/messages/messages.py:50
 msgid "Date"
 msgstr "Tarih"
 
-#: src/messages/messages.py:50
+#: src/messages/messages.py:51
 msgid "Hostiles Detected"
 msgstr "Tehdit tespit edildi"
 
-#: src/messages/messages.py:51
+#: src/messages/messages.py:52
 msgid "Duration"
 msgstr "Süre"
 
-#: src/messages/messages.py:52
+#: src/messages/messages.py:53
 msgid "Engine"
 msgstr "Motor"
 
 #. widgets/base/base_list_view.py
-#: src/messages/messages.py:55
+#: src/messages/messages.py:56
 msgid "No items found"
 msgstr "Hiçbir öğe bulunamadı"
 
-#: src/messages/messages.py:56
+#: src/messages/messages.py:57
 msgid "There are no entries to show."
 msgstr "Gösterilecek kayıt yok."
 
-#: src/messages/messages.py:57
+#: src/messages/messages.py:58
 msgid "Delete"
 msgstr "Sil"
 
 #. widgets/logbook/logbook.py
-#: src/messages/messages.py:60
+#: src/messages/messages.py:61
 msgid "All Clear"
 msgstr "Tertemiz"
 
-#: src/messages/messages.py:61
+#: src/messages/messages.py:62
 msgid "No hostiles logged during operation."
 msgstr "İşlem sırasında hiçbir tehdit kaydedilmedi."
 
-#: src/messages/messages.py:62
+#: src/messages/messages.py:63
 #, python-brace-format
 msgid "{n} hostile(s)"
 msgstr "{n} tehdit(ler)"
 
 #. widgets/radar/scan_result_page.py
-#: src/messages/messages.py:65
+#: src/messages/messages.py:66
 msgid "Scan Another"
 msgstr "Başka Birini Tara"
 
-#: src/messages/messages.py:66
+#: src/messages/messages.py:67
 msgid "Identify Threat"
 msgstr "Tehdidi Tanımla"
 
-#: src/messages/messages.py:67
+#: src/messages/messages.py:68
 msgid "Recheck Readiness"
 msgstr "Hazırlığı Yeniden Kontrol Et"
 
-#: src/messages/messages.py:68
+#: src/messages/messages.py:69
 msgid "Condition Green"
 msgstr "Yeşil Durum"
 
-#: src/messages/messages.py:69
+#: src/messages/messages.py:70
 msgid "All systems secure!"
 msgstr "Tüm sistemler güvende!"
 
-#: src/messages/messages.py:70
+#: src/messages/messages.py:71
 msgid "Hostile Contact"
 msgstr "Düşmanca Temas"
 
-#: src/messages/messages.py:71
+#: src/messages/messages.py:72
 msgid "Battle stations, prepare to engage!"
 msgstr "Savaş istasyonları, çatışmaya hazırlanın!"
 
-#: src/messages/messages.py:72
+#: src/messages/messages.py:73
 msgid "Mission Abort"
 msgstr "Görev İptal"
 
-#: src/messages/messages.py:73
+#: src/messages/messages.py:74
 msgid "Red alert! Damage control teams, report!"
 msgstr "Kırmızı alarm! Hasar kontrol ekipleri, rapor verin!"
 
-#: src/messages/messages.py:74
+#: src/messages/messages.py:75
 msgid "Not Combat-Ready"
 msgstr "Savaşa Hazır Değil"
 
-#: src/messages/messages.py:75
+#: src/messages/messages.py:76
 msgid "Update malware definitions before scanning."
 msgstr "Taramadan önce kötü amaçlı yazılım tanımlarını güncelleyin."
 
 #. widgets/radar/scan_target_selector.py
-#: src/messages/messages.py:78
+#: src/messages/messages.py:79
 msgid "Awaiting Orders"
 msgstr "Emirler Bekleniyor"
 
-#: src/messages/messages.py:79
+#: src/messages/messages.py:80
 msgid "Designate targets to initiate scan."
 msgstr "Taramayı başlatmak için hedefleri belirleyin."
 
-#: src/messages/messages.py:80
+#: src/messages/messages.py:81
 msgid "Select Files"
 msgstr "Dosyaları Seçin"
 
-#: src/messages/messages.py:81
+#: src/messages/messages.py:82
 msgid "Select Folders"
 msgstr "Klasörleri Seçin"
 
 #. widgets/update/update.py
-#: src/messages/messages.py:84
+#: src/messages/messages.py:85
 msgid "Check for Updates"
 msgstr "Güncellemeleri Kontrol Et"
 
-#: src/messages/messages.py:85
+#: src/messages/messages.py:86
 msgid "Logistics Failure"
 msgstr "Lojistik Başarısızlık"
 
-#: src/messages/messages.py:86
+#: src/messages/messages.py:87
 msgid "Unable to refresh malware definitions!"
 msgstr "Kötü amaçlı yazılım tanımları yenilenemiyor!"
 
 #. widgets/window.py
-#: src/messages/messages.py:89
+#: src/messages/messages.py:90
 msgid "Radar"
 msgstr "Radar"
 
-#: src/messages/messages.py:90
+#: src/messages/messages.py:91
 msgid "Logbook"
 msgstr "Seyir Defteri"
 
-#: src/messages/messages.py:91
+#: src/messages/messages.py:92
 msgid "Update"
 msgstr "Güncelleme"
+
+#~ msgid "Scan directories recursively"
+#~ msgstr "Dizinleri özyinelemeli olarak tarayın"
+
+#~ msgid "Enable heuristic alerting"
+#~ msgstr "Sezgisel uyarıyı etkinleştirin"
 
 #~ msgid "GTK;"
 #~ msgstr "GTK;"
