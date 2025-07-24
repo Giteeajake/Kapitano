@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-07-21 09:08+0000\n"
+"PO-Revision-Date: 2025-07-24 14:09+0000\n"
 "Last-Translator: N4ta <codeberg@n4ta.anonaddy.me>\n"
 "Language-Team: Portuguese <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/pt/>\n"
@@ -150,7 +150,7 @@ msgstr "Atualizar banco de dados de malware no inicio"
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "Banco de Dados Adicionais"
 
 #: src/messages/messages.py:24
 msgid ""
