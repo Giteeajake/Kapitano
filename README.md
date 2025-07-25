@@ -1,52 +1,10 @@
-<p>
-  <img src="data/icons/hicolor/scalable/apps/page.codeberg.zynequ.Kapitano.svg" width="150"/>
-</p>
+## Kapitano – No Longer Maintained
 
-# Kapitano
+[This project is no longer maintained.](https://codeberg.org/zynequ/Kapitano/issues/14)
 
-Stay safe from malware
+The repository will remain available for a few more months in case anyone wishes to fork or continue it. After that, it will be deleted.
 
-<p align="left">
-  <a href='https://flathub.org/apps/page.codeberg.zynequ.Kapitano'>
-    <img width='165' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
-  </a>
-</p>
+The code is released into the public domain under [The Unlicense](https://unlicense.org/). You are free to use, modify, or redistribute it without restriction.
 
-<p align="left">
-  <a href='https://repology.org/project/kapitano/versions'>
-    <img alt='Packaging status' src='https://repology.org/badge/vertical-allrepos/kapitano.svg'/>
-  </a>
-</p>
-
-## Support
-
-Need help or more information?
-
-Check out the [wiki](https://codeberg.org/zynequ/Kapitano/wiki) for FAQs and build instructions.
-
-## License
-
-This project is licensed under the [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html).
-
-Kapitano is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of **MERCHANTABILITY** or **FITNESS FOR A PARTICULAR PURPOSE**. See the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.html) for more details.
-
-Icon designed by @Hoscko.
-
-### Dependencies
-
-* **json-c:** [MIT License](https://opensource.org/licenses/MIT) — [repository](https://github.com/json-c/json-c)
-* **clamav:** [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) — [license info](https://github.com/Cisco-Talos/clamav#licensing)
-
-## Contributing
-
-Contributions are welcome — whether code, translations, or feedback.
-
-<a href="https://translate.codeberg.org/engage/zynequ/">
-  <img src="https://translate.codeberg.org/widget/zynequ/kapitano/horizontal-auto.svg" />
-</a>
-
-
-## Thank You
-
-Thanks to [all contributors](https://codeberg.org/zynequ/Kapitano/activity/contributors) and users who support the project.
+Thank you to everyone who supported the project.
 
