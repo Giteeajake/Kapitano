@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-06-14 21:48+0000\n"
+"PO-Revision-Date: 2025-07-22 11:08+0000\n"
 "Last-Translator: semicov <semicov@noreply.codeberg.org>\n"
-"Language-Team: Russian <https://translate.codeberg.org/projects/kapitano/"
+"Language-Team: Russian <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -30,6 +30,7 @@ msgstr "Капитано"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -115,18 +116,16 @@ msgstr "Общие"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "Расширенные"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "Сканирование файлов и папок"
+msgstr "Сканирование папок и всех их подпапок"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "Может значительно увеличить время сканирования"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -142,7 +141,7 @@ msgstr "Номера социального страхования и данны
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "Обнаружение файлов, которые ведут себя подозрительно"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
@@ -154,21 +153,24 @@ msgstr "Обновление базы вредоносных программ п
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "Дополнительные базы данных"
 
 #: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
+"Дополнительные источники сигнатур вредоносных программ для повышения частоты "
+"обнаружения. Иногда могут вызывать ложные предупреждения или влиять на "
+"производительность."
 
 #: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "Может повысить риск ложных срабатываний"
 
 #: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "Пока недоступно, потому что для работы нужна учётная запись"
 
 #: src/messages/messages.py:32
 msgid "Community Contributors"

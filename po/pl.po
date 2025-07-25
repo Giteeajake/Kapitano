@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-07-21 10:26+0000\n"
+"PO-Revision-Date: 2025-07-22 11:08+0000\n"
 "Last-Translator: Merik <merik@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/pl/>\n"
@@ -28,7 +28,9 @@ msgstr "Kapitano"
 
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
-msgstr "GTK;GNOME;anty;wirus;antywirus;clamav;kapitano;sprawdzanie;plik;bezpieczeństwo;skanowanie;"
+msgstr ""
+"GTK;GNOME;anty;wirus;antywirus;clamav;kapitano;sprawdzanie;sprawdź;plik;bezpieczeństwo;skanowanie;skanuj;"
+""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -115,14 +117,12 @@ msgstr "Rozszerzone"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "Skanuj pliki i katalogi"
+msgstr "Skanuj katalogi i wszystkie ich podkatalogi"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "Może znacznie wydłużyć czas skanowania"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -138,7 +138,7 @@ msgstr "Numery ubezpieczenia społecznego i dane karty kredytowej"
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "Wykrywaj pliki zachowujące się podejrzanie"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"

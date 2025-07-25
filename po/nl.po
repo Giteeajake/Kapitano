@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-06-14 07:08+0000\n"
-"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
-"Language-Team: Dutch <https://translate.codeberg.org/projects/kapitano/"
+"PO-Revision-Date: 2025-07-23 12:09+0000\n"
+"Last-Translator: Vistaus <vistaus@noreply.codeberg.org>\n"
+"Language-Team: Dutch <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -29,6 +29,8 @@ msgstr "Kapitano"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTK;GNOME;anti;virus;antivirus;clamav;kapitano;controle;bestand;security;beveiliging;scan;"
+""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -113,18 +115,16 @@ msgstr "Algemeen"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "Uitgebreid"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "Bestanden en mappen scannen"
+msgstr "Mappen en onderliggende mappen scannen"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "Let op: het scannen kan hierdoor (veel) langer duren"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -140,7 +140,7 @@ msgstr "Burgerservicenummers en creditcardinformatie"
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "Bestanden zoeken die zich verdacht gedragen"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
@@ -152,21 +152,23 @@ msgstr "Malwaredatabank bijwerken na opstarten"
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "Aanvullende databanken"
 
 #: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
+"Aanvullende malwareondertekeningen die de pakkans vergroten, maar wel kunnen "
+"leiden tot vals-positieven of verslechterde prestaties."
 
 #: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "Kan leiden tot vals-positieven"
 
 #: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "Nog niet beschikbaar, omdat daar een account voor nodig is"
 
 #: src/messages/messages.py:32
 msgid "Community Contributors"

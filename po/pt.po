@@ -4,13 +4,14 @@
 # N4ta <codeberg@n4ta.anonaddy.me>, 2025.
 # carinhena <carinhena@noreply.codeberg.org>, 2025.
 # zynequ <zynequ@noreply.codeberg.org>, 2025.
+# izbr-tech <izbr-tech@noreply.codeberg.org>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-07-21 09:08+0000\n"
-"Last-Translator: N4ta <codeberg@n4ta.anonaddy.me>\n"
+"PO-Revision-Date: 2025-07-24 14:09+0000\n"
+"Last-Translator: izbr-tech <izbr-tech@noreply.codeberg.org>\n"
 "Language-Team: Portuguese <https://translate.codeberg.org/projects/zynequ/"
 "kapitano/pt/>\n"
 "Language: pt\n"
@@ -30,6 +31,8 @@ msgstr "Kapitano"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTX;GNOME;Anti;vírus;antivírus;clamav;kapitano;checagem;arquivos;segurança;varredura;"
+""
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -111,18 +114,16 @@ msgstr "Geral"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "Estendida"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "Navegar ficheiros e pastas"
+msgstr "Navegar arquivos, pastas e subpastas"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "A varredura pode ser mais demorada"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -138,7 +139,7 @@ msgstr "Números de previdência social e detalhes do cartão de crédito"
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "Detecta arquivos com comportamento suspeito"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
@@ -150,21 +151,23 @@ msgstr "Atualizar banco de dados de malware no inicio"
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "Banco de Dados Adicionais"
 
 #: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
 msgstr ""
+"Fontes extras de informações de malwares para aprimorar a detecção. Pode "
+"ocasionalmente causar falsos alertas ou impactar na performance."
 
 #: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "Pode aumentar o risco de falsos positivos"
 
 #: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "Não disponível, é necessário uma conta para acessar"
 
 #: src/messages/messages.py:32
 msgid "Community Contributors"

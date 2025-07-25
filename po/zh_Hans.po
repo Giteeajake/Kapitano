@@ -7,16 +7,16 @@ msgstr ""
 "Project-Id-Version: kapitano\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-21 10:26+0000\n"
-"PO-Revision-Date: 2025-06-15 05:19+0000\n"
+"PO-Revision-Date: 2025-07-22 11:08+0000\n"
 "Last-Translator: Poesty Li <poesty7450@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
-"translate.codeberg.org/projects/kapitano/kapitano/zh_Hans/>\n"
+"translate.codeberg.org/projects/zynequ/kapitano/zh_Hans/>\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.12.2\n"
 
 #. config/ui_config.py
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:2
@@ -28,6 +28,8 @@ msgstr "Kapitano"
 #: data/page.codeberg.zynequ.Kapitano.desktop.in:8
 msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
 msgstr ""
+"GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;反;病"
+"毒;杀毒;检查;文件;安全;扫描;fan;bingdu;shadu;jiancha;wenjian;anquan;saomiao;"
 
 #: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
 #: src/messages/messages.py:31
@@ -104,18 +106,16 @@ msgstr "常规"
 
 #: src/messages/messages.py:9
 msgid "Extended"
-msgstr ""
+msgstr "扩展模式"
 
 #. config/preferences_config.py
 #: src/messages/messages.py:12
-#, fuzzy
-#| msgid "Scan files and folders"
 msgid "Scan folders and all their subfolders"
-msgstr "扫描文件和文件夹"
+msgstr "扫描文件夹及其所有子文件夹"
 
 #: src/messages/messages.py:13
 msgid "May increase scan time significantly"
-msgstr ""
+msgstr "可能显著增加扫描时间"
 
 #: src/messages/messages.py:14
 msgid "Detect potentially unwanted applications"
@@ -131,7 +131,7 @@ msgstr "社会保障号码和信用卡信息"
 
 #: src/messages/messages.py:19
 msgid "Detect files that behave suspiciously"
-msgstr ""
+msgstr "检测行为可疑的文件"
 
 #: src/messages/messages.py:20
 msgid "Delete logs automatically on exit"
@@ -143,21 +143,21 @@ msgstr "启动时更新恶意软件数据库"
 
 #: src/messages/messages.py:22
 msgid "Additional Databases"
-msgstr ""
+msgstr "附加数据库"
 
 #: src/messages/messages.py:24
 msgid ""
 "Extra malware signature sources to improve detection rate. May occasionally "
 "cause false alerts or impact performance."
-msgstr ""
+msgstr "额外的恶意软件特征库来源可提高检测率。偶尔可能导致误报或影响性能。"
 
 #: src/messages/messages.py:26
 msgid "May increase the risk of false positives"
-msgstr ""
+msgstr "可能增加误报风险"
 
 #: src/messages/messages.py:27
 msgid "Not available yet because it needs an account to work"
-msgstr ""
+msgstr "暂不可用，需要账号才能使用"
 
 #: src/messages/messages.py:32
 msgid "Community Contributors"
