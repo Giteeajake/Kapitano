@@ -1,10 +1,5 @@
-## Kapitano – No Longer Maintained
+## Kapitano - clamav front-end tool written in python and gtk4 framework
 
-[This project is no longer maintained.](https://codeberg.org/zynequ/Kapitano/issues/14)
+Thanks codebreg.org With the dedication and hard work of the amateur programmer zynequ, there would be no such project without you.
 
-The repository will remain available for a few more months in case anyone wishes to fork or continue it. After that, it will be deleted.
-
-The code is released into the public domain under [The Unlicense](https://unlicense.org/). You are free to use, modify, or redistribute it without restriction.
-
-Thank you to everyone who supported the project.
-
+This project will use the BSD protocol as the project agreement.
